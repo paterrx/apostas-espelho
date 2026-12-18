@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T03:32:46-03:00",
+  "geradoEm": "2026-12-18T03:37:51-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -29890,16 +29890,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7470273",
       "origemTip": null
+    },
+    {
+      "id": "2607120142",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T03:37:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "03:37",
+      "jogo": "Beitar Haifa x Ironi Ariel",
+      "liga": "Israel - Liga Bet",
+      "aposta": "Menos de 3.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Magic",
+      "odd": 1.85,
+      "oddJusta": 1.774,
+      "evPct": 4.28,
+      "stake": 14.58,
+      "moeda": "USDC",
+      "oddCravada": 1.85,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://magicmarkets.com/sports/soccer/israel-division-4-liga-bet-571/2026-12-18,beitar-haifa-yaakov-v-fc-ironi-ariel,67380,10045516?betgroup=ahou",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 934,
-    "abertas": 17,
+    "total": 935,
+    "abertas": 18,
     "resolvidas": 916,
-    "stake": 24063.57,
+    "stake": 24078.15,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.62,
+    "evMedioPct": 6.61,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
