@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T02:57:39-03:00",
+  "geradoEm": "2026-12-18T03:02:40-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -29858,16 +29858,48 @@
       "liquidacao": "aberta",
       "link": "https://magicmarkets.com/sports/soccer/malaysia-super-league-468/2026-12-18,johor-darul-takzim-fc-v-sabah-fc,25538,27544?betgroup=ah",
       "origemTip": null
+    },
+    {
+      "id": "1102882",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T02:59:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "02:59",
+      "jogo": "Semen Padang x PSGC Ciamis",
+      "liga": "Liga 2",
+      "aposta": "Mais de 2.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "CopaWin",
+      "odd": 1.7,
+      "oddJusta": 1.611,
+      "evPct": 5.5,
+      "stake": 19.91,
+      "moeda": "USDC",
+      "oddCravada": 1.7,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7470273",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 933,
-    "abertas": 16,
+    "total": 934,
+    "abertas": 17,
     "resolvidas": 916,
-    "stake": 24043.66,
+    "stake": 24063.57,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.63,
+    "evMedioPct": 6.62,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
