@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T04:43:08-03:00",
+  "geradoEm": "2026-12-18T04:48:11-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -29954,16 +29954,48 @@
       "liquidacao": "aberta",
       "link": "https://magicmarkets.com/sports/soccer/israel-division-4-liga-bet-571/2026-12-18,beitar-haifa-yaakov-v-fc-ironi-ariel,67380,10045516?betgroup=ah",
       "origemTip": null
+    },
+    {
+      "id": "2607139606",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T04:47:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "04:47",
+      "jogo": "Fortis x PWD Sports Club",
+      "liga": "Bangladesh - Premier League",
+      "aposta": "Mais de 3",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Magic",
+      "odd": 1.52,
+      "oddJusta": 1.464,
+      "evPct": 3.8,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.52,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://magicmarkets.com/sports/soccer/bangladesh-premier-league-22275/2026-12-18,fortis-fc-limited-v-pwd-sports-club,10036878,10059848?betgroup=ahou",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 936,
-    "abertas": 19,
+    "total": 937,
+    "abertas": 20,
     "resolvidas": 916,
-    "stake": 24082.45,
+    "stake": 24102.45,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.59,
+    "evMedioPct": 6.58,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
