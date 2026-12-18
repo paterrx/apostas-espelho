@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-17T20:56:08-03:00",
+  "geradoEm": "2026-12-17T21:01:09-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -23780,7 +23780,7 @@
       "origemTip": null
     },
     {
-      "id": "sem-id-3740a91970437907",
+      "id": "f2f09904-fa97-576d-a82b-aee6559edb5c",
       "fonteId": "pipeline",
       "data": "2026-12-13T04:16:00-03:00",
       "dia": "2026-12-13",
@@ -23804,10 +23804,10 @@
       "fonteClv": "clv_sem_permissao",
       "retornoPotencial": null,
       "resultado": "",
-      "status": "SEM RESULTADO",
+      "status": "ACCEPTED",
       "lucro": null,
-      "conferido": "nao",
-      "liquidacao": "sem_resultado",
+      "conferido": "",
+      "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100030474750530",
       "origemTip": null
     },
@@ -29701,7 +29701,7 @@
     },
     {
       "id": "728df353-f46c-4efe-86e8-1c310a730336",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-17T19:30:00-03:00",
       "dia": "2026-12-17",
       "hora": "19:30",
@@ -29734,7 +29734,7 @@
   ],
   "resumo": {
     "total": 929,
-    "abertas": 15,
+    "abertas": 16,
     "resolvidas": 913,
     "stake": 23973.12,
     "lucro": 971.25,
