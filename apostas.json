@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T06:48:37-03:00",
+  "geradoEm": "2026-12-18T06:53:38-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -30050,16 +30050,48 @@
       "liquidacao": "aberta",
       "link": "https://magicmarkets.com/sports/soccer/bangladesh-premier-league-22275/2026-12-18,brothers-union-v-bashundhara-kings,29461,95258?betgroup=ahou",
       "origemTip": null
+    },
+    {
+      "id": "1103253",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T06:52:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "06:52",
+      "jogo": "Beitar Nahariya x Tira",
+      "liga": "Liga Alef",
+      "aposta": "Mais de 2.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "CopaWin",
+      "odd": 1.7,
+      "oddJusta": 1.642,
+      "evPct": 3.5,
+      "stake": 19.91,
+      "moeda": "USDC",
+      "oddCravada": 1.7,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7469825",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 939,
-    "abertas": 22,
+    "total": 940,
+    "abertas": 23,
     "resolvidas": 916,
-    "stake": 24129.48,
+    "stake": 24149.39,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.56,
+    "evMedioPct": 6.54,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
