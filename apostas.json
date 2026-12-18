@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T02:37:33-03:00",
+  "geradoEm": "2026-12-18T02:42:34-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -29826,16 +29826,48 @@
       "liquidacao": "aberta",
       "link": "https://magicmarkets.com/sports/basketball/israel-national-league-64113/2026-12-18,ramat-hasharon-v-hapoel-haifa,65169,40781?betgroup=ml",
       "origemTip": null
+    },
+    {
+      "id": "2607099514",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T02:41:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "02:41",
+      "jogo": "Johor Darul Tazim x Sabah FC",
+      "liga": "Super League",
+      "aposta": "Johor Darul Tazim -3.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Magic",
+      "odd": 1.77,
+      "oddJusta": 1.64,
+      "evPct": 7.9,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.77,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://magicmarkets.com/sports/soccer/malaysia-super-league-468/2026-12-18,johor-darul-takzim-fc-v-sabah-fc,25538,27544?betgroup=ah",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 932,
-    "abertas": 15,
+    "total": 933,
+    "abertas": 16,
     "resolvidas": 916,
-    "stake": 24023.66,
+    "stake": 24043.66,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.62,
+    "evMedioPct": 6.63,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
