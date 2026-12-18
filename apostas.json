@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T12:25:03-03:00",
+  "geradoEm": "2026-12-18T12:30:04-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -30789,7 +30789,7 @@
     },
     {
       "id": "472b631a-cfec-4e1a-b39a-52d1d5933e6f",
-      "fonteId": "executor",
+      "fonteId": "extrato",
       "data": "2026-12-18T12:07:00-03:00",
       "dia": "2026-12-18",
       "hora": "12:07",
@@ -30821,7 +30821,7 @@
     },
     {
       "id": "7030ab60-5b45-4230-9d89-ca26331a9fc3",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-18T12:08:00-03:00",
       "dia": "2026-12-18",
       "hora": "12:08",
@@ -30850,16 +30850,48 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/czech-republic-nbl/37747346",
       "origemTip": null
+    },
+    {
+      "id": "2607726596",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T12:22:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "12:22",
+      "jogo": "Honka Espoo x Salon Vilpas Vikings",
+      "liga": "Korisliiga",
+      "aposta": "Honka Espoo +8.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Magic",
+      "odd": 1.93,
+      "oddJusta": 1.856,
+      "evPct": 3.99,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.93,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://magicmarkets.com/sports/basketball/finland-korisliiga-1230/2026-12-18,espoon-honka-playboys-v-salon-vilpas-vikings,40762,40770?betgroup=ah",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 964,
-    "abertas": 36,
+    "total": 965,
+    "abertas": 37,
     "resolvidas": 927,
-    "stake": 24466.68,
+    "stake": 24486.68,
     "lucro": 971.9,
     "roiPct": 4.07,
-    "evMedioPct": 6.49,
+    "evMedioPct": 6.48,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
