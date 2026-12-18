@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T06:58:40-03:00",
+  "geradoEm": "2026-12-18T07:03:41-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -30082,16 +30082,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7469825",
       "origemTip": null
+    },
+    {
+      "id": "1103278",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T07:00:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "07:00",
+      "jogo": "Quy Nhon United x Xuan Thien Phu Tho",
+      "liga": "V.League 2",
+      "aposta": "Menos de 2.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "CopaWin",
+      "odd": 1.85,
+      "oddJusta": 1.793,
+      "evPct": 3.18,
+      "stake": 19.91,
+      "moeda": "USDC",
+      "oddCravada": 1.85,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7433690",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 940,
-    "abertas": 23,
+    "total": 941,
+    "abertas": 24,
     "resolvidas": 916,
-    "stake": 24149.39,
+    "stake": 24169.3,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.54,
+    "evMedioPct": 6.53,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
