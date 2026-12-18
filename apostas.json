@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T02:27:33-03:00",
+  "geradoEm": "2026-12-18T02:32:33-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -29794,16 +29794,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7499459",
       "origemTip": null
+    },
+    {
+      "id": "2607095595",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T02:29:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "02:29",
+      "jogo": "AS Ramat Hasharon x Hapoel Haifa BC",
+      "liga": "Liga Leumit",
+      "aposta": "AS Ramat Hasharon",
+      "categoria": "vencedor",
+      "lado": "casa",
+      "casa": "Magic",
+      "odd": 1.84,
+      "oddJusta": 1.751,
+      "evPct": 5.08,
+      "stake": 10.81,
+      "moeda": "USDC",
+      "oddCravada": 1.84,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://magicmarkets.com/sports/basketball/israel-national-league-64113/2026-12-18,ramat-hasharon-v-hapoel-haifa,65169,40781?betgroup=ml",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 931,
-    "abertas": 14,
+    "total": 932,
+    "abertas": 15,
     "resolvidas": 916,
-    "stake": 24012.85,
+    "stake": 24023.66,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.63,
+    "evMedioPct": 6.62,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
