@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T07:08:42-03:00",
+  "geradoEm": "2026-12-18T07:13:43-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -30114,16 +30114,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7433690",
       "origemTip": null
+    },
+    {
+      "id": "e4b516ee-6026-482c-a59c-f39341c5bfdb",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T07:10:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "07:10",
+      "jogo": "Bars Kazan x Buran Voronezh",
+      "liga": "VHL",
+      "aposta": "Buran Voronezh -0.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Cloudbet",
+      "odd": 2.08,
+      "oddJusta": 1.966,
+      "evPct": 5.8,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 2.08,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37747228",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 941,
-    "abertas": 24,
+    "total": 942,
+    "abertas": 25,
     "resolvidas": 916,
-    "stake": 24169.3,
+    "stake": 24189.3,
     "lucro": 1024.37,
     "roiPct": 4.32,
-    "evMedioPct": 6.53,
+    "evMedioPct": 6.52,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
