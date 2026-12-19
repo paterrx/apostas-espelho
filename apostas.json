@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T11:19:28-03:00",
+  "geradoEm": "2026-12-19T11:24:30-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -33922,16 +33922,48 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/norway-1st-division/37750447",
       "origemTip": null
+    },
+    {
+      "id": "sport:714530453",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T11:19:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "11:19",
+      "jogo": "Fc Saint-Paul-En-Jarez x Troyes",
+      "liga": "Coupe de France",
+      "aposta": "Menos de 2.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Stake",
+      "odd": 2.13,
+      "oddJusta": 2.062,
+      "evPct": 3.3,
+      "stake": 1,
+      "moeda": "USDC",
+      "oddCravada": 2.13,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/soccer/france/coupe-de-france/1797699600000-fc-saint-paul-en-jarez-troyes?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1060,
-    "abertas": 92,
+    "total": 1061,
+    "abertas": 93,
     "resolvidas": 968,
-    "stake": 25431.13,
+    "stake": 25432.13,
     "lucro": 1024.66,
     "roiPct": 4.22,
-    "evMedioPct": 6,
+    "evMedioPct": 5.99,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
