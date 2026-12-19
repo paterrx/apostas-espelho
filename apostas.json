@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T05:12:59-03:00",
+  "geradoEm": "2026-12-19T05:18:01-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -31876,6 +31876,38 @@
       "origemTip": null
     },
     {
+      "id": "2608715404",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T05:07:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "05:07",
+      "jogo": "City Club x Dhaka Wanderers",
+      "liga": "Bangladesh - Premier League",
+      "aposta": "Menos de 5.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Magic",
+      "odd": 1.61,
+      "oddJusta": 1.481,
+      "evPct": 8.7,
+      "stake": 5.59,
+      "moeda": "USDC",
+      "oddCravada": 1.61,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://magicmarkets.com/sports/soccer/bangladesh-premier-league-22275/2026-12-19,mspcc-city-club-v-dhaka-wanderers-club,10071367,10036861",
+      "origemTip": null
+    },
+    {
       "id": "1110870",
       "fonteId": "pipeline",
       "data": "2026-12-19T05:08:00-03:00",
@@ -31941,13 +31973,13 @@
     }
   ],
   "resumo": {
-    "total": 998,
-    "abertas": 44,
+    "total": 999,
+    "abertas": 45,
     "resolvidas": 954,
-    "stake": 24829.48,
+    "stake": 24835.07,
     "lucro": 995.48,
     "roiPct": 4.1,
-    "evMedioPct": 6.02,
+    "evMedioPct": 6.03,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
