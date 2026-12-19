@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T06:28:16-03:00",
+  "geradoEm": "2026-12-19T06:33:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -32293,7 +32293,7 @@
     },
     {
       "id": "3f6fd881-3528-4b50-9d76-d738d396c29c",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-19T06:16:00-03:00",
       "dia": "2026-12-19",
       "hora": "06:16",
@@ -32322,16 +32322,48 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/finland-u20-sm-sarja/37778849",
       "origemTip": null
+    },
+    {
+      "id": "1111099",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T06:29:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "06:29",
+      "jogo": "Sporting Cascades x USFA",
+      "liga": "Ligue 1",
+      "aposta": "USFA",
+      "categoria": "vencedor",
+      "lado": "fora",
+      "casa": "CopaWin",
+      "odd": 2.25,
+      "oddJusta": 2.183,
+      "evPct": 3.07,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 2.25,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7519868",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1010,
-    "abertas": 55,
+    "total": 1011,
+    "abertas": 56,
     "resolvidas": 955,
-    "stake": 25019.55,
+    "stake": 25039.44,
     "lucro": 975.48,
     "roiPct": 4.01,
-    "evMedioPct": 6.01,
+    "evMedioPct": 6,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
