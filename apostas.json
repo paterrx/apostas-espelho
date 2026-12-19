@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T11:34:34-03:00",
+  "geradoEm": "2026-12-19T11:39:34-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -34050,16 +34050,48 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/soccer/france-coupe-de-france/37709482",
       "origemTip": null
+    },
+    {
+      "id": "e3557841-8dde-46a5-b537-d6fd769d07d7",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T11:33:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "11:33",
+      "jogo": "Fc Saint-Paul-En-Jarez x Troyes",
+      "liga": "Coupe de France",
+      "aposta": "Fc Saint-Paul-En-Jarez +5.75",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Cloudbet",
+      "odd": 1.72,
+      "oddJusta": 1.644,
+      "evPct": 4.6,
+      "stake": 0.36,
+      "moeda": "USDC",
+      "oddCravada": 1.72,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/soccer/france-coupe-de-france/37709482",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1064,
-    "abertas": 95,
+    "total": 1065,
+    "abertas": 96,
     "resolvidas": 969,
-    "stake": 25446.57,
+    "stake": 25446.93,
     "lucro": 1025.18,
     "roiPct": 4.22,
-    "evMedioPct": 5.98,
+    "evMedioPct": 5.97,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
