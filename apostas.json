@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T19:56:31-03:00",
+  "geradoEm": "2026-12-19T20:01:31-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -35586,16 +35586,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7510014",
       "origemTip": null
+    },
+    {
+      "id": "1121006",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T20:00:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "20:00",
+      "jogo": "Jennings Grenades FC x All Saints United",
+      "liga": "Antigua and Barbuda - Premier Division",
+      "aposta": "Mais de 4.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "CopaWin",
+      "odd": 2.2,
+      "oddJusta": 2.129,
+      "evPct": 3.3,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 2.2,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/142676009",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1112,
-    "abertas": 110,
+    "total": 1113,
+    "abertas": 111,
     "resolvidas": 1000,
-    "stake": 25764.55,
+    "stake": 25784.44,
     "lucro": 928.64,
     "roiPct": 3.81,
-    "evMedioPct": 5.93,
+    "evMedioPct": 5.92,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
