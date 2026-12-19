@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T13:24:51-03:00",
+  "geradoEm": "2026-12-19T13:29:52-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -34882,16 +34882,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/switzerland/lna/1797697800000-bbc-nyon-bbc-lausanne?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:714618494",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T13:25:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "13:25",
+      "jogo": "Forca Lleida x Breogan",
+      "liga": "ACB",
+      "aposta": "Menos de 199.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Stake",
+      "odd": 1.84,
+      "oddJusta": 1.779,
+      "evPct": 3.4,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.84,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/spain/liga-acb/1797710400000-caprabo-lleida-cb-breogan?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1090,
-    "abertas": 116,
+    "total": 1091,
+    "abertas": 117,
     "resolvidas": 974,
-    "stake": 25550.44,
+    "stake": 25570.44,
     "lucro": 997.23,
     "roiPct": 4.09,
-    "evMedioPct": 5.93,
+    "evMedioPct": 5.92,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
