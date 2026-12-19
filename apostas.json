@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T16:45:31-03:00",
+  "geradoEm": "2026-12-19T16:50:34-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -35490,16 +35490,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7486498",
       "origemTip": null
+    },
+    {
+      "id": "1119586",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T16:46:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "16:46",
+      "jogo": "FC Barcelona x Real Sociedad",
+      "liga": "LaLiga",
+      "aposta": "Menos de 4.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "CopaWin",
+      "odd": 1.91,
+      "oddJusta": 1.832,
+      "evPct": 4.26,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 1.91,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7468243",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1109,
-    "abertas": 117,
+    "total": 1110,
+    "abertas": 118,
     "resolvidas": 990,
-    "stake": 25713.02,
+    "stake": 25732.91,
     "lucro": 941.55,
     "roiPct": 3.88,
-    "evMedioPct": 5.93,
+    "evMedioPct": 5.92,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
