@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T15:10:16-03:00",
+  "geradoEm": "2026-12-19T15:15:17-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -35524,6 +35524,38 @@
       "origemTip": null
     },
     {
+      "id": "sport:714691049",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T15:09:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "15:09",
+      "jogo": "HC Ambri-Piotta x ZSC Lions",
+      "liga": "National League",
+      "aposta": "HC Ambri-Piotta",
+      "categoria": "vencedor",
+      "lado": "casa",
+      "casa": "Stake",
+      "odd": 2.55,
+      "oddJusta": 2.356,
+      "evPct": 8.2,
+      "stake": 14,
+      "moeda": "USDC",
+      "oddCravada": 2.55,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/ice-hockey/switzerland/national-league/1797705900000-hc-ambri-piotta-zsc-lions-zurich?c=kJ21kB2I",
+      "origemTip": null
+    },
+    {
       "id": "01198646-3422-4a87-9e00-a4052a33a033",
       "fonteId": "executor",
       "data": "2026-12-19T15:09:00-03:00",
@@ -35557,13 +35589,13 @@
     }
   ],
   "resumo": {
-    "total": 1111,
-    "abertas": 124,
+    "total": 1112,
+    "abertas": 125,
     "resolvidas": 986,
-    "stake": 25767.1,
+    "stake": 25781.1,
     "lucro": 1018.8,
     "roiPct": 4.17,
-    "evMedioPct": 5.86,
+    "evMedioPct": 5.87,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
