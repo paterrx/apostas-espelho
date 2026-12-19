@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T07:53:38-03:00",
+  "geradoEm": "2026-12-19T07:58:42-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -32962,16 +32962,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/soccer/belgium/super-league-women/1797683400000-kaa-gent-club-brugge-yla?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:714389070",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T07:56:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "07:56",
+      "jogo": "Al Duhail SC x Al Markhiya",
+      "liga": "QSL Cup",
+      "aposta": "Al Markhiya",
+      "categoria": "vencedor",
+      "lado": "fora",
+      "casa": "Stake",
+      "odd": 2.7,
+      "oddJusta": 2.621,
+      "evPct": 3,
+      "stake": 1,
+      "moeda": "USDC",
+      "oddCravada": 2.7,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/soccer/qatar/stars-cup/1797685200000-al-duhail-sc-al-markhiya?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1030,
-    "abertas": 72,
+    "total": 1031,
+    "abertas": 73,
     "resolvidas": 958,
-    "stake": 25306.68,
+    "stake": 25307.68,
     "lucro": 969.18,
     "roiPct": 3.98,
-    "evMedioPct": 5.98,
+    "evMedioPct": 5.97,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
