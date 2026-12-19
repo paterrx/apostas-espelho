@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T11:04:26-03:00",
+  "geradoEm": "2026-12-19T11:09:28-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -33794,16 +33794,48 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/latvia-latvian-hockey-league/37750125",
       "origemTip": null
+    },
+    {
+      "id": "5602ae86-6907-4975-bf45-0e6af8d58594",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T11:03:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "11:03",
+      "jogo": "HK Zemgale/Llu x HS Riga",
+      "liga": "Optibet Hokeja Liga",
+      "aposta": "HK Zemgale/Llu -3.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Cloudbet",
+      "odd": 1.82,
+      "oddJusta": 1.658,
+      "evPct": 9.77,
+      "stake": 2,
+      "moeda": "USDC",
+      "oddCravada": 1.82,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/latvia-latvian-hockey-league/37750125",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1056,
-    "abertas": 89,
+    "total": 1057,
+    "abertas": 90,
     "resolvidas": 967,
-    "stake": 25412.28,
+    "stake": 25414.28,
     "lucro": 1025.1,
     "roiPct": 4.22,
-    "evMedioPct": 5.99,
+    "evMedioPct": 6.01,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
