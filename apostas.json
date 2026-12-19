@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T01:12:02-03:00",
+  "geradoEm": "2026-12-19T01:17:02-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -31394,16 +31394,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7499483",
       "origemTip": null
+    },
+    {
+      "id": "1110155",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T01:12:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "01:12",
+      "jogo": "Nagoya Grampus x Sanfrecce Hiroshima",
+      "liga": "J1 League",
+      "aposta": "Sanfrecce Hiroshima",
+      "categoria": "vencedor",
+      "lado": "fora",
+      "casa": "CopaWin",
+      "odd": 1.95,
+      "oddJusta": 1.889,
+      "evPct": 3.2,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 1.95,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7469810",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 981,
-    "abertas": 22,
+    "total": 982,
+    "abertas": 23,
     "resolvidas": 959,
-    "stake": 24684.57,
+    "stake": 24704.46,
     "lucro": 1004.16,
     "roiPct": 4.12,
-    "evMedioPct": 5.97,
+    "evMedioPct": 5.96,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
