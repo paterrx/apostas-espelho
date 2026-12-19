@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T06:03:09-03:00",
+  "geradoEm": "2026-12-19T06:08:11-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -32258,16 +32258,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7469313",
       "origemTip": null
+    },
+    {
+      "id": "1111016",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T06:07:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "06:07",
+      "jogo": "Edinburgh City x Stranraer",
+      "liga": "League Two",
+      "aposta": "Stranraer",
+      "categoria": "vencedor",
+      "lado": "fora",
+      "casa": "CopaWin",
+      "odd": 1.73,
+      "oddJusta": 1.669,
+      "evPct": 3.65,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 1.73,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7384155",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1008,
-    "abertas": 53,
+    "total": 1009,
+    "abertas": 54,
     "resolvidas": 955,
-    "stake": 24980.42,
+    "stake": 25000.31,
     "lucro": 975.48,
     "roiPct": 4.01,
-    "evMedioPct": 6.02,
+    "evMedioPct": 6.01,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
