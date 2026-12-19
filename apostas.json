@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T13:44:57-03:00",
+  "geradoEm": "2026-12-19T13:50:00-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -35042,16 +35042,48 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/usa-ncaa/37783596",
       "origemTip": null
+    },
+    {
+      "id": "c2fba507-29e4-438f-ab80-ce4950e418fb",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T13:40:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "13:40",
+      "jogo": "Florida Gulf Coast x Tarleton St",
+      "liga": "NCAA",
+      "aposta": "Mais de 150",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Cloudbet",
+      "odd": 2.16,
+      "oddJusta": 2.091,
+      "evPct": 3.3,
+      "stake": 2,
+      "moeda": "USDC",
+      "oddCravada": 2.16,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/basketball/usa-ncaa/37783596",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1095,
-    "abertas": 119,
+    "total": 1096,
+    "abertas": 120,
     "resolvidas": 976,
-    "stake": 25593.44,
+    "stake": 25595.44,
     "lucro": 1026.03,
     "roiPct": 4.2,
-    "evMedioPct": 5.9,
+    "evMedioPct": 5.89,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
