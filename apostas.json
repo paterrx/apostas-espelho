@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T05:53:07-03:00",
+  "geradoEm": "2026-12-19T05:58:08-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -32194,16 +32194,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7433709",
       "origemTip": null
+    },
+    {
+      "id": "2608747390",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T05:57:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "05:57",
+      "jogo": "St. Pryve St. Hilaire x Orleans",
+      "liga": "Coupe de France",
+      "aposta": "Não",
+      "categoria": "indefinido",
+      "lado": "indefinido",
+      "casa": "Magic",
+      "odd": 1.82,
+      "oddJusta": 1.751,
+      "evPct": 3.9,
+      "stake": 14.6907,
+      "moeda": "USDC",
+      "oddCravada": 1.82,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://magicmarkets.com/sports/soccer/france-coupe-de-france-43/2026-12-19,saint-pryve-saint-hilaire-fc-v-us-orleans,25408,25491?betgroup=score%2Cboth",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1006,
-    "abertas": 51,
+    "total": 1007,
+    "abertas": 52,
     "resolvidas": 955,
-    "stake": 24945.84,
+    "stake": 24960.53,
     "lucro": 975.48,
     "roiPct": 4.01,
-    "evMedioPct": 6.03,
+    "evMedioPct": 6.02,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
