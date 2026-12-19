@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-18T21:01:47-03:00",
+  "geradoEm": "2026-12-18T21:06:47-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -31810,16 +31810,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/argentina/lnb/1797638400000-obera-tenis-club-quimsa-santiogo-del-estero?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:714179943",
+      "fonteId": "pipeline",
+      "data": "2026-12-18T21:02:00-03:00",
+      "dia": "2026-12-18",
+      "hora": "21:02",
+      "jogo": "Milwaukee Bucks x Phoenix Suns",
+      "liga": "NBA",
+      "aposta": "Phoenix Suns -5.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Stake",
+      "odd": 1.75,
+      "oddJusta": 1.694,
+      "evPct": 3.3,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.75,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/usa/nba/1797642000000-milwaukee-bucks-phoenix-suns?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 994,
-    "abertas": 45,
+    "total": 995,
+    "abertas": 46,
     "resolvidas": 949,
-    "stake": 24935.31,
+    "stake": 24955.31,
     "lucro": 996.14,
     "roiPct": 4.13,
-    "evMedioPct": 6.32,
+    "evMedioPct": 6.31,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
