@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T04:22:42-03:00",
+  "geradoEm": "2026-12-19T04:27:42-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -31778,16 +31778,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7469889",
       "origemTip": null
+    },
+    {
+      "id": "1110754",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T04:25:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "04:25",
+      "jogo": "Drenica x SC Gjilani",
+      "liga": "Superliga",
+      "aposta": "SC Gjilani",
+      "categoria": "vencedor",
+      "lado": "fora",
+      "casa": "CopaWin",
+      "odd": 2.1,
+      "oddJusta": 1.991,
+      "evPct": 5.47,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 2.1,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7433605",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 993,
-    "abertas": 38,
+    "total": 994,
+    "abertas": 39,
     "resolvidas": 955,
-    "stake": 24778.75,
+    "stake": 24798.64,
     "lucro": 1029.62,
     "roiPct": 4.23,
-    "evMedioPct": 6.02,
+    "evMedioPct": 6.01,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
