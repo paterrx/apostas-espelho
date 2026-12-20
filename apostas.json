@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-20T10:04:41-03:00",
+  "geradoEm": "2026-12-20T10:09:42-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -37346,16 +37346,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/soccer/france/coupe-de-france/1797774300000-sable-fc-rennes?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "1125199",
+      "fonteId": "pipeline",
+      "data": "2026-12-20T10:09:00-03:00",
+      "dia": "2026-12-20",
+      "hora": "10:09",
+      "jogo": "Leixões SC x SC Farense",
+      "liga": "Liga Portugal 2",
+      "aposta": "Leixões SC",
+      "categoria": "vencedor",
+      "lado": "casa",
+      "casa": "CopaWin",
+      "odd": 2,
+      "oddJusta": 1.908,
+      "evPct": 4.8,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 2,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7469827",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1167,
-    "abertas": 55,
+    "total": 1168,
+    "abertas": 56,
     "resolvidas": 1109,
-    "stake": 26592.25,
+    "stake": 26612.14,
     "lucro": 910.13,
     "roiPct": 3.54,
-    "evMedioPct": 5.79,
+    "evMedioPct": 5.78,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
