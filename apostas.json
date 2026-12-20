@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-20T06:04:01-03:00",
+  "geradoEm": "2026-12-20T06:09:02-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -36610,16 +36610,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/turkiye/tbsl/1797760800000-tofas-sk-bursa-cayirova-belediyesi?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "1123124",
+      "fonteId": "pipeline",
+      "data": "2026-12-20T06:06:00-03:00",
+      "dia": "2026-12-20",
+      "hora": "06:06",
+      "jogo": "PAEEK Kyrenia x Enosis Neon Paralimni FC",
+      "liga": "2. Division",
+      "aposta": "Mais de 2.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "CopaWin",
+      "odd": 2.08,
+      "oddJusta": 1.936,
+      "evPct": 7.4,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 2.08,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7432301",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1144,
-    "abertas": 38,
+    "total": 1145,
+    "abertas": 39,
     "resolvidas": 1105,
-    "stake": 26207.72,
+    "stake": 26227.61,
     "lucro": 933.58,
     "roiPct": 3.65,
-    "evMedioPct": 5.81,
+    "evMedioPct": 5.82,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
