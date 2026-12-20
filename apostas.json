@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-20T08:04:23-03:00",
+  "geradoEm": "2026-12-20T08:09:23-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -37026,16 +37026,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/italy/serie-a/1797782400000-maxima-roma-pallacanestro-trieste-2004?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "66c038a2-daea-4cde-9393-3cfed1ed7bd8",
+      "fonteId": "executor",
+      "data": "2026-12-20T08:06:00-03:00",
+      "dia": "2026-12-20",
+      "hora": "08:06",
+      "jogo": "Magnitka Magnitogorsk x Avtomobilist Yekaterinburg",
+      "liga": "KHL",
+      "aposta": "Avtomobilist Yekaterinburg +0.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Cloudbet",
+      "odd": 1.96,
+      "oddJusta": 1.895,
+      "evPct": 3.4,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.96,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-khl/37764558",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1157,
-    "abertas": 44,
+    "total": 1158,
+    "abertas": 45,
     "resolvidas": 1112,
-    "stake": 26432.71,
+    "stake": 26452.71,
     "lucro": 889.6,
     "roiPct": 3.46,
-    "evMedioPct": 5.79,
+    "evMedioPct": 5.78,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
