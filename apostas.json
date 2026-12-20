@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-20T04:08:33-03:00",
+  "geradoEm": "2026-12-20T04:13:33-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -36162,16 +36162,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/china/cba/1797766500000-qingdao-eagles-ningbo-rockets?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "1122957",
+      "fonteId": "pipeline",
+      "data": "2026-12-20T04:11:00-03:00",
+      "dia": "2026-12-20",
+      "hora": "04:11",
+      "jogo": "Iliria Fushe-Kruje x Besa Kavaje",
+      "liga": "1st Division",
+      "aposta": "Menos de 2.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "CopaWin",
+      "odd": 1.73,
+      "oddJusta": 1.599,
+      "evPct": 8.19,
+      "stake": 19.89,
+      "moeda": "USDC",
+      "oddCravada": 1.73,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://wncopa.com/match/7441346",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1130,
-    "abertas": 29,
+    "total": 1131,
+    "abertas": 30,
     "resolvidas": 1100,
-    "stake": 26001.09,
+    "stake": 26020.98,
     "lucro": 908.26,
     "roiPct": 3.56,
-    "evMedioPct": 5.84,
+    "evMedioPct": 5.85,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
