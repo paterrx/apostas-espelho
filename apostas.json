@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-20T15:34:09-03:00",
+  "geradoEm": "2026-12-20T15:39:09-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -28996,38 +28996,6 @@
       "origemTip": null
     },
     {
-      "id": "1106666",
-      "fonteId": "pipeline",
-      "data": "2026-12-18T15:31:00-03:00",
-      "dia": "2026-12-18",
-      "hora": "15:31",
-      "jogo": "Bayern Munich x Werder Bremen",
-      "liga": "Bundesliga",
-      "aposta": "Mais de 4.5",
-      "categoria": "total",
-      "lado": "mais",
-      "casa": "CopaWin",
-      "odd": 2.5,
-      "oddJusta": 2.391,
-      "evPct": 4.56,
-      "stake": 19.89,
-      "moeda": "USDC",
-      "oddCravada": 2.5,
-      "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "clv_sem_permissao",
-      "retornoPotencial": 49.73,
-      "resultado": "LOSS",
-      "status": "COMPLETED",
-      "lucro": -19.89,
-      "conferido": "",
-      "liquidacao": "perdida",
-      "link": "https://wncopa.com/match/7432459",
-      "origemTip": null
-    },
-    {
       "id": "sem-id-bec617716dd92c30",
       "fonteId": "pipeline",
       "data": "2026-12-18T15:38:00-03:00",
@@ -38436,7 +38404,7 @@
       "origemTip": null
     },
     {
-      "id": "sem-id-16df5fb5c87bbecf",
+      "id": "8b189fbf-b8d2-507c-937f-db7525305801",
       "fonteId": "pipeline",
       "data": "2026-12-20T15:23:00-03:00",
       "dia": "2026-12-20",
@@ -38565,12 +38533,12 @@
     }
   ],
   "resumo": {
-    "total": 1205,
+    "total": 1204,
     "abertas": 83,
-    "resolvidas": 1115,
-    "stake": 27061.08,
-    "lucro": 919.19,
-    "roiPct": 3.59,
+    "resolvidas": 1114,
+    "stake": 27041.19,
+    "lucro": 939.08,
+    "roiPct": 3.67,
     "evMedioPct": 5.72,
     "clvMedioPct": null,
     "clvAmostra": 0
