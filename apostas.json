@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-20T01:47:59-03:00",
+  "geradoEm": "2026-12-20T01:52:59-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -36066,16 +36066,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/japan/b-league/1797743100000-chiba-jets-funabashi-yokohama-b-corsairs?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:714940161",
+      "fonteId": "pipeline",
+      "data": "2026-12-20T01:49:00-03:00",
+      "dia": "2026-12-20",
+      "hora": "01:49",
+      "jogo": "Veltex Shizuoka x Tryhoop Okayama",
+      "liga": "B League",
+      "aposta": "Tryhoop Okayama -7.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Stake",
+      "odd": 1.77,
+      "oddJusta": 1.718,
+      "evPct": 3,
+      "stake": 11,
+      "moeda": "USDC",
+      "oddCravada": 1.77,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/japan/b2-league/1797743100000-veltex-shizuoka-tryhoop-okayama?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1127,
-    "abertas": 50,
+    "total": 1128,
+    "abertas": 51,
     "resolvidas": 1075,
-    "stake": 25967.53,
+    "stake": 25978.53,
     "lucro": 877.25,
     "roiPct": 3.5,
-    "evMedioPct": 5.88,
+    "evMedioPct": 5.87,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
