@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T22:12:03-03:00",
+  "geradoEm": "2026-12-19T22:17:06-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -35810,16 +35810,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/japan/b2-league/1797746700000-saitama-broncos-earthfriends-tokyo-z?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:714881416",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T22:14:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "22:14",
+      "jogo": "Kagoshima Rebnise x Ehime Orange Vikings",
+      "liga": "B League",
+      "aposta": "Kagoshima Rebnise",
+      "categoria": "vencedor",
+      "lado": "casa",
+      "casa": "Stake",
+      "odd": 1.63,
+      "oddJusta": 1.576,
+      "evPct": 3.4,
+      "stake": 14,
+      "moeda": "USDC",
+      "oddCravada": 1.63,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/japan/b2-league/1797739500000-kagoshima-rebnise-ehime-orange-vikings?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1119,
-    "abertas": 117,
+    "total": 1120,
+    "abertas": 118,
     "resolvidas": 1000,
-    "stake": 25870.44,
+    "stake": 25884.44,
     "lucro": 928.64,
     "roiPct": 3.81,
-    "evMedioPct": 5.9,
+    "evMedioPct": 5.89,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
