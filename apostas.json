@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-19T21:21:49-03:00",
+  "geradoEm": "2026-12-19T21:26:50-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -35746,16 +35746,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/ice-hockey/canada/ohl/1797725100000-windsor-spitfires-london-knights?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:714863594",
+      "fonteId": "pipeline",
+      "data": "2026-12-19T21:12:00-03:00",
+      "dia": "2026-12-19",
+      "hora": "21:12",
+      "jogo": "Union Atletica x Aguada",
+      "liga": "Liga Uruguaya",
+      "aposta": "Menos de 163.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Stake",
+      "odd": 1.78,
+      "oddJusta": 1.706,
+      "evPct": 4.3,
+      "stake": 9,
+      "moeda": "USDC",
+      "oddCravada": 1.78,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/uruguay/lub/1797726600000-club-union-atletica-aguada?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1117,
-    "abertas": 115,
+    "total": 1118,
+    "abertas": 116,
     "resolvidas": 1000,
-    "stake": 25851.44,
+    "stake": 25860.44,
     "lucro": 928.64,
     "roiPct": 3.81,
-    "evMedioPct": 5.91,
+    "evMedioPct": 5.9,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
