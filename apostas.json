@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-20T22:34:52-03:00",
+  "geradoEm": "2026-12-20T22:39:52-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -38722,16 +38722,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1797822000000-la-clippers-indiana-pacers?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:715519303",
+      "fonteId": "pipeline",
+      "data": "2026-12-20T22:38:00-03:00",
+      "dia": "2026-12-20",
+      "hora": "22:38",
+      "jogo": "Los Angeles Clippers x Indiana Pacers",
+      "liga": "NBA",
+      "aposta": "Mais de 112.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Stake",
+      "odd": 2.2,
+      "oddJusta": 2.121,
+      "evPct": 3.7,
+      "stake": 1,
+      "moeda": "USDC",
+      "oddCravada": 2.2,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/usa/nba/1797822000000-la-clippers-indiana-pacers?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1210,
-    "abertas": 58,
+    "total": 1211,
+    "abertas": 59,
     "resolvidas": 1142,
-    "stake": 26976.83,
+    "stake": 26977.83,
     "lucro": 863.8,
     "roiPct": 3.34,
-    "evMedioPct": 5.73,
+    "evMedioPct": 5.72,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
