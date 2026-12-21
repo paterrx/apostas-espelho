@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-21T13:47:17-03:00",
+  "geradoEm": "2026-12-21T13:53:21-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -30803,7 +30803,7 @@
       "chave": "cloudbet|16423011472"
     },
     {
-      "id": "sem-id-d7530f7f8b61489d",
+      "id": "a0b2fdcc-e387-5ae6-9e42-c3dcc9991924",
       "fonteId": "pipeline",
       "data": "2026-12-13T01:41:00-03:00",
       "dia": "2026-12-13",
@@ -32611,7 +32611,7 @@
       "liquidacaoFonte": "historico da casa CopaWin (copawin-liq-prova copawin-liq-prova-3672389-1797463541950907207.json)"
     },
     {
-      "id": "sem-id-c2ed03d9f5ef02a0",
+      "id": "130cd3b1-e3b9-5c1c-9cb8-be56b5ce6832",
       "fonteId": "pipeline",
       "data": "2026-12-13T10:10:00-03:00",
       "dia": "2026-12-13",
@@ -34994,7 +34994,7 @@
       "chave": "stake|16591401188"
     },
     {
-      "id": "sem-id-6728a1c6daffb6b8",
+      "id": "23f5a703-199f-5eb0-8832-2423d4d04240",
       "fonteId": "pipeline",
       "data": "2026-12-14T06:13:00-03:00",
       "dia": "2026-12-14",
@@ -36463,7 +36463,7 @@
       "chave": "cloudbet|16625565657"
     },
     {
-      "id": "sem-id-784c736322bfd7db",
+      "id": "1764a9bb-b597-5e91-ba9b-74e67eae9f46",
       "fonteId": "pipeline",
       "data": "2026-12-14T17:08:00-03:00",
       "dia": "2026-12-14",
@@ -36499,7 +36499,7 @@
       "liquidacaoEm": "2026-12-14T23:38:11-03:00"
     },
     {
-      "id": "sem-id-935b61e5fd13e82d",
+      "id": "e6acf6ed-540e-5654-9a76-0bf18dbfa74a",
       "fonteId": "pipeline",
       "data": "2026-12-14T18:21:00-03:00",
       "dia": "2026-12-14",
@@ -47734,7 +47734,7 @@
       "chave": "stake|17224355836"
     },
     {
-      "id": "sem-id-b70501f70ad2a06f",
+      "id": "60204a5b-641d-5a34-bd3e-715ff026e4f9",
       "fonteId": "pipeline",
       "data": "2026-12-20T02:05:00-03:00",
       "dia": "2026-12-20",
@@ -47766,7 +47766,8 @@
       "origemTip": null,
       "liquidacaoFonte": "historico da casa Apexium (bet-history; liq-captura-apexium.json, lido em 2026-12-21T13:00:49-03:00)",
       "liquidacaoEm": "2026-12-20T10:06:35-03:00",
-      "origemDetalhe": "planilha@20/12a"
+      "origemDetalhe": "planilha@20/12a",
+      "chave": "apexium|17218395735"
     },
     {
       "id": "1122784",
@@ -48053,7 +48054,7 @@
       "chave": "copawin|17256382925"
     },
     {
-      "id": "sem-id-5f06753d3138aaa1",
+      "id": "b97d5ca8-5f21-59ed-9429-fb64f493be21",
       "fonteId": "pipeline",
       "data": "2026-12-20T04:22:00-03:00",
       "dia": "2026-12-20",
@@ -48085,7 +48086,8 @@
       "origemTip": null,
       "liquidacaoFonte": "historico da casa Apexium (bet-history; liq-captura-apexium.json, lido em 2026-12-21T13:00:49-03:00)",
       "liquidacaoEm": "2026-12-20T07:27:35-03:00",
-      "origemDetalhe": "planilha@20/12a"
+      "origemDetalhe": "planilha@20/12a",
+      "chave": "apexium|17185192561"
     },
     {
       "id": "1122977",
@@ -48664,7 +48666,7 @@
       "chave": "copawin|17261105599"
     },
     {
-      "id": "sem-id-b748c57e243ac4e5",
+      "id": "c0d603e5-9cec-58a8-8914-915d694838a8",
       "fonteId": "pipeline",
       "data": "2026-12-20T06:08:00-03:00",
       "dia": "2026-12-20",
@@ -48696,7 +48698,8 @@
       "origemTip": null,
       "liquidacaoFonte": "historico da casa Apexium (bet-history; liq-captura-apexium.json, lido em 2026-12-21T13:00:49-03:00)",
       "liquidacaoEm": "2026-12-20T12:01:25-03:00",
-      "origemDetalhe": "planilha@20/12b"
+      "origemDetalhe": "planilha@20/12b",
+      "chave": "apexium|17185318010"
     },
     {
       "id": "sport:715032440",
@@ -49455,7 +49458,7 @@
       "chave": "1win|17240291059"
     },
     {
-      "id": "sem-id-3bb4768eda8f6f02",
+      "id": "38895b41-a9e8-5c03-a0c5-6d66fdf251d9",
       "fonteId": "pipeline",
       "data": "2026-12-20T08:55:00-03:00",
       "dia": "2026-12-20",
@@ -49487,7 +49490,8 @@
       "origemTip": null,
       "liquidacaoFonte": "historico da casa Apexium (bet-history; liq-captura-apexium.json, lido em 2026-12-21T13:00:49-03:00)",
       "liquidacaoEm": "2026-12-21T05:28:29-03:00",
-      "origemDetalhe": "planilha@20/12b"
+      "origemDetalhe": "planilha@20/12b",
+      "chave": "apexium|17185278957"
     },
     {
       "id": "1124342",
@@ -49850,7 +49854,7 @@
       "chave": "copawin|17186425645"
     },
     {
-      "id": "sem-id-96e8846bde809c99",
+      "id": "5aaf2c31-cc1d-5511-b49a-b30b7eb1ca71",
       "fonteId": "pipeline",
       "data": "2026-12-20T10:39:00-03:00",
       "dia": "2026-12-20",
@@ -49881,7 +49885,8 @@
       "link": "https://apexiumbet.com/trade/basketball/id1100022773451926",
       "origemTip": null,
       "liquidacaoFonte": "historico da casa Apexium (bet-history; liq-captura-apexium.json, lido em 2026-12-21T13:00:49-03:00)",
-      "liquidacaoEm": "2026-12-20T12:54:08-03:00"
+      "liquidacaoEm": "2026-12-20T12:54:08-03:00",
+      "chave": "apexium|17275637484"
     },
     {
       "id": "1125911",
@@ -50556,7 +50561,7 @@
       "chave": "copawin|17286573683"
     },
     {
-      "id": "sem-id-957755967bef77da",
+      "id": "273a34bc-c2c6-5f89-8b76-3a3da15e8c5b",
       "fonteId": "pipeline",
       "data": "2026-12-20T13:01:00-03:00",
       "dia": "2026-12-20",
@@ -50587,7 +50592,8 @@
       "link": "https://apexiumbet.com/trade/basketball/id1100022773451930",
       "origemTip": null,
       "liquidacaoFonte": "historico da casa Apexium (bet-history; liq-captura-apexium.json, lido em 2026-12-21T13:00:49-03:00)",
-      "liquidacaoEm": "2026-12-20T16:15:03-03:00"
+      "liquidacaoEm": "2026-12-20T16:15:03-03:00",
+      "chave": "apexium|17278689724"
     },
     {
       "id": "sport:715231783",
@@ -50662,7 +50668,7 @@
       "chave": "stake|17302821362"
     },
     {
-      "id": "sem-id-e2258a929a0c715c",
+      "id": "d175622a-297d-55db-a83d-e59e9deffb5e",
       "fonteId": "pipeline",
       "data": "2026-12-20T13:14:00-03:00",
       "dia": "2026-12-20",
@@ -50693,7 +50699,8 @@
       "link": "https://apexiumbet.com/trade/soccer/id1000002371945488",
       "origemTip": null,
       "liquidacaoFonte": "historico da casa Apexium (bet-history; liq-captura-apexium.json, lido em 2026-12-21T13:00:49-03:00)",
-      "liquidacaoEm": "2026-12-20T19:26:59-03:00"
+      "liquidacaoEm": "2026-12-20T19:26:59-03:00",
+      "chave": "apexium|17296490517"
     },
     {
       "id": "1128124",
