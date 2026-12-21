@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-21T12:17:59-03:00",
+  "geradoEm": "2026-12-21T12:22:59-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -38820,6 +38820,38 @@
       "origemTip": null
     },
     {
+      "id": "sport:715709276",
+      "fonteId": "pipeline",
+      "data": "2026-12-21T12:13:00-03:00",
+      "dia": "2026-12-21",
+      "hora": "12:13",
+      "jogo": "Dizel Penza x Kaluga",
+      "liga": "VHL",
+      "aposta": "Dizel Penza",
+      "categoria": "vencedor",
+      "lado": "casa",
+      "casa": "Stake",
+      "odd": 1.92,
+      "oddJusta": 1.857,
+      "evPct": 3.39,
+      "stake": 10,
+      "moeda": "USDC",
+      "oddCravada": 1.92,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/ice-hockey/russia/vhl/1797868800000-dizel-penza-hc-kaluga?c=kJ21kB2I",
+      "origemTip": null
+    },
+    {
       "id": "d1c2a6ea-3e3d-4a97-aa09-15b292508f08",
       "fonteId": "executor",
       "data": "2026-12-21T12:14:00-03:00",
@@ -38853,13 +38885,13 @@
     }
   ],
   "resumo": {
-    "total": 1214,
-    "abertas": 57,
+    "total": 1215,
+    "abertas": 58,
     "resolvidas": 1147,
-    "stake": 26824.54,
+    "stake": 26834.54,
     "lucro": 885.78,
     "roiPct": 3.46,
-    "evMedioPct": 5.72,
+    "evMedioPct": 5.71,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
