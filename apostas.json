@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-21T05:01:25-03:00",
+  "geradoEm": "2026-12-21T05:06:25-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -38754,16 +38754,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/australia/nbl/46944414-tasmania-jackjumpers-adelaide-36ers?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:715594956",
+      "fonteId": "pipeline",
+      "data": "2026-12-21T05:02:00-03:00",
+      "dia": "2026-12-21",
+      "hora": "05:02",
+      "jogo": "Fujian Sturgeons x Nanjing Monkey Kings",
+      "liga": "CBA",
+      "aposta": "Menos de 191.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Stake",
+      "odd": 1.86,
+      "oddJusta": 1.799,
+      "evPct": 3.39,
+      "stake": 8,
+      "moeda": "USDC",
+      "oddCravada": 1.86,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/china/cba/1797852900000-fujian-sturgeons-nanjing-monkey-kings?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1211,
-    "abertas": 51,
+    "total": 1212,
+    "abertas": 52,
     "resolvidas": 1150,
-    "stake": 26927.5,
+    "stake": 26935.5,
     "lucro": 861.6,
     "roiPct": 3.34,
-    "evMedioPct": 5.72,
+    "evMedioPct": 5.71,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
