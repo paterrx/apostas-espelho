@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-22T06:35:22-03:00",
+  "geradoEm": "2026-12-22T06:40:25-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -58551,16 +58551,48 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/7525007",
       "origemTip": null
+    },
+    {
+      "id": "sport:716051091",
+      "fonteId": "pipeline",
+      "data": "2026-12-22T06:40:00-03:00",
+      "dia": "2026-12-22",
+      "hora": "06:40",
+      "jogo": "Beijing Ducks x Jiangsu Dragons",
+      "liga": "CBA",
+      "aposta": "Jiangsu Dragons +19.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Stake",
+      "odd": 1.8,
+      "oddJusta": 1.746,
+      "evPct": 3.09,
+      "stake": 5,
+      "moeda": "USDC",
+      "oddCravada": 1.8,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/china/cba/1797939300000-beijing-ducks-jiangsu-dragons?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1696,
-    "abertas": 21,
+    "total": 1697,
+    "abertas": 22,
     "resolvidas": 1408,
-    "stake": 36836.36,
+    "stake": 36841.36,
     "lucro": 1137.01,
     "roiPct": 3.82,
-    "evMedioPct": 5.93,
+    "evMedioPct": 5.92,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
