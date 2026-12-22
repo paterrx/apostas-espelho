@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-22T15:11:30-03:00",
+  "geradoEm": "2026-12-22T15:16:30-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -59673,7 +59673,7 @@
       "origemTip": null
     },
     {
-      "id": "sem-id-5182cb88c78f8101",
+      "id": "2d2accc6-695e-51db-a942-437eaadbcfbe",
       "fonteId": "pipeline",
       "data": "2026-12-22T15:03:00-03:00",
       "dia": "2026-12-22",
