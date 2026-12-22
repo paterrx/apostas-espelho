@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-22T14:16:26-03:00",
+  "geradoEm": "2026-12-22T14:21:27-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -59255,16 +59255,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/international/eurocup/46988832-aquila-basket-trento-jl-bourg-basket?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:716210425",
+      "fonteId": "pipeline",
+      "data": "2026-12-22T14:19:00-03:00",
+      "dia": "2026-12-22",
+      "hora": "14:19",
+      "jogo": "Kentucky x Sacred Heart",
+      "liga": "NCAA",
+      "aposta": "Mais de 164.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Stake",
+      "odd": 1.99,
+      "oddJusta": 1.922,
+      "evPct": 3.5,
+      "stake": 18,
+      "moeda": "USDC",
+      "oddCravada": 1.99,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/usa/ncaa-regular-season/1797962400000-kentucky-wildcats-sacred-heart-pioneers?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1718,
-    "abertas": 23,
+    "total": 1719,
+    "abertas": 24,
     "resolvidas": 1429,
-    "stake": 37108.1,
+    "stake": 37126.1,
     "lucro": 1215.13,
     "roiPct": 4.05,
-    "evMedioPct": 5.96,
+    "evMedioPct": 5.95,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
