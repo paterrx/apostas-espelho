@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-22T17:41:37-03:00",
+  "geradoEm": "2026-12-22T17:46:37-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -60375,16 +60375,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/ncaa-regular-season/1797973200000-ucla-bruins-uc-riverside-highlanders?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:716277229",
+      "fonteId": "pipeline",
+      "data": "2026-12-22T17:45:00-03:00",
+      "dia": "2026-12-22",
+      "hora": "17:45",
+      "jogo": "UCLA x Cal Riverside",
+      "liga": "NCAA",
+      "aposta": "Cal Riverside +17.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Stake",
+      "odd": 1.75,
+      "oddJusta": 1.698,
+      "evPct": 3.06,
+      "stake": 1,
+      "moeda": "USDC",
+      "oddCravada": 1.75,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/usa/ncaa-regular-season/1797973200000-ucla-bruins-uc-riverside-highlanders?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1753,
-    "abertas": 55,
+    "total": 1754,
+    "abertas": 56,
     "resolvidas": 1432,
-    "stake": 37481.86,
+    "stake": 37482.86,
     "lucro": 1226.39,
     "roiPct": 4.08,
-    "evMedioPct": 5.92,
+    "evMedioPct": 5.91,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
