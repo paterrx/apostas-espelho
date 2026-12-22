@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-22T16:06:32-03:00",
+  "geradoEm": "2026-12-22T16:11:32-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -59929,7 +59929,7 @@
       "origemTip": null
     },
     {
-      "id": "sem-id-daffa10968119f5c",
+      "id": "29b5f69d-277d-5d18-b15a-33ecf8ae2a2a",
       "fonteId": "pipeline",
       "data": "2026-12-22T15:58:00-03:00",
       "dia": "2026-12-22",
@@ -59962,7 +59962,7 @@
     },
     {
       "id": "1fc4e838-26d9-4da8-aff7-800d419400b1",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-22T16:05:00-03:00",
       "dia": "2026-12-22",
       "hora": "16:05",
@@ -59991,13 +59991,45 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37796577",
       "origemTip": null
+    },
+    {
+      "id": "05aa2863-4b49-4d43-9be9-7d5109707c75",
+      "fonteId": "extrato",
+      "data": "2026-12-22T16:06:00-03:00",
+      "dia": "2026-12-22",
+      "hora": "16:06",
+      "jogo": "HC Gherdeina x EK Zeller Eisbaren",
+      "liga": "Alps Hockey League",
+      "aposta": "HC Gherdeina +0.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Cloudbet",
+      "odd": 1.81,
+      "oddJusta": 1.73,
+      "evPct": 4.6,
+      "stake": 7.27,
+      "moeda": "USDC",
+      "oddCravada": 1.78,
+      "derivaPrecoPct": -1.66,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37796577",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1741,
-    "abertas": 44,
+    "total": 1742,
+    "abertas": 45,
     "resolvidas": 1431,
-    "stake": 37413.05,
+    "stake": 37420.32,
     "lucro": 1227.39,
     "roiPct": 4.09,
     "evMedioPct": 5.93,
