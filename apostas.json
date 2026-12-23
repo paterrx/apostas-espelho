@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T12:37:07-03:00",
+  "geradoEm": "2026-12-23T12:42:07-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -59083,7 +59083,7 @@
       "origemTip": null
     },
     {
-      "id": "sem-id-9ab2277724d93cf2",
+      "id": "ab9f674d-11f1-5981-a633-c5b8ec06671d",
       "fonteId": "pipeline",
       "data": "2026-12-23T12:27:00-03:00",
       "dia": "2026-12-23",
@@ -59147,8 +59147,40 @@
       "origemTip": null
     },
     {
-      "id": "9222ad8a-ee00-4c62-8ca6-79fe91a31bde",
+      "id": "41bd730b-1fd6-5a93-ae8e-d572b606325c",
       "fonteId": "pipeline",
+      "data": "2026-12-23T12:29:00-03:00",
+      "dia": "2026-12-23",
+      "hora": "12:29",
+      "jogo": "Vllaznia Shkoder x FK Vora",
+      "liga": "Superliga",
+      "aposta": "Vllaznia Shkoder",
+      "categoria": "vencedor",
+      "lado": "casa",
+      "casa": "Apexium",
+      "odd": 1.838,
+      "oddJusta": 1.784,
+      "evPct": 3,
+      "stake": 5.98,
+      "moeda": "USDC",
+      "oddCravada": 1.838,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://apexiumbet.com/trade/soccer/id1000072072814368",
+      "origemTip": null
+    },
+    {
+      "id": "9222ad8a-ee00-4c62-8ca6-79fe91a31bde",
+      "fonteId": "extrato",
       "data": "2026-12-23T12:31:00-03:00",
       "dia": "2026-12-23",
       "hora": "12:31",
@@ -59180,10 +59212,10 @@
     }
   ],
   "resumo": {
-    "total": 1714,
-    "abertas": 48,
+    "total": 1715,
+    "abertas": 49,
     "resolvidas": 1533,
-    "stake": 36336.28,
+    "stake": 36342.26,
     "lucro": 1019.58,
     "roiPct": 3.28,
     "evMedioPct": 5.93,
