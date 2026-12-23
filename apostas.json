@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T13:57:16-03:00",
+  "geradoEm": "2026-12-23T14:02:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -59467,6 +59467,38 @@
       "origemTip": null
     },
     {
+      "id": "sport:716628991",
+      "fonteId": "pipeline",
+      "data": "2026-12-23T13:48:00-03:00",
+      "dia": "2026-12-23",
+      "hora": "13:48",
+      "jogo": "Galatasaray x Mus 1984 Musspor",
+      "liga": "Türkiye Kupası",
+      "aposta": "Mus 1984 Musspor +4",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Stake",
+      "odd": 1.52,
+      "oddJusta": 1.46,
+      "evPct": 4.1,
+      "stake": 6.03,
+      "moeda": "USDC",
+      "oddCravada": 1.52,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/soccer/turkiye/turkiye-kupasi/1798047000000-galatasaray-istanbul-mus-1984-musspor?c=kJ21kB2I",
+      "origemTip": null
+    },
+    {
       "id": "sport:716627313",
       "fonteId": "pipeline",
       "data": "2026-12-23T13:53:00-03:00",
@@ -59564,10 +59596,10 @@
     }
   ],
   "resumo": {
-    "total": 1726,
-    "abertas": 50,
+    "total": 1727,
+    "abertas": 51,
     "resolvidas": 1542,
-    "stake": 36470.13,
+    "stake": 36476.16,
     "lucro": 1044.57,
     "roiPct": 3.34,
     "evMedioPct": 5.93,
