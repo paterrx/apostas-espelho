@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T16:32:29-03:00",
+  "geradoEm": "2026-12-23T16:37:29-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -60011,6 +60011,38 @@
       "origemTip": null
     },
     {
+      "id": "sport:716685883",
+      "fonteId": "pipeline",
+      "data": "2026-12-23T16:31:00-03:00",
+      "dia": "2026-12-23",
+      "hora": "16:31",
+      "jogo": "AE Sedis (F) x Spar Citylift Girona (F)",
+      "liga": "Liga Femenina W",
+      "aposta": "AE Sedis (F) +7.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Stake",
+      "odd": 1.87,
+      "oddJusta": 1.704,
+      "evPct": 9.7,
+      "stake": 6.65,
+      "moeda": "USDC",
+      "oddCravada": 1.87,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/spain/liga-femenina/1798055100000-ae-sedis-basquet-uni-girona-cb?c=kJ21kB2I",
+      "origemTip": null
+    },
+    {
       "id": "sport:716685541",
       "fonteId": "pipeline",
       "data": "2026-12-23T16:31:00-03:00",
@@ -60044,10 +60076,10 @@
     }
   ],
   "resumo": {
-    "total": 1741,
-    "abertas": 41,
+    "total": 1742,
+    "abertas": 42,
     "resolvidas": 1565,
-    "stake": 36661.25,
+    "stake": 36667.9,
     "lucro": 949.75,
     "roiPct": 3.01,
     "evMedioPct": 5.9,
