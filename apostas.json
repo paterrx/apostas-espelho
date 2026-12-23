@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T11:42:03-03:00",
+  "geradoEm": "2026-12-23T11:47:03-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -58921,16 +58921,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/ncaa-regular-season/1798056000000-connecticut-huskies-georgetown-hoyas?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "cd7ad230-7da4-5030-8ce4-da19ee7daa4f",
+      "fonteId": "pipeline",
+      "data": "2026-12-23T11:36:00-03:00",
+      "dia": "2026-12-23",
+      "hora": "11:36",
+      "jogo": "Tivoli Gardens x Treasure Beach FC",
+      "liga": "Premier League",
+      "aposta": "Menos de 5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Apexium",
+      "odd": 1.614,
+      "oddJusta": 1.556,
+      "evPct": 3.7,
+      "stake": 8.69,
+      "moeda": "USDC",
+      "oddCravada": 1.614,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://apexiumbet.com/trade/soccer/id1000189277708602",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1706,
-    "abertas": 45,
+    "total": 1707,
+    "abertas": 46,
     "resolvidas": 1528,
-    "stake": 36259.01,
+    "stake": 36267.7,
     "lucro": 1001.81,
     "roiPct": 3.23,
-    "evMedioPct": 5.94,
+    "evMedioPct": 5.93,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
