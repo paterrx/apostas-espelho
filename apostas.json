@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T13:32:14-03:00",
+  "geradoEm": "2026-12-23T13:37:15-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -59401,16 +59401,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/international/europe-cup/1798045200000-vef-riga-fribourg-olympic?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:716621176",
+      "fonteId": "pipeline",
+      "data": "2026-12-23T13:34:00-03:00",
+      "dia": "2026-12-23",
+      "hora": "13:34",
+      "jogo": "FC Porto x Baskets Bonn",
+      "liga": "Champions League",
+      "aposta": "Mais de 79.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Stake",
+      "odd": 1.87,
+      "oddJusta": 1.804,
+      "evPct": 3.66,
+      "stake": 15.67,
+      "moeda": "USDC",
+      "oddCravada": 1.87,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/international/champions-league/1798047000000-fc-porto-baskets-bonn?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1721,
-    "abertas": 46,
+    "total": 1722,
+    "abertas": 47,
     "resolvidas": 1542,
-    "stake": 36416.58,
+    "stake": 36432.25,
     "lucro": 1044.57,
     "roiPct": 3.34,
-    "evMedioPct": 5.92,
+    "evMedioPct": 5.91,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
