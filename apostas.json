@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-22T21:41:02-03:00",
+  "geradoEm": "2026-12-22T21:46:03-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -57001,16 +57001,48 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/club-america-w-vs-monterrey-w-45172911",
       "origemTip": null
+    },
+    {
+      "id": "sport:716353672",
+      "fonteId": "pipeline",
+      "data": "2026-12-22T21:42:00-03:00",
+      "dia": "2026-12-22",
+      "hora": "21:42",
+      "jogo": "SMU x Oklahoma",
+      "liga": "NCAA",
+      "aposta": "Mais de 145.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Stake",
+      "odd": 1.99,
+      "oddJusta": 1.932,
+      "evPct": 3,
+      "stake": 2,
+      "moeda": "USDC",
+      "oddCravada": 1.99,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/usa/ncaa-regular-season/1797989400000-smu-mustangs-oklahoma-sooners?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1646,
-    "abertas": 68,
+    "total": 1647,
+    "abertas": 69,
     "resolvidas": 1454,
-    "stake": 35609.26,
+    "stake": 35611.26,
     "lucro": 1132.87,
     "roiPct": 3.73,
-    "evMedioPct": 6,
+    "evMedioPct": 5.99,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
