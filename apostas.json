@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T12:52:09-03:00",
+  "geradoEm": "2026-12-23T12:57:10-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -59241,16 +59241,48 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/international/europe-cup/1798048800000-kk-split-bc-batumi-2010?c=kJ21kB2I",
       "origemTip": null
+    },
+    {
+      "id": "sport:716605729",
+      "fonteId": "pipeline",
+      "data": "2026-12-23T12:56:00-03:00",
+      "dia": "2026-12-23",
+      "hora": "12:56",
+      "jogo": "Vef Riga x Fribourg Olympic",
+      "liga": "FIBA Europe Cup",
+      "aposta": "Mais de 171.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Stake",
+      "odd": 1.79,
+      "oddJusta": 1.736,
+      "evPct": 3.1,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.79,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://stake.com/sports/basketball/international/europe-cup/1798045200000-vef-riga-fribourg-olympic?c=kJ21kB2I",
+      "origemTip": null
     }
   ],
   "resumo": {
-    "total": 1716,
-    "abertas": 49,
+    "total": 1717,
+    "abertas": 50,
     "resolvidas": 1534,
-    "stake": 36362.26,
+    "stake": 36382.26,
     "lucro": 999.58,
     "roiPct": 3.21,
-    "evMedioPct": 5.93,
+    "evMedioPct": 5.92,
     "clvMedioPct": null,
     "clvAmostra": 0
   }
