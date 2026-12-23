@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T03:06:21-03:00",
+  "geradoEm": "2026-12-23T03:11:21-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -57387,6 +57387,38 @@
       "origemTip": null
     },
     {
+      "id": "19ed7bcc-a3af-511f-8982-f053f6baf741",
+      "fonteId": "pipeline",
+      "data": "2026-12-23T02:59:00-03:00",
+      "dia": "2026-12-23",
+      "hora": "02:59",
+      "jogo": "Ningbo Rockets x Zhejiang Golden Bulls",
+      "liga": "CBA",
+      "aposta": "Menos de 168.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Apexium",
+      "odd": 1.86,
+      "oddJusta": 1.801,
+      "evPct": 3.28,
+      "stake": 18.04,
+      "moeda": "USDC",
+      "oddCravada": 1.86,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "clv_sem_permissao",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://apexiumbet.com/trade/basketball/id1100156674786640",
+      "origemTip": null
+    },
+    {
       "id": "sport:716419804",
       "fonteId": "pipeline",
       "data": "2026-12-23T03:00:00-03:00",
@@ -57420,10 +57452,10 @@
     }
   ],
   "resumo": {
-    "total": 1659,
-    "abertas": 75,
+    "total": 1660,
+    "abertas": 76,
     "resolvidas": 1455,
-    "stake": 35724.68,
+    "stake": 35742.72,
     "lucro": 1113.21,
     "roiPct": 3.67,
     "evMedioPct": 5.99,
