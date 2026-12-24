@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T11:22:16-03:00",
+  "geradoEm": "2026-12-24T11:27:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68465,10 +68465,10 @@
       "moeda": "USDC",
       "oddCravada": 2.03,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.037,
+      "clvPct": -2.8,
+      "clv": -0.027999999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68477,10 +68477,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/khaitan-vs-al-tadamon-sc-45095684",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j25",
+      "clvOdd": 1.98,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "59df7953-3af9-49be-894f-55728531d3f0",
@@ -68563,7 +68563,7 @@
     "lucro": 791.77,
     "roiPct": 2.47,
     "evMedioPct": 5.89,
-    "clvMedioPct": 0.07,
-    "clvAmostra": 31
+    "clvMedioPct": -0.02,
+    "clvAmostra": 32
   }
 }
