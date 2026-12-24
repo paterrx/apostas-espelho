@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T00:06:30-03:00",
+  "geradoEm": "2026-12-24T00:11:30-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -67241,10 +67241,10 @@
       "moeda": "USDC",
       "oddCravada": 1.907,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.827,
+      "clvPct": 4.38,
+      "clv": 0.0438,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67253,10 +67253,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720054",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j12",
+      "clvOdd": 1.907,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716759498",
@@ -67289,7 +67289,7 @@
       "liquidacao": "ganha",
       "link": "https://stake.com/sports/basketball/usa/nba/1798074000000-milwaukee-bucks-minnesota-timberwolves?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j12",
+      "clvEvento": "j13",
       "clvOdd": 1.8,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67313,10 +67313,10 @@
       "moeda": "USDC",
       "oddCravada": 1.93,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.806,
+      "clvPct": 6.87,
+      "clv": 0.0687,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67325,10 +67325,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798081200000-los-angeles-lakers-denver-nuggets?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j14",
+      "clvOdd": 1.93,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "6cef2843-5c77-5f2e-a143-1ce71f4f7e78",
@@ -67361,7 +67361,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720034",
       "origemTip": null,
-      "clvEvento": "j13",
+      "clvEvento": "j15",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67397,7 +67397,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798077600000-phoenix-suns-indiana-pacers?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j14",
+      "clvEvento": "j16",
       "clvOdd": 1.74,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67433,7 +67433,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798074000000-memphis-grizzlies-toronto-raptors?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j15",
+      "clvEvento": "j17",
       "clvOdd": 1.76,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67591,7 +67591,7 @@
     "lucro": 838.41,
     "roiPct": 2.63,
     "evMedioPct": 5.9,
-    "clvMedioPct": 1.05,
-    "clvAmostra": 17
+    "clvMedioPct": 1.53,
+    "clvAmostra": 19
   }
 }
