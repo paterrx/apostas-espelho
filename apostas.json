@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T21:31:23-03:00",
+  "geradoEm": "2026-12-23T21:36:23-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -66917,10 +66917,10 @@
       "moeda": "USDC",
       "oddCravada": 1.53,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.242,
+      "clvPct": 23.19,
+      "clv": 0.23190000000000002,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -66929,10 +66929,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/chile/liga-nacional/1798072200000-cd-valdivia-cd-colegio-los-leones?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j5",
+      "clvOdd": 1.53,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716675806",
@@ -66965,7 +66965,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/international/champions-league/1798054200000-cb-malaga-bc-juventus-utena?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j5",
+      "clvEvento": "j6",
       "clvOdd": 1.78,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67037,7 +67037,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/spain/liga-femenina/1798055100000-ae-sedis-basquet-uni-girona-cb?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j6",
+      "clvEvento": "j7",
       "clvOdd": 1.9,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67109,7 +67109,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/italy/serie-a2/1798056000000-elachem-vigevano-1955-basket-mestre-1958?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j7",
+      "clvEvento": "j8",
       "clvOdd": 1.84,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67217,7 +67217,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064874703354",
       "origemTip": null,
-      "clvEvento": "j8",
+      "clvEvento": "j9",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67411,7 +67411,7 @@
     "lucro": 906.76,
     "roiPct": 2.86,
     "evMedioPct": 5.9,
-    "clvMedioPct": -0.58,
-    "clvAmostra": 8
+    "clvMedioPct": 2.06,
+    "clvAmostra": 9
   }
 }
