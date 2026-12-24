@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T08:32:06-03:00",
+  "geradoEm": "2026-12-24T08:37:07-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -67748,7 +67748,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67760,7 +67760,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "sport:716902774",
@@ -67784,7 +67784,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67796,7 +67796,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "sport:716918913",
@@ -67817,10 +67817,10 @@
       "moeda": "USDC",
       "oddCravada": 1.85,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.897,
+      "clvPct": -2.48,
+      "clv": -0.0248,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67829,10 +67829,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/china/cba/1798112100000-beijing-royal-fighters-qingdao-eagles?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j19",
+      "clvOdd": 1.85,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716917714",
@@ -67853,10 +67853,10 @@
       "moeda": "USDC",
       "oddCravada": 1.89,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.716,
+      "clvPct": 10.14,
+      "clv": 0.1014,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67865,10 +67865,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/china/cba/1798112100000-beijing-royal-fighters-qingdao-eagles?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j19",
+      "clvOdd": 1.89,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716929941",
@@ -67997,10 +67997,10 @@
       "moeda": "USDC",
       "oddCravada": 1.883,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.883,
+      "clvPct": 0,
+      "clv": 0,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68009,10 +68009,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674787044",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j19",
+      "clvOdd": 1.883,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716944998",
@@ -68081,7 +68081,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/soccer/turkiye/turkiye-kupasi/1798106400000-gaziantep-fk-balikesirspor?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j19",
+      "clvEvento": "j20",
       "clvOdd": 1.68,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68117,7 +68117,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/volleyball/republic-of-korea/v-league/46964637-kb-stars-daejeon-bluefangs?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j20",
+      "clvEvento": "j21",
       "clvOdd": 1.5,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68311,7 +68311,7 @@
     "lucro": 797.83,
     "roiPct": 2.49,
     "evMedioPct": 5.9,
-    "clvMedioPct": 1.11,
-    "clvAmostra": 23
+    "clvMedioPct": 1.27,
+    "clvAmostra": 26
   }
 }
