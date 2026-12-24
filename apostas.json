@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T13:42:25-03:00",
+  "geradoEm": "2026-12-24T13:47:25-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68285,10 +68285,10 @@
       "moeda": "USDC",
       "oddCravada": 1.68,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.882,
+      "clvPct": -10.73,
+      "clv": -0.1073,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68297,10 +68297,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/soccer/kuwait/emir-cup/1798128300000-kuwait-sc-al-fahaheel?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j26",
+      "clvOdd": 1.68,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "1e9c16b2-4687-5d5b-893c-718e75fbff95",
@@ -68321,10 +68321,10 @@
       "moeda": "USDC",
       "oddCravada": 2.714,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 3.374,
+      "clvPct": -19.56,
+      "clv": -0.1956,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68333,10 +68333,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1002565777713124",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j26",
+      "clvOdd": 2.714,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716977897",
@@ -68369,7 +68369,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/soccer/turkiye/turkiye-kupasi/1798128000000-trabzonspor-sebat-genclik-spor?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j26",
+      "clvEvento": "j27",
       "clvOdd": 1.9,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68477,7 +68477,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/khaitan-vs-al-tadamon-sc-45095684",
       "origemTip": null,
-      "clvEvento": "j27",
+      "clvEvento": "j28",
       "clvOdd": 1.98,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -68563,7 +68563,7 @@
     "lucro": 791.77,
     "roiPct": 2.47,
     "evMedioPct": 5.89,
-    "clvMedioPct": 0.17,
-    "clvAmostra": 35
+    "clvMedioPct": -0.66,
+    "clvAmostra": 37
   }
 }
