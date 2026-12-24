@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T22:56:27-03:00",
+  "geradoEm": "2026-12-23T23:01:27-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -67169,10 +67169,10 @@
       "moeda": "USDC",
       "oddCravada": 1.72,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.596,
+      "clvPct": 5.89,
+      "clv": 0.058899999999999994,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67181,10 +67181,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/alajuelense-vs-cartagines-45487594",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j10",
+      "clvOdd": 1.69,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "5dde7efb-819a-57b0-86e6-144eb4a203c1",
@@ -67217,7 +67217,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064874703354",
       "origemTip": null,
-      "clvEvento": "j10",
+      "clvEvento": "j11",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67289,7 +67289,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798074000000-milwaukee-bucks-minnesota-timberwolves?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j11",
+      "clvEvento": "j12",
       "clvOdd": 1.8,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67361,7 +67361,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720034",
       "origemTip": null,
-      "clvEvento": "j12",
+      "clvEvento": "j13",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67433,7 +67433,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798074000000-memphis-grizzlies-toronto-raptors?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j13",
+      "clvEvento": "j14",
       "clvOdd": 1.76,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67483,7 +67483,7 @@
     "lucro": 823.41,
     "roiPct": 2.59,
     "evMedioPct": 5.9,
-    "clvMedioPct": 1.18,
-    "clvAmostra": 15
+    "clvMedioPct": 1.47,
+    "clvAmostra": 16
   }
 }
