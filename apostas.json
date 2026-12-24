@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-23T21:41:23-03:00",
+  "geradoEm": "2026-12-23T21:46:24-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -66737,10 +66737,10 @@
       "moeda": "USDC",
       "oddCravada": 1.915,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.048,
+      "clvPct": -6.49,
+      "clv": -0.0649,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -66749,10 +66749,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720042",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j3",
+      "clvOdd": 1.915,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716670577",
@@ -66773,10 +66773,10 @@
       "moeda": "USDC",
       "oddCravada": 1.86,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.799,
+      "clvPct": 3.39,
+      "clv": 0.0339,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -66785,10 +66785,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798072200000-philadelphia-76ers-houston-rockets?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j3",
+      "clvOdd": 1.86,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "37d806b0-bce5-483e-a066-f0ac9a5fbe6e",
@@ -66821,7 +66821,7 @@
       "liquidacao": "perdida",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/england-elite-league/37840173",
       "origemTip": null,
-      "clvEvento": "j3",
+      "clvEvento": "j4",
       "clvOdd": 1.92,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -66857,7 +66857,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/international/euroleague/1798054200000-olimpia-milano-paris-basketball?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j4",
+      "clvEvento": "j5",
       "clvOdd": 1.99,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -66881,10 +66881,10 @@
       "moeda": "USDC",
       "oddCravada": 2.04,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.025,
+      "clvPct": 0.74,
+      "clv": 0.0074,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -66893,10 +66893,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798072200000-philadelphia-76ers-houston-rockets?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j3",
+      "clvOdd": 2.04,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716675187",
@@ -66929,7 +66929,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/chile/liga-nacional/1798072200000-cd-valdivia-cd-colegio-los-leones?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j5",
+      "clvEvento": "j6",
       "clvOdd": 1.53,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -66965,7 +66965,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/international/champions-league/1798054200000-cb-malaga-bc-juventus-utena?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j6",
+      "clvEvento": "j7",
       "clvOdd": 1.78,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67037,7 +67037,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/spain/liga-femenina/1798055100000-ae-sedis-basquet-uni-girona-cb?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j7",
+      "clvEvento": "j8",
       "clvOdd": 1.9,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67109,7 +67109,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/italy/serie-a2/1798056000000-elachem-vigevano-1955-basket-mestre-1958?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j8",
+      "clvEvento": "j9",
       "clvOdd": 1.84,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67217,7 +67217,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064874703354",
       "origemTip": null,
-      "clvEvento": "j9",
+      "clvEvento": "j10",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -67349,10 +67349,10 @@
       "moeda": "USDC",
       "oddCravada": 1.978,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.945,
+      "clvPct": 1.7,
+      "clv": 0.017,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67361,10 +67361,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720034",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j11",
+      "clvOdd": 1.978,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716804949",
@@ -67411,7 +67411,7 @@
     "lucro": 906.76,
     "roiPct": 2.86,
     "evMedioPct": 5.9,
-    "clvMedioPct": 2.06,
-    "clvAmostra": 9
+    "clvMedioPct": 1.37,
+    "clvAmostra": 13
   }
 }
