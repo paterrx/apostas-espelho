@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T00:41:32-03:00",
+  "geradoEm": "2026-12-24T00:46:32-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -67496,7 +67496,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67508,7 +67508,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "sport:716845360",
@@ -67529,10 +67529,10 @@
       "moeda": "USDC",
       "oddCravada": 1.93,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.288,
+      "clvPct": -15.65,
+      "clv": -0.1565,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67541,10 +67541,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798083000000-la-clippers-golden-state-warriors?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j18",
+      "clvOdd": 1.93,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716855582",
@@ -67565,10 +67565,10 @@
       "moeda": "USDC",
       "oddCravada": 1.81,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.675,
+      "clvPct": 8.06,
+      "clv": 0.0806,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -67577,10 +67577,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/basketball/usa/nba/1798083000000-la-clippers-golden-state-warriors?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j18",
+      "clvOdd": 1.81,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -67591,7 +67591,7 @@
     "lucro": 838.41,
     "roiPct": 2.63,
     "evMedioPct": 5.9,
-    "clvMedioPct": 1.53,
-    "clvAmostra": 19
+    "clvMedioPct": 1.03,
+    "clvAmostra": 21
   }
 }
