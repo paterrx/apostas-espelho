@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T12:57:22-03:00",
+  "geradoEm": "2026-12-24T13:02:23-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68357,10 +68357,10 @@
       "moeda": "USDC",
       "oddCravada": 1.9,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.762,
+      "clvPct": 7.83,
+      "clv": 0.0783,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68369,10 +68369,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/soccer/turkiye/turkiye-kupasi/1798128000000-trabzonspor-sebat-genclik-spor?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j26",
+      "clvOdd": 1.9,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716975763",
@@ -68477,7 +68477,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/khaitan-vs-al-tadamon-sc-45095684",
       "origemTip": null,
-      "clvEvento": "j26",
+      "clvEvento": "j27",
       "clvOdd": 1.98,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -68540,7 +68540,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68552,7 +68552,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     }
   ],
   "resumo": {
@@ -68563,7 +68563,7 @@
     "lucro": 791.77,
     "roiPct": 2.47,
     "evMedioPct": 5.89,
-    "clvMedioPct": -0.05,
-    "clvAmostra": 34
+    "clvMedioPct": 0.17,
+    "clvAmostra": 35
   }
 }
