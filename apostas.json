@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T14:27:29-03:00",
+  "geradoEm": "2026-12-24T14:32:29-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68396,7 +68396,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68408,7 +68408,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "sem-id-21025c262a64e9b9",
@@ -68429,10 +68429,10 @@
       "moeda": "USDC",
       "oddCravada": 1.974,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.811,
+      "clvPct": 9,
+      "clv": 0.09,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68441,10 +68441,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000009677499748",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j28",
+      "clvOdd": 1.974,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "463509667",
@@ -68477,7 +68477,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/khaitan-vs-al-tadamon-sc-45095684",
       "origemTip": null,
-      "clvEvento": "j28",
+      "clvEvento": "j29",
       "clvOdd": 1.98,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -68563,7 +68563,7 @@
     "lucro": 791.77,
     "roiPct": 2.47,
     "evMedioPct": 5.89,
-    "clvMedioPct": -0.66,
-    "clvAmostra": 37
+    "clvMedioPct": -0.4,
+    "clvAmostra": 38
   }
 }
