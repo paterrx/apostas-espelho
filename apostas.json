@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-24T11:27:16-03:00",
+  "geradoEm": "2026-12-24T11:32:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68033,10 +68033,10 @@
       "moeda": "USDC",
       "oddCravada": 1.55,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.627,
+      "clvPct": -4.73,
+      "clv": -0.0473,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68045,10 +68045,10 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/ice-hockey/russia/vhl/1798122600000-izhstal-izhevsk-neftyanik-almetyevsk?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j21",
+      "clvOdd": 1.55,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:716952762",
@@ -68081,7 +68081,7 @@
       "liquidacao": "ganha",
       "link": "https://stake.com/sports/soccer/turkiye/turkiye-kupasi/1798106400000-gaziantep-fk-balikesirspor?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j21",
+      "clvEvento": "j22",
       "clvOdd": 1.68,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68117,7 +68117,7 @@
       "liquidacao": "aberta",
       "link": "https://stake.com/sports/volleyball/republic-of-korea/v-league/46964637-kb-stars-daejeon-bluefangs?c=kJ21kB2I",
       "origemTip": null,
-      "clvEvento": "j22",
+      "clvEvento": "j23",
       "clvOdd": 1.5,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68225,7 +68225,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/keciorengucu-vs-kocaelispor-45122280",
       "origemTip": null,
-      "clvEvento": "j23",
+      "clvEvento": "j24",
       "clvOdd": 1.57,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -68261,7 +68261,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-jazeera-amman-vs-al-arabi-fc-45396403",
       "origemTip": null,
-      "clvEvento": "j24",
+      "clvEvento": "j25",
       "clvOdd": 2.03,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -68477,7 +68477,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/khaitan-vs-al-tadamon-sc-45095684",
       "origemTip": null,
-      "clvEvento": "j25",
+      "clvEvento": "j26",
       "clvOdd": 1.98,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -68501,10 +68501,10 @@
       "moeda": "USDC",
       "oddCravada": 2.02,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.949,
+      "clvPct": 3.64,
+      "clv": 0.0364,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68513,10 +68513,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37835780",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j21",
+      "clvOdd": 2.02,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "sport:717025696",
@@ -68563,7 +68563,7 @@
     "lucro": 791.77,
     "roiPct": 2.47,
     "evMedioPct": 5.89,
-    "clvMedioPct": -0.02,
-    "clvAmostra": 32
+    "clvMedioPct": -0.05,
+    "clvAmostra": 34
   }
 }
