@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-25T10:30:43-03:00",
+  "geradoEm": "2026-12-25T10:35:43-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68789,10 +68789,10 @@
       "moeda": "USDC",
       "oddCravada": 2.69,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.807,
+      "clvPct": -4.17,
+      "clv": -0.0417,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68801,10 +68801,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37849593",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j32",
+      "clvOdd": 2.69,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "1151328",
@@ -68837,7 +68837,7 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21327498",
       "origemTip": null,
-      "clvEvento": "j32",
+      "clvEvento": "j33",
       "clvOdd": 2.5,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68909,7 +68909,7 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21308278",
       "origemTip": null,
-      "clvEvento": "j33",
+      "clvEvento": "j34",
       "clvOdd": 2.7,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68923,7 +68923,7 @@
     "lucro": 723.37,
     "roiPct": 2.23,
     "evMedioPct": 6.02,
-    "clvMedioPct": 0.22,
-    "clvAmostra": 43
+    "clvMedioPct": 0.12,
+    "clvAmostra": 44
   }
 }
