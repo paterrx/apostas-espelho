@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-25T08:35:32-03:00",
+  "geradoEm": "2026-12-25T08:40:32-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68576,7 +68576,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "linha_fora_da_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68588,7 +68588,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "b1766f31-8c59-5b17-9361-226fcec0d884",
@@ -68612,7 +68612,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68624,7 +68624,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "ad4a1ab4-4e60-52d0-b62b-e731e7e4a7a0",
@@ -68717,10 +68717,10 @@
       "moeda": "USDC",
       "oddCravada": 2.03,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.92,
+      "clvPct": 5.73,
+      "clv": 0.057300000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68729,10 +68729,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37864271",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j30",
+      "clvOdd": 2.03,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "1151207",
@@ -68769,17 +68769,53 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "3877f2ea-1d9d-4610-a21d-5285c53aad61",
+      "fonteId": "pipeline",
+      "data": "2026-12-25T08:39:00-03:00",
+      "dia": "2026-12-25",
+      "hora": "08:39",
+      "jogo": "Zauralye Kurgan x HC Norilsk",
+      "liga": "VHL",
+      "aposta": "Zauralye Kurgan -0.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Cloudbet",
+      "odd": 2.69,
+      "oddJusta": 2.589,
+      "evPct": 3.9,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 2.69,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37849593",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1790,
-    "abertas": 12,
+    "total": 1791,
+    "abertas": 13,
     "resolvidas": 1636,
-    "stake": 37269.83,
+    "stake": 37289.83,
     "lucro": 723.11,
     "roiPct": 2.23,
-    "evMedioPct": 6.03,
-    "clvMedioPct": -0.4,
-    "clvAmostra": 38
+    "evMedioPct": 6.02,
+    "clvMedioPct": -0.24,
+    "clvAmostra": 39
   }
 }
