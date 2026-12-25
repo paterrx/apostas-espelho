@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-25T09:00:33-03:00",
+  "geradoEm": "2026-12-25T09:05:33-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68825,10 +68825,10 @@
       "moeda": "USDC",
       "oddCravada": 2.5,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.458,
+      "clvPct": 1.71,
+      "clv": 0.0171,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68837,10 +68837,10 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21327498",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j31",
+      "clvOdd": 2.5,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -68851,7 +68851,7 @@
     "lucro": 723.11,
     "roiPct": 2.23,
     "evMedioPct": 6.02,
-    "clvMedioPct": -0.24,
-    "clvAmostra": 39
+    "clvMedioPct": -0.2,
+    "clvAmostra": 40
   }
 }
