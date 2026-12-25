@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-25T12:45:51-03:00",
+  "geradoEm": "2026-12-25T12:50:51-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68969,10 +68969,10 @@
       "moeda": "USDC",
       "oddCravada": 1.51,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.5,
+      "clvPct": 0.67,
+      "clv": 0.0067,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68981,10 +68981,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-nasr-omn-vs-fanja-45168348",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j36",
+      "clvOdd": 1.51,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "137ae861-031d-44fc-9029-99822963b9b4",
@@ -69031,7 +69031,7 @@
     "lucro": 723.37,
     "roiPct": 2.23,
     "evMedioPct": 6.03,
-    "clvMedioPct": 0.14,
-    "clvAmostra": 46
+    "clvMedioPct": 0.15,
+    "clvAmostra": 47
   }
 }
