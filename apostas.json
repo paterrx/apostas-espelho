@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-25T11:00:45-03:00",
+  "geradoEm": "2026-12-25T11:05:45-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68645,10 +68645,10 @@
       "moeda": "USDC",
       "oddCravada": 2.948,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.844,
+      "clvPct": 3.66,
+      "clv": 0.0366,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68657,10 +68657,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000092976638436",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j30",
+      "clvOdd": 2.948,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "c7b29f70-e106-5b59-8a5a-3cc61d934966",
@@ -68681,10 +68681,10 @@
       "moeda": "USDC",
       "oddCravada": 1.623,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.608,
+      "clvPct": 0.93,
+      "clv": 0.009300000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68693,10 +68693,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000092976638436",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j30",
+      "clvOdd": 1.623,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "bf7a5bf6-afce-4a49-b118-862849d33e54",
@@ -68729,7 +68729,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37864271",
       "origemTip": null,
-      "clvEvento": "j30",
+      "clvEvento": "j31",
       "clvOdd": 2.03,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -68765,7 +68765,7 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21351777",
       "origemTip": null,
-      "clvEvento": "j31",
+      "clvEvento": "j32",
       "clvOdd": 2.45,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68801,7 +68801,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37849593",
       "origemTip": null,
-      "clvEvento": "j32",
+      "clvEvento": "j33",
       "clvOdd": 2.69,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -68837,7 +68837,7 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21327498",
       "origemTip": null,
-      "clvEvento": "j33",
+      "clvEvento": "j34",
       "clvOdd": 2.5,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68873,7 +68873,7 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21351777",
       "origemTip": null,
-      "clvEvento": "j31",
+      "clvEvento": "j32",
       "clvOdd": 2.2,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68909,7 +68909,7 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21308278",
       "origemTip": null,
-      "clvEvento": "j34",
+      "clvEvento": "j35",
       "clvOdd": 2.7,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68923,7 +68923,7 @@
     "lucro": 723.37,
     "roiPct": 2.23,
     "evMedioPct": 6.02,
-    "clvMedioPct": 0.12,
-    "clvAmostra": 44
+    "clvMedioPct": 0.22,
+    "clvAmostra": 46
   }
 }
