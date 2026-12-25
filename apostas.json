@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-25T09:30:35-03:00",
+  "geradoEm": "2026-12-25T09:35:35-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68753,10 +68753,10 @@
       "moeda": "USDC",
       "oddCravada": 2.45,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.256,
+      "clvPct": 8.6,
+      "clv": 0.086,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68765,10 +68765,10 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21351777",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j31",
+      "clvOdd": 2.45,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "3877f2ea-1d9d-4610-a21d-5285c53aad61",
@@ -68837,7 +68837,7 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21327498",
       "origemTip": null,
-      "clvEvento": "j31",
+      "clvEvento": "j32",
       "clvOdd": 2.5,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -68861,10 +68861,10 @@
       "moeda": "USDC",
       "oddCravada": 2.2,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.128,
+      "clvPct": 3.38,
+      "clv": 0.0338,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68873,10 +68873,10 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21351777",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j31",
+      "clvOdd": 2.2,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "1151411",
@@ -68897,10 +68897,10 @@
       "moeda": "USDC",
       "oddCravada": 2.7,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.562,
+      "clvPct": 5.39,
+      "clv": 0.053899999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -68909,10 +68909,10 @@
       "liquidacao": "aberta",
       "link": "https://wncopa.com/match/21308278",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j33",
+      "clvOdd": 2.7,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -68923,7 +68923,7 @@
     "lucro": 723.37,
     "roiPct": 2.23,
     "evMedioPct": 6.02,
-    "clvMedioPct": -0.2,
-    "clvAmostra": 40
+    "clvMedioPct": 0.22,
+    "clvAmostra": 43
   }
 }
