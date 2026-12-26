@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T10:57:54-03:00",
+  "geradoEm": "2026-12-26T11:02:59-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -69329,10 +69329,10 @@
       "moeda": "USDC",
       "oddCravada": 1.61,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.552,
+      "clvPct": 3.74,
+      "clv": 0.0374,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69341,10 +69341,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37863847",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j41",
+      "clvOdd": 1.61,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "465564267",
@@ -69629,7 +69629,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37876858",
       "origemTip": null,
-      "clvEvento": "j41",
+      "clvEvento": "j42",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -69836,7 +69836,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69848,7 +69848,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "465953888",
@@ -69967,7 +69967,7 @@
     "lucro": 729.5,
     "roiPct": 2.24,
     "evMedioPct": 6.08,
-    "clvMedioPct": 1.18,
-    "clvAmostra": 54
+    "clvMedioPct": 1.22,
+    "clvAmostra": 55
   }
 }
