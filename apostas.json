@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T06:07:30-03:00",
+  "geradoEm": "2026-12-26T06:12:31-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -69383,7 +69383,7 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "sem-id-34e941c13ddff474",
+      "id": "3ce4375f-6e0f-5263-818f-1010ca9b974e",
       "fonteId": "pipeline",
       "data": "2026-12-26T05:59:00-03:00",
       "dia": "2026-12-26",
@@ -69420,7 +69420,7 @@
     },
     {
       "id": "7f13d588-56d0-48f9-99be-ca0a18740b51",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-26T06:04:00-03:00",
       "dia": "2026-12-26",
       "hora": "06:04",
@@ -69435,8 +69435,8 @@
       "evPct": 3.59,
       "stake": 1,
       "moeda": "USDC",
-      "oddCravada": 1.53,
-      "derivaPrecoPct": 0,
+      "oddCravada": 1.5,
+      "derivaPrecoPct": -1.96,
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
@@ -69456,7 +69456,7 @@
     },
     {
       "id": "8fc8abff-7412-4ec5-a139-4eab199a2fff",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-26T06:06:00-03:00",
       "dia": "2026-12-26",
       "hora": "06:06",
