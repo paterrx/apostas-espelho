@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T11:08:00-03:00",
+  "geradoEm": "2026-12-26T11:13:00-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -69905,10 +69905,10 @@
       "moeda": "USDC",
       "oddCravada": 2.81,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.591,
+      "clvPct": 8.45,
+      "clv": 0.08449999999999999,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69917,10 +69917,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37891160",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j43",
+      "clvOdd": 2.81,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "3af247d3-c7dc-4186-924d-c22ebc592dc4",
@@ -69941,10 +69941,10 @@
       "moeda": "USDC",
       "oddCravada": 1.8,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.691,
+      "clvPct": 6.45,
+      "clv": 0.0645,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69953,10 +69953,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37891160",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j43",
+      "clvOdd": 1.8,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -69967,7 +69967,7 @@
     "lucro": 729.5,
     "roiPct": 2.24,
     "evMedioPct": 6.08,
-    "clvMedioPct": 1.22,
-    "clvAmostra": 55
+    "clvMedioPct": 1.44,
+    "clvAmostra": 57
   }
 }
