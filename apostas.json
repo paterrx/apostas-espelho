@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T09:57:47-03:00",
+  "geradoEm": "2026-12-26T10:02:48-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -69224,7 +69224,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69236,7 +69236,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "47a09d46-788c-5879-8ef3-e8546472fd66",
@@ -69257,10 +69257,10 @@
       "moeda": "USDC",
       "oddCravada": 2.909,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.858,
+      "clvPct": 56.57,
+      "clv": 0.5657,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69269,10 +69269,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000151877464094",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j40",
+      "clvOdd": 2.909,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "d3c9a034-73cc-4eb9-bcfc-8d13afde572c",
@@ -69440,7 +69440,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69452,7 +69452,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "8fc8abff-7412-4ec5-a139-4eab199a2fff",
@@ -69584,7 +69584,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69596,7 +69596,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "53ee0035-6d24-4c15-adb4-09c009f2fdf1",
@@ -69629,7 +69629,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37876858",
       "origemTip": null,
-      "clvEvento": "j40",
+      "clvEvento": "j41",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -69725,10 +69725,10 @@
       "moeda": "USDC",
       "oddCravada": 1.7,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.558,
+      "clvPct": 8.47,
+      "clv": 0.08470000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69737,10 +69737,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-khor-vs-al-rayyan-45225480",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j40",
+      "clvOdd": 1.69,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "465800771",
@@ -69761,10 +69761,10 @@
       "moeda": "USDC",
       "oddCravada": 2.66,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.397,
+      "clvPct": 10.97,
+      "clv": 0.1097,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69773,10 +69773,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-khor-vs-al-rayyan-45225480",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j40",
+      "clvOdd": 2.66,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "d396a697-0c60-4d6f-8530-cff7e74af790",
@@ -69800,7 +69800,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69812,7 +69812,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     }
   ],
   "resumo": {
@@ -69823,7 +69823,7 @@
     "lucro": 728.71,
     "roiPct": 2.24,
     "evMedioPct": 6.08,
-    "clvMedioPct": -0.24,
-    "clvAmostra": 51
+    "clvMedioPct": 1.18,
+    "clvAmostra": 54
   }
 }
