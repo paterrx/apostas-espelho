@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T11:58:02-03:00",
+  "geradoEm": "2026-12-26T12:03:03-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -69476,7 +69476,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69488,7 +69488,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "465624456",
@@ -69509,10 +69509,10 @@
       "moeda": "USDC",
       "oddCravada": 1.89,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.778,
+      "clvPct": 5.17,
+      "clv": 0.051699999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69521,10 +69521,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/glentoran-vs-linfield-45225388",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j43",
+      "clvOdd": 1.87,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "d5ad3cdf-376b-4f7b-9acc-d6ac57e40cd5",
@@ -69545,10 +69545,10 @@
       "moeda": "USDC",
       "oddCravada": 1.68,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.789,
+      "clvPct": -6.09,
+      "clv": -0.060899999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69557,10 +69557,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/slovakia-extraliga/37845693",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j44",
+      "clvOdd": 1.68,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "b092a225-8c3f-4bc6-b37b-3d6184919302",
@@ -69629,7 +69629,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37876858",
       "origemTip": null,
-      "clvEvento": "j43",
+      "clvEvento": "j45",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -69665,7 +69665,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/cambrian-united-vs-cardiff-metropolitan-45406094",
       "origemTip": null,
-      "clvEvento": "j44",
+      "clvEvento": "j46",
       "clvOdd": 1.88,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -69869,10 +69869,10 @@
       "moeda": "USDC",
       "oddCravada": 1.62,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.564,
+      "clvPct": -0.26,
+      "clv": -0.0026,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69881,10 +69881,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/kelty-hearts-vs-stirling-albion-45284684",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j47",
+      "clvOdd": 1.56,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "4e461d82-c9ae-40ee-92e8-dab42d237688",
@@ -69917,7 +69917,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37891160",
       "origemTip": null,
-      "clvEvento": "j45",
+      "clvEvento": "j48",
       "clvOdd": 2.81,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -69953,7 +69953,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37891160",
       "origemTip": null,
-      "clvEvento": "j45",
+      "clvEvento": "j48",
       "clvOdd": 1.8,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -69977,10 +69977,10 @@
       "moeda": "USDC",
       "oddCravada": 1.565,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.525,
+      "clvPct": 2.62,
+      "clv": 0.0262,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69989,10 +69989,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000084676937400",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j49",
+      "clvOdd": 1.565,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-0eb4f62078c5aeff",
@@ -70013,10 +70013,10 @@
       "moeda": "USDC",
       "oddCravada": 1.643,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.624,
+      "clvPct": 1.17,
+      "clv": 0.011699999999999999,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70025,10 +70025,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000003672201790",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j50",
+      "clvOdd": 1.643,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-d6a81328ab221629",
@@ -70049,10 +70049,10 @@
       "moeda": "USDC",
       "oddCravada": 1.877,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.842,
+      "clvPct": 1.9,
+      "clv": 0.019,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70061,10 +70061,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000001772221522",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j51",
+      "clvOdd": 1.877,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "d1317ecd-8b16-4d2c-a7dd-68417dfd2e23",
@@ -70111,7 +70111,7 @@
     "lucro": 730.83,
     "roiPct": 2.24,
     "evMedioPct": 6.07,
-    "clvMedioPct": 1.48,
-    "clvAmostra": 59
+    "clvMedioPct": 1.41,
+    "clvAmostra": 65
   }
 }
