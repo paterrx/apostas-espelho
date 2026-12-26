@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T14:58:23-03:00",
+  "geradoEm": "2026-12-26T15:03:27-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -70301,10 +70301,10 @@
       "moeda": "USDC",
       "oddCravada": 1.838,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.784,
+      "clvPct": 3.03,
+      "clv": 0.030299999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70313,10 +70313,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000037076189646",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j54",
+      "clvOdd": 1.838,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-f1386fa93de421dd",
@@ -70399,7 +70399,7 @@
     "lucro": 705.23,
     "roiPct": 2.16,
     "evMedioPct": 6.07,
-    "clvMedioPct": 1.59,
-    "clvAmostra": 69
+    "clvMedioPct": 1.61,
+    "clvAmostra": 70
   }
 }
