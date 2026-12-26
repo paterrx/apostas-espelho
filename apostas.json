@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T11:28:01-03:00",
+  "geradoEm": "2026-12-26T11:33:01-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -69365,10 +69365,10 @@
       "moeda": "USDC",
       "oddCravada": 1.76,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.799,
+      "clvPct": -2.17,
+      "clv": -0.0217,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69377,10 +69377,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/llandudno-vs-colwyn-bay-45406230",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j42",
+      "clvOdd": 1.76,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "3ce4375f-6e0f-5263-818f-1010ca9b974e",
@@ -69629,7 +69629,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37876858",
       "origemTip": null,
-      "clvEvento": "j42",
+      "clvEvento": "j43",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -69653,10 +69653,10 @@
       "moeda": "USDC",
       "oddCravada": 1.88,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.756,
+      "clvPct": 7.06,
+      "clv": 0.0706,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -69665,10 +69665,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/cambrian-united-vs-cardiff-metropolitan-45406094",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j44",
+      "clvOdd": 1.88,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-b422028764c625b7",
@@ -69917,7 +69917,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37891160",
       "origemTip": null,
-      "clvEvento": "j43",
+      "clvEvento": "j45",
       "clvOdd": 2.81,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -69953,7 +69953,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37891160",
       "origemTip": null,
-      "clvEvento": "j43",
+      "clvEvento": "j45",
       "clvOdd": 1.8,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -69967,7 +69967,7 @@
     "lucro": 729.5,
     "roiPct": 2.24,
     "evMedioPct": 6.08,
-    "clvMedioPct": 1.44,
-    "clvAmostra": 57
+    "clvMedioPct": 1.48,
+    "clvAmostra": 59
   }
 }
