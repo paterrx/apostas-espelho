@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-26T12:58:14-03:00",
+  "geradoEm": "2026-12-26T13:03:15-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -70085,10 +70085,10 @@
       "moeda": "USDC",
       "oddCravada": 2.53,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.318,
+      "clvPct": 9.15,
+      "clv": 0.0915,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70097,10 +70097,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37854026",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j52",
+      "clvOdd": 2.53,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "c7d8b1c8-84ab-4d62-bc97-dca48ffdf531",
@@ -70121,10 +70121,10 @@
       "moeda": "USDC",
       "oddCravada": 1.71,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.635,
+      "clvPct": 4.59,
+      "clv": 0.045899999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70133,10 +70133,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37854026",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j52",
+      "clvOdd": 1.71,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "466188935",
@@ -70169,7 +70169,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-shamal-sc-vs-al-wakrah-45225645",
       "origemTip": null,
-      "clvEvento": "j52",
+      "clvEvento": "j53",
       "clvOdd": 2.25,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -70196,7 +70196,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70208,7 +70208,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "1b6ace8d-8cc0-4180-8f15-16a49d104717",
@@ -70229,10 +70229,10 @@
       "moeda": "USDC",
       "oddCravada": 1.96,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.857,
+      "clvPct": 5.55,
+      "clv": 0.0555,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70241,10 +70241,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37854026",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j52",
+      "clvOdd": 1.96,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -70255,7 +70255,7 @@
     "lucro": 731.33,
     "roiPct": 2.25,
     "evMedioPct": 6.07,
-    "clvMedioPct": 1.37,
-    "clvAmostra": 66
+    "clvMedioPct": 1.59,
+    "clvAmostra": 69
   }
 }
