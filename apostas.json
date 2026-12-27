@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T05:00:17-03:00",
+  "geradoEm": "2026-12-27T05:05:17-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -70877,10 +70877,10 @@
       "moeda": "USDC",
       "oddCravada": 2.13,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.022,
+      "clvPct": 5.34,
+      "clv": 0.053399999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70889,10 +70889,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37873765",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j61",
+      "clvOdd": 2.13,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "415bf96f-d954-569e-ba2d-502d5756edb2",
@@ -70939,7 +70939,7 @@
     "lucro": 811.68,
     "roiPct": 2.47,
     "evMedioPct": 6.04,
-    "clvMedioPct": 1.85,
-    "clvAmostra": 76
+    "clvMedioPct": 1.89,
+    "clvAmostra": 77
   }
 }
