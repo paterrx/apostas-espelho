@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T12:31:06-03:00",
+  "geradoEm": "2026-12-27T12:36:07-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71168,7 +71168,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71180,7 +71180,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "f578bcbe-e2e5-5c89-a3eb-3923909d8f41",
@@ -71381,10 +71381,10 @@
       "moeda": "USDC",
       "oddCravada": 2.2,
       "derivaPrecoPct": 1.85,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.662,
+      "clvPct": 32.37,
+      "clv": 0.3237,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71393,10 +71393,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/soccer/qatar-qatar-cup/37884833",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j68",
+      "clvOdd": 2.2,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "bef431fb-5ca8-4d8c-8684-df1548486d90",
@@ -71465,7 +71465,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/dundela-vs-harland-and-wolff-welders-fc-45381402",
       "origemTip": null,
-      "clvEvento": "j68",
+      "clvEvento": "j69",
       "clvOdd": 2.27,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -71537,7 +71537,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/etoile-de-l-est-vs-gasogi-united-45294300",
       "origemTip": null,
-      "clvEvento": "j69",
+      "clvEvento": "j70",
       "clvOdd": 2.24,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -71573,7 +71573,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37901758",
       "origemTip": null,
-      "clvEvento": "j70",
+      "clvEvento": "j71",
       "clvOdd": 1.95,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71645,7 +71645,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/czech-republic-1st-liga/37845647",
       "origemTip": null,
-      "clvEvento": "j71",
+      "clvEvento": "j72",
       "clvOdd": 2.4,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71681,7 +71681,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37901758",
       "origemTip": null,
-      "clvEvento": "j70",
+      "clvEvento": "j71",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71753,7 +71753,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j72",
+      "clvEvento": "j73",
       "clvOdd": 2.82,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71789,7 +71789,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j73",
+      "clvEvento": "j74",
       "clvOdd": 2.62,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71813,10 +71813,10 @@
       "moeda": "USDC",
       "oddCravada": 1.845,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.776,
+      "clvPct": 3.89,
+      "clv": 0.038900000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71825,10 +71825,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100015674295890",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j75",
+      "clvOdd": 1.845,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "6a1c91c1-5152-46fa-b193-73186d6246d5",
@@ -71875,7 +71875,7 @@
     "lucro": 812.42,
     "roiPct": 2.46,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.34,
-    "clvAmostra": 90
+    "clvMedioPct": 2.68,
+    "clvAmostra": 92
   }
 }
