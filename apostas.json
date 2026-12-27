@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T11:00:57-03:00",
+  "geradoEm": "2026-12-27T11:05:57-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71633,10 +71633,10 @@
       "moeda": "USDC",
       "oddCravada": 2.4,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.511,
+      "clvPct": -4.42,
+      "clv": -0.044199999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71645,10 +71645,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/czech-republic-1st-liga/37845647",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j68",
+      "clvOdd": 2.4,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "1c7a4c85-8f7e-4198-b9cf-378a8d176b99",
@@ -71695,7 +71695,7 @@
     "lucro": 813.46,
     "roiPct": 2.46,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.45,
-    "clvAmostra": 83
+    "clvMedioPct": 2.37,
+    "clvAmostra": 84
   }
 }
