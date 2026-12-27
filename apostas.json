@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T05:30:19-03:00",
+  "geradoEm": "2026-12-27T05:35:20-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -70841,10 +70841,10 @@
       "moeda": "USDC",
       "oddCravada": 1.526,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.543,
+      "clvPct": -1.1,
+      "clv": -0.011000000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70853,10 +70853,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1005370677844856",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j61",
+      "clvOdd": 1.526,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "be67b9bd-8c1a-427f-a6b1-0bc3fba9383d",
@@ -70889,7 +70889,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37873765",
       "origemTip": null,
-      "clvEvento": "j61",
+      "clvEvento": "j62",
       "clvOdd": 2.13,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -70985,10 +70985,10 @@
       "moeda": "USDC",
       "oddCravada": 1.87,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.782,
+      "clvPct": 4.94,
+      "clv": 0.049400000000000006,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70997,10 +70997,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/bhayangkara-presisi-lampung-fc-vs-persik-kediri-45530549",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j63",
+      "clvOdd": 1.87,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -71011,7 +71011,7 @@
     "lucro": 791.78,
     "roiPct": 2.4,
     "evMedioPct": 6.04,
-    "clvMedioPct": 1.89,
-    "clvAmostra": 77
+    "clvMedioPct": 1.9,
+    "clvAmostra": 79
   }
 }
