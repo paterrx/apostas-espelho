@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T16:56:38-03:00",
+  "geradoEm": "2026-12-27T17:01:38-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72065,10 +72065,10 @@
       "moeda": "USDC",
       "oddCravada": 1.516,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.823,
+      "clvPct": -16.84,
+      "clv": -0.1684,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72077,10 +72077,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000189278084696",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j77",
+      "clvOdd": 1.516,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "1d8c8b65-d4e9-4814-8bf8-a991b0628887",
@@ -72137,10 +72137,10 @@
       "moeda": "USDC",
       "oddCravada": 1.71,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.481,
+      "clvPct": 15.46,
+      "clv": 0.15460000000000002,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72149,10 +72149,10 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j77",
+      "clvOdd": 1.71,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "74db12df-3149-4f9a-8ff6-943f6bc145f9",
@@ -72173,10 +72173,10 @@
       "moeda": "USDC",
       "oddCravada": 2.44,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.272,
+      "clvPct": 7.39,
+      "clv": 0.0739,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72185,10 +72185,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37853625",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j78",
+      "clvOdd": 2.44,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -72199,7 +72199,7 @@
     "lucro": 767.59,
     "roiPct": 2.32,
     "evMedioPct": 5.99,
-    "clvMedioPct": 2.71,
-    "clvAmostra": 93
+    "clvMedioPct": 2.69,
+    "clvAmostra": 96
   }
 }
