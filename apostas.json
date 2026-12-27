@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T06:55:31-03:00",
+  "geradoEm": "2026-12-27T07:00:31-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71040,7 +71040,7 @@
     },
     {
       "id": "10a0d63e-8cb5-4a47-aae8-59b69b6195ce",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-27T06:33:00-03:00",
       "dia": "2026-12-27",
       "hora": "06:33",
@@ -71073,16 +71073,52 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "03799b17-52e9-50b4-bb77-8a2031466499",
+      "fonteId": "pipeline",
+      "data": "2026-12-27T06:48:00-03:00",
+      "dia": "2026-12-27",
+      "hora": "06:48",
+      "jogo": "Sidama Bunna SC x Saint George",
+      "liga": "Premier League",
+      "aposta": "Empate",
+      "categoria": "vencedor",
+      "lado": "empate",
+      "casa": "Apexium",
+      "odd": 2.714,
+      "oddJusta": 2.598,
+      "evPct": 4.46,
+      "stake": 17.95,
+      "moeda": "USDC",
+      "oddCravada": 2.714,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://apexiumbet.com/trade/soccer/id1003365677638284",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1854,
-    "abertas": 26,
+    "total": 1855,
+    "abertas": 27,
     "resolvidas": 1679,
-    "stake": 38171.2,
+    "stake": 38189.15,
     "lucro": 791.78,
     "roiPct": 2.4,
-    "evMedioPct": 6.04,
+    "evMedioPct": 6.03,
     "clvMedioPct": 1.9,
     "clvAmostra": 79
   }
