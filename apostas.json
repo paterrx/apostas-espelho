@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T12:01:01-03:00",
+  "geradoEm": "2026-12-27T12:06:01-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71093,10 +71093,10 @@
       "moeda": "USDC",
       "oddCravada": 2.714,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.552,
+      "clvPct": 6.35,
+      "clv": 0.0635,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71105,10 +71105,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1003365677638284",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j65",
+      "clvOdd": 2.714,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "317210657",
@@ -71141,7 +71141,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j65",
+      "clvEvento": "j66",
       "clvOdd": 2.09,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71213,7 +71213,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674784162",
       "origemTip": null,
-      "clvEvento": "j66",
+      "clvEvento": "j67",
       "clvOdd": 1.818,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71453,10 +71453,10 @@
       "moeda": "USDC",
       "oddCravada": 2.27,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.306,
+      "clvPct": -1.56,
+      "clv": -0.015600000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71465,10 +71465,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/dundela-vs-harland-and-wolff-welders-fc-45381402",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j68",
+      "clvOdd": 2.27,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "467419785",
@@ -71537,7 +71537,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/etoile-de-l-est-vs-gasogi-united-45294300",
       "origemTip": null,
-      "clvEvento": "j67",
+      "clvEvento": "j69",
       "clvOdd": 2.24,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -71573,7 +71573,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37901758",
       "origemTip": null,
-      "clvEvento": "j68",
+      "clvEvento": "j70",
       "clvOdd": 1.95,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71645,7 +71645,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/czech-republic-1st-liga/37845647",
       "origemTip": null,
-      "clvEvento": "j69",
+      "clvEvento": "j71",
       "clvOdd": 2.4,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71681,7 +71681,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37901758",
       "origemTip": null,
-      "clvEvento": "j68",
+      "clvEvento": "j70",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71741,10 +71741,10 @@
       "moeda": "USDC",
       "oddCravada": 2.82,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.714,
+      "clvPct": 3.91,
+      "clv": 0.0391,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71753,10 +71753,10 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j72",
+      "clvOdd": 2.82,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-ccda2a6e4e6fcc08",
@@ -71777,10 +71777,10 @@
       "moeda": "USDC",
       "oddCravada": 2.62,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.695,
+      "clvPct": -2.78,
+      "clv": -0.0278,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71789,10 +71789,10 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j73",
+      "clvOdd": 2.62,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "75286693-077f-5393-8397-0f1cfc54be61",
@@ -71839,7 +71839,7 @@
     "lucro": 812.42,
     "roiPct": 2.46,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.38,
-    "clvAmostra": 86
+    "clvMedioPct": 2.34,
+    "clvAmostra": 90
   }
 }
