@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T12:11:02-03:00",
+  "geradoEm": "2026-12-27T12:16:03-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71687,7 +71687,7 @@
       "clvEstado": "medido"
     },
     {
-      "id": "sem-id-2c6f4d41b87ad22e",
+      "id": "47309f81-9d3e-5c22-8bbb-56b864ee7028",
       "fonteId": "pipeline",
       "data": "2026-12-27T10:46:00-03:00",
       "dia": "2026-12-27",
@@ -71759,7 +71759,7 @@
       "clvEstado": "medido"
     },
     {
-      "id": "sem-id-ccda2a6e4e6fcc08",
+      "id": "317241556",
       "fonteId": "pipeline",
       "data": "2026-12-27T11:36:00-03:00",
       "dia": "2026-12-27",
@@ -71829,13 +71829,49 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "6a1c91c1-5152-46fa-b193-73186d6246d5",
+      "fonteId": "pipeline",
+      "data": "2026-12-27T12:13:00-03:00",
+      "dia": "2026-12-27",
+      "hora": "12:13",
+      "jogo": "La Chaux Fonds x GCK Lions Kusnacht",
+      "liga": "Swiss League",
+      "aposta": "GCK Lions Kusnacht +0.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Cloudbet",
+      "odd": 2.8,
+      "oddJusta": 2.576,
+      "evPct": 8.7,
+      "stake": 13.07166666,
+      "moeda": "USDC",
+      "oddCravada": 2.8,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/switzerland-swiss-league/37845737",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1875,
-    "abertas": 39,
+    "total": 1876,
+    "abertas": 40,
     "resolvidas": 1686,
-    "stake": 38451.22,
+    "stake": 38464.29,
     "lucro": 812.42,
     "roiPct": 2.46,
     "evMedioPct": 6.01,
