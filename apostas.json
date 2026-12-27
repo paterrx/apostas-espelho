@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T10:00:48-03:00",
+  "geradoEm": "2026-12-27T10:05:48-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71129,10 +71129,10 @@
       "moeda": "USDC",
       "oddCravada": 2.09,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.666,
+      "clvPct": 25.45,
+      "clv": 0.2545,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71141,10 +71141,10 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j65",
+      "clvOdd": 2.09,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "856b2f21-68f9-4f3e-b345-1fc92f9ae4d2",
@@ -71213,7 +71213,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674784162",
       "origemTip": null,
-      "clvEvento": "j65",
+      "clvEvento": "j66",
       "clvOdd": 1.818,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71525,10 +71525,10 @@
       "moeda": "USDC",
       "oddCravada": 2.24,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.839,
+      "clvPct": 21.81,
+      "clv": 0.2181,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71537,10 +71537,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/etoile-de-l-est-vs-gasogi-united-45294300",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j67",
+      "clvOdd": 2.24,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "3c2ef982-a438-4e7f-941f-4c6b817edb00",
@@ -71587,7 +71587,7 @@
     "lucro": 813.46,
     "roiPct": 2.46,
     "evMedioPct": 6.02,
-    "clvMedioPct": 1.92,
-    "clvAmostra": 81
+    "clvMedioPct": 2.45,
+    "clvAmostra": 83
   }
 }
