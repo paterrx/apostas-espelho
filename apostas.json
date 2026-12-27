@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T10:35:53-03:00",
+  "geradoEm": "2026-12-27T10:40:53-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71616,7 +71616,7 @@
     },
     {
       "id": "5e6c113c-8d36-45f2-81bb-bceddfc1514a",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-27T10:31:00-03:00",
       "dia": "2026-12-27",
       "hora": "10:31",
@@ -71649,16 +71649,52 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "1c7a4c85-8f7e-4198-b9cf-378a8d176b99",
+      "fonteId": "pipeline",
+      "data": "2026-12-27T10:38:00-03:00",
+      "dia": "2026-12-27",
+      "hora": "10:38",
+      "jogo": "Ilves x Adler Mannheim",
+      "liga": "World - Spengler Cup",
+      "aposta": "Menos de 5.5",
+      "categoria": "total",
+      "lado": "menos",
+      "casa": "Cloudbet",
+      "odd": 2.28,
+      "oddJusta": 2.192,
+      "evPct": 4,
+      "stake": 7.09,
+      "moeda": "USDC",
+      "oddCravada": 2.28,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37901758",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1870,
-    "abertas": 36,
+    "total": 1871,
+    "abertas": 37,
     "resolvidas": 1684,
-    "stake": 38364.33,
+    "stake": 38371.42,
     "lucro": 813.46,
     "roiPct": 2.46,
-    "evMedioPct": 6.02,
+    "evMedioPct": 6.01,
     "clvMedioPct": 2.45,
     "clvAmostra": 83
   }
