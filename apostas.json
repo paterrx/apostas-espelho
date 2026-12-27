@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T03:05:02-03:00",
+  "geradoEm": "2026-12-27T03:10:02-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -70805,10 +70805,10 @@
       "moeda": "USDC",
       "oddCravada": 1.5,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.44,
+      "clvPct": 3.47,
+      "clv": 0.0347,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70817,10 +70817,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/kashima-antlers-vs-yokohama-fc-45572232",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j60",
+      "clvOdd": 1.49,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -70831,7 +70831,7 @@
     "lucro": 806.41,
     "roiPct": 2.45,
     "evMedioPct": 6.05,
-    "clvMedioPct": 1.83,
-    "clvAmostra": 75
+    "clvMedioPct": 1.85,
+    "clvAmostra": 76
   }
 }
