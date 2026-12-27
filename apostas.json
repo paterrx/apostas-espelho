@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T13:01:11-03:00",
+  "geradoEm": "2026-12-27T13:06:13-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -71489,10 +71489,10 @@
       "moeda": "USDC",
       "oddCravada": 2.16,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.051,
+      "clvPct": 5.31,
+      "clv": 0.053099999999999994,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71501,10 +71501,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-nassr-vs-al-wasl-44272281",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j70",
+      "clvOdd": 2.16,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "467497265",
@@ -71537,7 +71537,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/etoile-de-l-est-vs-gasogi-united-45294300",
       "origemTip": null,
-      "clvEvento": "j70",
+      "clvEvento": "j71",
       "clvOdd": 2.24,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -71573,7 +71573,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37901758",
       "origemTip": null,
-      "clvEvento": "j71",
+      "clvEvento": "j72",
       "clvOdd": 1.95,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71645,7 +71645,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/czech-republic-1st-liga/37845647",
       "origemTip": null,
-      "clvEvento": "j72",
+      "clvEvento": "j73",
       "clvOdd": 2.4,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71681,7 +71681,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37901758",
       "origemTip": null,
-      "clvEvento": "j71",
+      "clvEvento": "j72",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -71753,7 +71753,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j73",
+      "clvEvento": "j74",
       "clvOdd": 2.82,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71789,7 +71789,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j74",
+      "clvEvento": "j75",
       "clvOdd": 2.62,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71825,7 +71825,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100015674295890",
       "origemTip": null,
-      "clvEvento": "j75",
+      "clvEvento": "j76",
       "clvOdd": 1.845,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -71852,7 +71852,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71864,7 +71864,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "sem-id-3e53218b421d29c0",
@@ -71924,7 +71924,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -71936,7 +71936,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "sem-id-e17fa05083f0dfab",
@@ -72019,7 +72019,7 @@
     "lucro": 812.42,
     "roiPct": 2.46,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.68,
-    "clvAmostra": 92
+    "clvMedioPct": 2.71,
+    "clvAmostra": 93
   }
 }
