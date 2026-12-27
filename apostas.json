@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T17:26:40-03:00",
+  "geradoEm": "2026-12-27T17:31:41-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72101,10 +72101,10 @@
       "moeda": "USDC",
       "oddCravada": 2.27,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.208,
+      "clvPct": 2.81,
+      "clv": 0.0281,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72113,10 +72113,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-u20-wc-div-i-gr-b/37888459",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j78",
+      "clvOdd": 2.27,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "317280166",
@@ -72185,7 +72185,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37853625",
       "origemTip": null,
-      "clvEvento": "j78",
+      "clvEvento": "j79",
       "clvOdd": 2.44,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -72272,6 +72272,6 @@
     "roiPct": 2.39,
     "evMedioPct": 5.99,
     "clvMedioPct": 2.69,
-    "clvAmostra": 96
+    "clvAmostra": 97
   }
 }
