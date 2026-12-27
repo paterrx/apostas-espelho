@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T00:24:43-03:00",
+  "geradoEm": "2026-12-27T00:29:45-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -70751,7 +70751,7 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "sem-id-738ae61c250c7cfd",
+      "id": "9c5ca9f2-1ce1-525d-8c4b-a3c385f0ab66",
       "fonteId": "pipeline",
       "data": "2026-12-27T00:15:00-03:00",
       "dia": "2026-12-27",
