@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T01:14:46-03:00",
+  "geradoEm": "2026-12-27T01:19:47-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -70697,10 +70697,10 @@
       "moeda": "USDC",
       "oddCravada": 1.58,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.49,
+      "clvPct": 6.04,
+      "clv": 0.0604,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -70709,10 +70709,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/melbourne-city-w-vs-sydney-fc-w-45302629",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j58",
+      "clvOdd": 1.58,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "568bdc2f-0229-5546-84da-91b7e6d5feee",
@@ -70795,7 +70795,7 @@
     "lucro": 810.41,
     "roiPct": 2.47,
     "evMedioPct": 6.05,
-    "clvMedioPct": 1.84,
-    "clvAmostra": 73
+    "clvMedioPct": 1.89,
+    "clvAmostra": 74
   }
 }
