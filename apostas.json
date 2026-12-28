@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T08:32:59-03:00",
+  "geradoEm": "2026-12-28T08:38:00-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72536,7 +72536,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72548,7 +72548,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "f185a73c-6ef3-523f-93a6-94ed5c9abcce",
@@ -72569,10 +72569,10 @@
       "moeda": "USDC",
       "oddCravada": 1.868,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.813,
+      "clvPct": 3.03,
+      "clv": 0.030299999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72581,10 +72581,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674784156",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j86",
+      "clvOdd": 1.868,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "c94c9c0a-1605-590d-946c-e015d0e73615",
@@ -72617,7 +72617,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1005372875429088",
       "origemTip": null,
-      "clvEvento": "j86",
+      "clvEvento": "j87",
       "clvOdd": 2.169,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -72965,10 +72965,10 @@
       "moeda": "USDC",
       "oddCravada": 2.45,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.809,
+      "clvPct": 35.43,
+      "clv": 0.3543,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72977,10 +72977,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37909192",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j88",
+      "clvOdd": 2.45,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "88f85cb1-7079-4e0c-8ec3-43c64803bd04",
@@ -73001,10 +73001,10 @@
       "moeda": "USDC",
       "oddCravada": 2.3,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.897,
+      "clvPct": 21.24,
+      "clv": 0.21239999999999998,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73013,10 +73013,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37909192",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j88",
+      "clvOdd": 2.3,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "a39add40-3e28-4f91-b898-79b1beefef99",
@@ -73040,7 +73040,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "linha_fora_da_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73052,7 +73052,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "e9812843-8391-5465-bf2c-d02ed8288f0b",
@@ -73085,7 +73085,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1005372875429088",
       "origemTip": null,
-      "clvEvento": "j86",
+      "clvEvento": "j87",
       "clvOdd": 2.14,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -73135,7 +73135,7 @@
     "lucro": 877.32,
     "roiPct": 2.63,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.19,
-    "clvAmostra": 105
+    "clvMedioPct": 2.68,
+    "clvAmostra": 108
   }
 }
