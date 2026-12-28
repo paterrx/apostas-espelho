@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T14:28:27-03:00",
+  "geradoEm": "2026-12-28T14:33:27-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73793,10 +73793,10 @@
       "moeda": "USDC",
       "oddCravada": 2.149,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.189,
+      "clvPct": -1.83,
+      "clv": -0.0183,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73805,10 +73805,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100015674295872",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j101",
+      "clvOdd": 2.149,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "341cbfaf-7077-4841-8105-e8e0712c9639",
@@ -73884,7 +73884,7 @@
     },
     {
       "id": "6287bb49-92a8-4754-b870-e45a19b76e13",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-28T14:27:00-03:00",
       "dia": "2026-12-28",
       "hora": "14:27",
@@ -73917,17 +73917,53 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "5ce3708d-c1db-460f-ad48-2478ac13a64d",
+      "fonteId": "pipeline",
+      "data": "2026-12-28T14:30:00-03:00",
+      "dia": "2026-12-28",
+      "hora": "14:30",
+      "jogo": "Nice Aigles x HC Amiens Somme",
+      "liga": "Ligue Magnus",
+      "aposta": "Mais de 5.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Cloudbet",
+      "odd": 1.72,
+      "oddJusta": 1.655,
+      "evPct": 3.9,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.72,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/france-ligue-magnus/37883225",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1933,
-    "abertas": 60,
+    "total": 1934,
+    "abertas": 61,
     "resolvidas": 1722,
-    "stake": 39218.46,
+    "stake": 39238.46,
     "lucro": 870.46,
     "roiPct": 2.6,
     "evMedioPct": 6,
-    "clvMedioPct": 2.15,
-    "clvAmostra": 125
+    "clvMedioPct": 2.12,
+    "clvAmostra": 126
   }
 }
