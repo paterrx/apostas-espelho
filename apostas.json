@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T16:13:35-03:00",
+  "geradoEm": "2026-12-28T16:18:35-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73400,7 +73400,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73412,7 +73412,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "598dc298-8859-4033-a982-13af6d8dea36",
@@ -73757,10 +73757,10 @@
       "moeda": "USDC",
       "oddCravada": 1.73,
       "derivaPrecoPct": -2.26,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.775,
+      "clvPct": -2.54,
+      "clv": -0.0254,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73769,10 +73769,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/france-ligue-magnus/37883228",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j102",
+      "clvOdd": 1.73,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "16e18ebe-2e75-5f96-b26e-bc8f7bf7745b",
@@ -73805,7 +73805,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100015674295872",
       "origemTip": null,
-      "clvEvento": "j102",
+      "clvEvento": "j103",
       "clvOdd": 2.149,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -73877,7 +73877,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-hockeyettan/37845718",
       "origemTip": null,
-      "clvEvento": "j103",
+      "clvEvento": "j104",
       "clvOdd": 1.79,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73913,7 +73913,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/austria-ehl/37895456",
       "origemTip": null,
-      "clvEvento": "j104",
+      "clvEvento": "j105",
       "clvOdd": 1.75,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73949,7 +73949,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/france-ligue-magnus/37883225",
       "origemTip": null,
-      "clvEvento": "j105",
+      "clvEvento": "j106",
       "clvOdd": 1.72,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73985,7 +73985,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37896599",
       "origemTip": null,
-      "clvEvento": "j106",
+      "clvEvento": "j107",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -74093,7 +74093,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37896979",
       "origemTip": null,
-      "clvEvento": "j107",
+      "clvEvento": "j108",
       "clvOdd": 1.78,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -74165,7 +74165,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/england-elite-league/37896845",
       "origemTip": null,
-      "clvEvento": "j108",
+      "clvEvento": "j109",
       "clvOdd": 2.82,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -74201,7 +74201,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/england-elite-league/37896845",
       "origemTip": null,
-      "clvEvento": "j108",
+      "clvEvento": "j109",
       "clvOdd": 1.97,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -74225,10 +74225,10 @@
       "moeda": "USDC",
       "oddCravada": 2.62,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.431,
+      "clvPct": 7.77,
+      "clv": 0.07769999999999999,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74237,10 +74237,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/france-ligue-magnus/37883228",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j102",
+      "clvOdd": 2.62,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "14e731ea-ac14-404b-9710-da05a11c6fb3",
@@ -74333,10 +74333,10 @@
       "moeda": "USDC",
       "oddCravada": 2.28,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.027,
+      "clvPct": 12.48,
+      "clv": 0.12480000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74345,10 +74345,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37915717",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j110",
+      "clvOdd": 2.28,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -74359,7 +74359,7 @@
     "lucro": 862,
     "roiPct": 2.57,
     "evMedioPct": 6.03,
-    "clvMedioPct": 2.47,
-    "clvAmostra": 135
+    "clvMedioPct": 2.55,
+    "clvAmostra": 138
   }
 }
