@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T12:38:16-03:00",
+  "geradoEm": "2026-12-28T12:43:17-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73560,7 +73560,7 @@
     },
     {
       "id": "a4cfb364-2073-4b0d-90b7-67c7e0f5aba5",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-28T12:35:00-03:00",
       "dia": "2026-12-28",
       "hora": "12:35",
@@ -73593,16 +73593,52 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "9a50387d-3b0f-4be9-a4d4-ec7cba45f0c1",
+      "fonteId": "pipeline",
+      "data": "2026-12-28T12:38:00-03:00",
+      "dia": "2026-12-28",
+      "hora": "12:38",
+      "jogo": "Narvik Ishockeyklubb x Stavanger Oilers",
+      "liga": "Fjordkraft-ligaen",
+      "aposta": "Narvik Ishockeyklubb +1.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Cloudbet",
+      "odd": 1.81,
+      "oddJusta": 1.756,
+      "evPct": 3.08,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.81,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/norway-eliteserien/37845682",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1924,
-    "abertas": 53,
+    "total": 1925,
+    "abertas": 54,
     "resolvidas": 1720,
-    "stake": 39082.05,
+    "stake": 39102.05,
     "lucro": 868.04,
     "roiPct": 2.59,
-    "evMedioPct": 6.02,
+    "evMedioPct": 6.01,
     "clvMedioPct": 2.08,
     "clvAmostra": 121
   }
