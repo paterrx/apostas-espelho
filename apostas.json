@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T07:42:55-03:00",
+  "geradoEm": "2026-12-28T07:47:55-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72605,10 +72605,10 @@
       "moeda": "USDC",
       "oddCravada": 2.169,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.561,
+      "clvPct": -15.31,
+      "clv": -0.1531,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72617,10 +72617,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1005372875429088",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j86",
+      "clvOdd": 2.169,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-c56b5799840c7829",
@@ -73073,10 +73073,10 @@
       "moeda": "USDC",
       "oddCravada": 2.14,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 3.155,
+      "clvPct": -32.17,
+      "clv": -0.32170000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73085,10 +73085,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1005372875429088",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j86",
+      "clvOdd": 2.14,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "31bbee84-8aca-5fb1-8638-f7d9792bae68",
@@ -73135,7 +73135,7 @@
     "lucro": 877.32,
     "roiPct": 2.63,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.69,
-    "clvAmostra": 103
+    "clvMedioPct": 2.19,
+    "clvAmostra": 105
   }
 }
