@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T14:23:26-03:00",
+  "geradoEm": "2026-12-28T14:28:27-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73775,7 +73775,7 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "sem-id-15070a6c7dd41bdc",
+      "id": "16e18ebe-2e75-5f96-b26e-bc8f7bf7745b",
       "fonteId": "pipeline",
       "data": "2026-12-28T14:12:00-03:00",
       "dia": "2026-12-28",
@@ -73812,7 +73812,7 @@
     },
     {
       "id": "341cbfaf-7077-4841-8105-e8e0712c9639",
-      "fonteId": "executor",
+      "fonteId": "extrato",
       "data": "2026-12-28T14:13:00-03:00",
       "dia": "2026-12-28",
       "hora": "14:13",
@@ -73848,7 +73848,7 @@
     },
     {
       "id": "6524fc14-206a-4ed7-8121-726ed10caeb1",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-28T14:17:00-03:00",
       "dia": "2026-12-28",
       "hora": "14:17",
@@ -73881,13 +73881,49 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "6287bb49-92a8-4754-b870-e45a19b76e13",
+      "fonteId": "pipeline",
+      "data": "2026-12-28T14:27:00-03:00",
+      "dia": "2026-12-28",
+      "hora": "14:27",
+      "jogo": "Milano x HC Val Pusteria",
+      "liga": "ICE Hockey League",
+      "aposta": "HC Val Pusteria -0.5",
+      "categoria": "handicap",
+      "lado": "fora",
+      "casa": "Cloudbet",
+      "odd": 1.75,
+      "oddJusta": 1.678,
+      "evPct": 4.29,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.75,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/austria-ehl/37895456",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1932,
-    "abertas": 59,
+    "total": 1933,
+    "abertas": 60,
     "resolvidas": 1722,
-    "stake": 39198.46,
+    "stake": 39218.46,
     "lucro": 870.46,
     "roiPct": 2.6,
     "evMedioPct": 6,
