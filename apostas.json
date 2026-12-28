@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T15:28:31-03:00",
+  "geradoEm": "2026-12-28T15:33:32-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73364,7 +73364,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73376,7 +73376,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "a6a56d73-2eed-48e5-9e99-390bd26ad33c",
@@ -73505,10 +73505,10 @@
       "moeda": "USDC",
       "oddCravada": 2.02,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.837,
+      "clvPct": 9.96,
+      "clv": 0.09960000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73517,10 +73517,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37895110",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j98",
+      "clvOdd": 2.02,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "5d6e35c7-949c-44ab-9992-096476f0551b",
@@ -73589,7 +73589,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/slovakia-extraliga/37894751",
       "origemTip": null,
-      "clvEvento": "j98",
+      "clvEvento": "j99",
       "clvOdd": 2.2,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73625,7 +73625,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/norway-eliteserien/37845682",
       "origemTip": null,
-      "clvEvento": "j99",
+      "clvEvento": "j100",
       "clvOdd": 1.81,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73661,7 +73661,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/slovakia-extraliga/37895894",
       "origemTip": null,
-      "clvEvento": "j100",
+      "clvEvento": "j101",
       "clvOdd": 2.75,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73733,7 +73733,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/slovakia-extraliga/37895894",
       "origemTip": null,
-      "clvEvento": "j100",
+      "clvEvento": "j101",
       "clvOdd": 1.62,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73805,7 +73805,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100015674295872",
       "origemTip": null,
-      "clvEvento": "j101",
+      "clvEvento": "j102",
       "clvOdd": 2.149,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -73829,10 +73829,10 @@
       "moeda": "USDC",
       "oddCravada": 2.41,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.292,
+      "clvPct": 5.15,
+      "clv": 0.051500000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73841,10 +73841,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37895110",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j98",
+      "clvOdd": 2.41,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "6524fc14-206a-4ed7-8121-726ed10caeb1",
@@ -73877,7 +73877,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-hockeyettan/37845718",
       "origemTip": null,
-      "clvEvento": "j102",
+      "clvEvento": "j103",
       "clvOdd": 1.79,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73973,10 +73973,10 @@
       "moeda": "USDC",
       "oddCravada": 2.28,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.088,
+      "clvPct": 9.2,
+      "clv": 0.092,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73985,10 +73985,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37896599",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j104",
+      "clvOdd": 2.28,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "62fc57fb-7382-4ab8-9fa1-893a746c08dc",
@@ -74107,7 +74107,7 @@
     "lucro": 850.46,
     "roiPct": 2.54,
     "evMedioPct": 6,
-    "clvMedioPct": 2.13,
-    "clvAmostra": 127
+    "clvMedioPct": 2.26,
+    "clvAmostra": 130
   }
 }
