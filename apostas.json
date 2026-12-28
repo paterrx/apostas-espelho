@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T13:28:21-03:00",
+  "geradoEm": "2026-12-28T13:33:21-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73577,10 +73577,10 @@
       "moeda": "USDC",
       "oddCravada": 2.2,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.272,
+      "clvPct": -3.17,
+      "clv": -0.0317,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73589,10 +73589,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/slovakia-extraliga/37894751",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j98",
+      "clvOdd": 2.2,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "9a50387d-3b0f-4be9-a4d4-ec7cba45f0c1",
@@ -73613,10 +73613,10 @@
       "moeda": "USDC",
       "oddCravada": 1.81,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.855,
+      "clvPct": -2.43,
+      "clv": -0.024300000000000002,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73625,10 +73625,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/norway-eliteserien/37845682",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j99",
+      "clvOdd": 1.81,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "4783eaf9-6de5-4931-844b-5fe8b3a5605d",
@@ -73649,10 +73649,10 @@
       "moeda": "USDC",
       "oddCravada": 2.75,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.354,
+      "clvPct": 16.82,
+      "clv": 0.16820000000000002,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73661,10 +73661,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/slovakia-extraliga/37895894",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j100",
+      "clvOdd": 2.75,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "85b7ef5c-0323-4f2b-89c4-d0a6710c9a3b",
@@ -73721,10 +73721,10 @@
       "moeda": "USDC",
       "oddCravada": 1.62,
       "derivaPrecoPct": -1.82,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.529,
+      "clvPct": 5.95,
+      "clv": 0.059500000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73733,10 +73733,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/slovakia-extraliga/37895894",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j100",
+      "clvOdd": 1.62,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "601962dc-f85d-454d-a0f0-2a014f7e8ed6",
@@ -73783,7 +73783,7 @@
     "lucro": 870.46,
     "roiPct": 2.6,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.08,
-    "clvAmostra": 121
+    "clvMedioPct": 2.15,
+    "clvAmostra": 125
   }
 }
