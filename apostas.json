@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T15:43:33-03:00",
+  "geradoEm": "2026-12-28T15:48:33-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73901,10 +73901,10 @@
       "moeda": "USDC",
       "oddCravada": 1.75,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.614,
+      "clvPct": 8.43,
+      "clv": 0.0843,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73913,10 +73913,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/austria-ehl/37895456",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j104",
+      "clvOdd": 1.75,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "5ce3708d-c1db-460f-ad48-2478ac13a64d",
@@ -73985,7 +73985,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37896599",
       "origemTip": null,
-      "clvEvento": "j104",
+      "clvEvento": "j105",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -74099,7 +74099,7 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "sem-id-dbc83c7925e3283c",
+      "id": "a2ef69c5-302c-5f7d-a555-9a2e04157fb6",
       "fonteId": "pipeline",
       "data": "2026-12-28T15:30:00-03:00",
       "dia": "2026-12-28",
@@ -74208,7 +74208,7 @@
     },
     {
       "id": "11d18258-f8b1-427f-b3c3-06389eccba17",
-      "fonteId": "pipeline",
+      "fonteId": "executor",
       "data": "2026-12-28T15:42:00-03:00",
       "dia": "2026-12-28",
       "hora": "15:42",
@@ -74251,7 +74251,7 @@
     "lucro": 834.44,
     "roiPct": 2.48,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.26,
-    "clvAmostra": 130
+    "clvMedioPct": 2.31,
+    "clvAmostra": 131
   }
 }
