@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-27T20:57:02-03:00",
+  "geradoEm": "2026-12-27T21:02:02-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72245,10 +72245,10 @@
       "moeda": "USDC",
       "oddCravada": 2.22,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.272,
+      "clvPct": -2.29,
+      "clv": -0.0229,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72257,10 +72257,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/usa-t9685-pwhl-women/37858865",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j80",
+      "clvOdd": 2.22,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-24fdf52482998010",
@@ -72329,7 +72329,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37854739",
       "origemTip": null,
-      "clvEvento": "j80",
+      "clvEvento": "j81",
       "clvOdd": 2.24,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -72365,7 +72365,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37855118",
       "origemTip": null,
-      "clvEvento": "j81",
+      "clvEvento": "j82",
       "clvOdd": 2.97,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -72389,10 +72389,10 @@
       "moeda": "USDC",
       "oddCravada": 2.04,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.939,
+      "clvPct": 5.21,
+      "clv": 0.0521,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72401,10 +72401,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37855848",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j83",
+      "clvOdd": 2.04,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -72415,7 +72415,7 @@
     "lucro": 816.25,
     "roiPct": 2.46,
     "evMedioPct": 6,
-    "clvMedioPct": 2.79,
-    "clvAmostra": 99
+    "clvMedioPct": 2.76,
+    "clvAmostra": 101
   }
 }
