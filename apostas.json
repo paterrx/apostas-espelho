@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T16:28:35-03:00",
+  "geradoEm": "2026-12-28T16:33:36-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74261,10 +74261,10 @@
       "moeda": "USDC",
       "oddCravada": 2.55,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.364,
+      "clvPct": 7.87,
+      "clv": 0.0787,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74273,10 +74273,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37896846",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j110",
+      "clvOdd": 2.55,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "c5be9900-d555-4cad-b50b-2cb921339815",
@@ -74297,10 +74297,10 @@
       "moeda": "USDC",
       "oddCravada": 1.86,
       "derivaPrecoPct": -2.62,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.789,
+      "clvPct": 3.97,
+      "clv": 0.0397,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74309,10 +74309,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37896846",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j110",
+      "clvOdd": 1.86,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "1711e017-334c-4548-9635-e179e9f225cc",
@@ -74345,7 +74345,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37915717",
       "origemTip": null,
-      "clvEvento": "j110",
+      "clvEvento": "j111",
       "clvOdd": 2.28,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -74359,7 +74359,7 @@
     "lucro": 862,
     "roiPct": 2.57,
     "evMedioPct": 6.03,
-    "clvMedioPct": 2.55,
-    "clvAmostra": 138
+    "clvMedioPct": 2.6,
+    "clvAmostra": 140
   }
 }
