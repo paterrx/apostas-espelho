@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T10:58:09-03:00",
+  "geradoEm": "2026-12-28T11:03:09-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72860,7 +72860,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72872,7 +72872,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "468700755",
@@ -72965,10 +72965,10 @@
       "moeda": "USDC",
       "oddCravada": 1.711,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.353,
+      "clvPct": -27.28,
+      "clv": -0.2728,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72977,10 +72977,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000211274886264",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j89",
+      "clvOdd": 1.711,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "af072d3f-3ffb-4d25-9d31-9a25286c022f",
@@ -73013,7 +73013,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37909192",
       "origemTip": null,
-      "clvEvento": "j89",
+      "clvEvento": "j90",
       "clvOdd": 2.45,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73049,7 +73049,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37909192",
       "origemTip": null,
-      "clvEvento": "j89",
+      "clvEvento": "j90",
       "clvOdd": 2.3,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73148,7 +73148,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73160,7 +73160,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "317330860",
@@ -73229,7 +73229,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j90",
+      "clvEvento": "j91",
       "clvOdd": 1.52,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -73325,10 +73325,10 @@
       "moeda": "USDC",
       "oddCravada": 2.07,
       "derivaPrecoPct": -5.05,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.965,
+      "clvPct": 5.34,
+      "clv": 0.053399999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73337,10 +73337,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/doma-united-vs-shooting-stars-45622639",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j89",
+      "clvOdd": 2.07,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     },
     {
       "id": "41a5688e-a300-4c37-81e9-9ddf6081e1bd",
@@ -73423,7 +73423,7 @@
     "lucro": 886.37,
     "roiPct": 2.65,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.55,
-    "clvAmostra": 110
+    "clvMedioPct": 2.31,
+    "clvAmostra": 112
   }
 }
