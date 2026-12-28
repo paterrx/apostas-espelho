@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T12:28:16-03:00",
+  "geradoEm": "2026-12-28T12:33:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72893,10 +72893,10 @@
       "moeda": "USDC",
       "oddCravada": 1.73,
       "derivaPrecoPct": -0.57,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 3.021,
+      "clvPct": -42.73,
+      "clv": -0.42729999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72905,10 +72905,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-shahaniya-sc-vs-al-mesaimeer-45360709",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j92",
+      "clvOdd": 1.73,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     },
     {
       "id": "468701373",
@@ -72929,10 +72929,10 @@
       "moeda": "USDC",
       "oddCravada": 1.79,
       "derivaPrecoPct": -0.56,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.847,
+      "clvPct": -3.09,
+      "clv": -0.030899999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72941,10 +72941,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-shahaniya-sc-vs-al-mesaimeer-45360709",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j92",
+      "clvOdd": 1.79,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     },
     {
       "id": "1bc377e7-f5f9-50af-85c6-e8b331c2cb15",
@@ -72977,7 +72977,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000211274886264",
       "origemTip": null,
-      "clvEvento": "j92",
+      "clvEvento": "j93",
       "clvOdd": 1.711,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -73013,7 +73013,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37909192",
       "origemTip": null,
-      "clvEvento": "j93",
+      "clvEvento": "j94",
       "clvOdd": 2.45,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73049,7 +73049,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/china-cba/37909192",
       "origemTip": null,
-      "clvEvento": "j93",
+      "clvEvento": "j94",
       "clvOdd": 2.3,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73229,7 +73229,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j94",
+      "clvEvento": "j95",
       "clvOdd": 1.52,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -73265,7 +73265,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37915716",
       "origemTip": null,
-      "clvEvento": "j95",
+      "clvEvento": "j96",
       "clvOdd": 1.66,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -73289,10 +73289,10 @@
       "moeda": "USDC",
       "oddCravada": 1.62,
       "derivaPrecoPct": -1.22,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.506,
+      "clvPct": 7.57,
+      "clv": 0.0757,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73301,10 +73301,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-shahaniya-sc-vs-al-mesaimeer-45360709",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j92",
+      "clvOdd": 1.62,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     },
     {
       "id": "468827149",
@@ -73337,7 +73337,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/doma-united-vs-shooting-stars-45622639",
       "origemTip": null,
-      "clvEvento": "j92",
+      "clvEvento": "j93",
       "clvOdd": 2.07,
       "clvOddFonte": "recibo",
       "clvEstado": "medido"
@@ -73469,10 +73469,10 @@
       "moeda": "USDC",
       "oddCravada": 2.56,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.503,
+      "clvPct": 2.28,
+      "clv": 0.022799999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73481,10 +73481,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37892894",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j97",
+      "clvOdd": 2.56,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "a5ec5aa4-70f5-443c-9357-3af799e154d5",
@@ -73544,7 +73544,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73556,7 +73556,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     }
   ],
   "resumo": {
@@ -73567,7 +73567,7 @@
     "lucro": 887.94,
     "roiPct": 2.66,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.46,
-    "clvAmostra": 117
+    "clvMedioPct": 2.08,
+    "clvAmostra": 121
   }
 }
