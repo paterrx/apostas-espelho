@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T14:58:30-03:00",
+  "geradoEm": "2026-12-28T15:03:30-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73688,7 +73688,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73700,7 +73700,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "62bcd719-29d5-4f60-a64b-dd75b1a0cca5",
@@ -73865,10 +73865,10 @@
       "moeda": "USDC",
       "oddCravada": 1.79,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.736,
+      "clvPct": 3.11,
+      "clv": 0.0311,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -73877,10 +73877,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-hockeyettan/37845718",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j102",
+      "clvOdd": 1.79,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "6287bb49-92a8-4754-b870-e45a19b76e13",
@@ -73963,7 +73963,7 @@
     "lucro": 870.46,
     "roiPct": 2.6,
     "evMedioPct": 6,
-    "clvMedioPct": 2.12,
-    "clvAmostra": 126
+    "clvMedioPct": 2.13,
+    "clvAmostra": 127
   }
 }
