@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T05:27:45-03:00",
+  "geradoEm": "2026-12-28T05:32:45-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -72497,10 +72497,10 @@
       "moeda": "USDC",
       "oddCravada": 1.61,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.7,
+      "clvPct": -5.29,
+      "clv": -0.0529,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -72509,10 +72509,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/arema-fc-vs-persita-tangerang-45574440",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j85",
+      "clvOdd": 1.61,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     },
     {
       "id": "4462bfd5-3d8d-570e-a373-fb0d9bb3b831",
@@ -72631,7 +72631,7 @@
     "lucro": 877.65,
     "roiPct": 2.63,
     "evMedioPct": 5.99,
-    "clvMedioPct": 2.77,
-    "clvAmostra": 102
+    "clvMedioPct": 2.69,
+    "clvAmostra": 103
   }
 }
