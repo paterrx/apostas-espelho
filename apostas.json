@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T07:37:55-03:00",
+  "geradoEm": "2026-12-28T07:42:55-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -73091,7 +73091,7 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "sem-id-94d0b056825a85d1",
+      "id": "31bbee84-8aca-5fb1-8638-f7d9792bae68",
       "fonteId": "pipeline",
       "data": "2026-12-28T07:30:00-03:00",
       "dia": "2026-12-28",
@@ -73105,7 +73105,7 @@
       "odd": 1.506,
       "oddJusta": 1.432,
       "evPct": 5.17,
-      "stake": 7.72,
+      "stake": 7.7,
       "moeda": "USDC",
       "oddCravada": 1.506,
       "derivaPrecoPct": 0,
@@ -73131,7 +73131,7 @@
     "total": 1911,
     "abertas": 45,
     "resolvidas": 1715,
-    "stake": 38927.17,
+    "stake": 38927.15,
     "lucro": 877.32,
     "roiPct": 2.63,
     "evMedioPct": 6.02,
