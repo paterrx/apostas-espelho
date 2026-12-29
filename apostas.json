@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T05:29:31-03:00",
+  "geradoEm": "2026-12-29T05:34:32-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74621,10 +74621,10 @@
       "moeda": "USDC",
       "oddCravada": 2.091,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.393,
+      "clvPct": -12.62,
+      "clv": -0.12619999999999998,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74633,10 +74633,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1002725474930236",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j119",
+      "clvOdd": 2.091,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-8752903745253eb3",
@@ -74741,7 +74741,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/australia-t6c95-nbl1-women-south/37856142",
       "origemTip": null,
-      "clvEvento": "j119",
+      "clvEvento": "j120",
       "clvOdd": 1.75,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -74755,7 +74755,7 @@
     "lucro": 774.49,
     "roiPct": 2.28,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.55,
-    "clvAmostra": 148
+    "clvMedioPct": 2.45,
+    "clvAmostra": 149
   }
 }
