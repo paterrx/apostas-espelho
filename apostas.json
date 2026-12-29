@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T15:15:09-03:00",
+  "geradoEm": "2026-12-29T15:20:10-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -75683,7 +75683,7 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "sem-id-d3243a00b2c47d96",
+      "id": "459f05be-3c8a-5f7b-9b24-d4ea70e719dd",
       "fonteId": "pipeline",
       "data": "2026-12-29T15:09:00-03:00",
       "dia": "2026-12-29",
@@ -75720,7 +75720,7 @@
     },
     {
       "id": "1186bdeb-79ac-4087-b390-02f03a54f887",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-29T15:14:00-03:00",
       "dia": "2026-12-29",
       "hora": "15:14",
@@ -75753,13 +75753,49 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "9d36b281-daaf-4b25-8869-76c0d8762521",
+      "fonteId": "extrato",
+      "data": "2026-12-29T15:17:00-03:00",
+      "dia": "2026-12-29",
+      "hora": "15:17",
+      "jogo": "Reyer Venezia x La Laguna Tenerife",
+      "liga": "Eurocup",
+      "aposta": "Reyer Venezia +3.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Cloudbet",
+      "odd": 1.68,
+      "oddJusta": 1.631,
+      "evPct": 3,
+      "stake": 10,
+      "moeda": "USDC",
+      "oddCravada": 1.68,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/basketball/international-eurocup/37909346",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1984,
-    "abertas": 48,
+    "total": 1985,
+    "abertas": 49,
     "resolvidas": 1785,
-    "stake": 40001.74,
+    "stake": 40011.74,
     "lucro": 818.13,
     "roiPct": 2.38,
     "evMedioPct": 5.99,
