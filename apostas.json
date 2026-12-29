@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T15:30:10-03:00",
+  "geradoEm": "2026-12-29T15:35:11-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -75308,7 +75308,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75320,7 +75320,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "563492c4-39f7-497c-9bfe-01f173c1bb54",
@@ -75452,7 +75452,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75464,7 +75464,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "470421758",
@@ -75521,10 +75521,10 @@
       "moeda": "USDC",
       "oddCravada": 1.907,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.159,
+      "clvPct": -11.67,
+      "clv": -0.1167,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75533,10 +75533,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100014172902512",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j130",
+      "clvOdd": 1.907,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-8c7d3696ea62cdcc",
@@ -75665,10 +75665,10 @@
       "moeda": "USDC",
       "oddCravada": 1.97,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.99,
+      "clvPct": -1.01,
+      "clv": -0.0101,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75677,10 +75677,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del/37909176",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j131",
+      "clvOdd": 1.97,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "459f05be-3c8a-5f7b-9b24-d4ea70e719dd",
@@ -75799,7 +75799,7 @@
     "lucro": 818.13,
     "roiPct": 2.38,
     "evMedioPct": 5.99,
-    "clvMedioPct": 2.63,
-    "clvAmostra": 160
+    "clvMedioPct": 2.52,
+    "clvAmostra": 162
   }
 }
