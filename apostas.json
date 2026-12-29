@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T11:09:58-03:00",
+  "geradoEm": "2026-12-29T11:14:59-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -75089,10 +75089,10 @@
       "moeda": "USDC",
       "oddCravada": 2.13,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.759,
+      "clvPct": 21.09,
+      "clv": 0.2109,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75101,10 +75101,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37930204",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j123",
+      "clvOdd": 2.13,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -75115,7 +75115,7 @@
     "lucro": 827.55,
     "roiPct": 2.42,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.39,
-    "clvAmostra": 151
+    "clvMedioPct": 2.51,
+    "clvAmostra": 152
   }
 }
