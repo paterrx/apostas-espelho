@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T09:44:52-03:00",
+  "geradoEm": "2026-12-29T09:49:52-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74801,10 +74801,10 @@
       "moeda": "USDC",
       "oddCravada": 1.83,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.974,
+      "clvPct": -7.29,
+      "clv": -0.0729,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74813,10 +74813,10 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j121",
+      "clvOdd": 1.83,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "317419835",
@@ -74876,7 +74876,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74888,7 +74888,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "96a85f2e-cafd-5224-ae45-a4fd6701ad50",
@@ -75033,17 +75033,53 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "24e8dcd1-cf31-5438-a999-ac7b74f3ccd7",
+      "fonteId": "pipeline",
+      "data": "2026-12-29T09:36:00-03:00",
+      "dia": "2026-12-29",
+      "hora": "09:36",
+      "jogo": "Azazga x AC Paradou",
+      "liga": "Ligue 2",
+      "aposta": "Azazga 0",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Apexium",
+      "odd": 1.516,
+      "oddJusta": 1.458,
+      "evPct": 3.98,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.516,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://apexiumbet.com/trade/soccer/id1001432177973532",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1964,
-    "abertas": 33,
+    "total": 1965,
+    "abertas": 34,
     "resolvidas": 1779,
-    "stake": 39654.09,
+    "stake": 39674.09,
     "lucro": 827.55,
     "roiPct": 2.42,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.45,
-    "clvAmostra": 149
+    "clvMedioPct": 2.38,
+    "clvAmostra": 150
   }
 }
