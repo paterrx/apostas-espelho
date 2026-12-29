@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T23:04:09-03:00",
+  "geradoEm": "2026-12-28T23:09:09-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74513,10 +74513,10 @@
       "moeda": "USDC",
       "oddCravada": 1.89,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.991,
+      "clvPct": -5.07,
+      "clv": -0.0507,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74525,10 +74525,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37913465",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j116",
+      "clvOdd": 1.89,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "59f901b6-e3fa-4b0a-b859-f66d84c76198",
@@ -74561,7 +74561,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/usa-ahl/37905608",
       "origemTip": null,
-      "clvEvento": "j116",
+      "clvEvento": "j117",
       "clvOdd": 1.75,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -74597,7 +74597,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720102",
       "origemTip": null,
-      "clvEvento": "j117",
+      "clvEvento": "j118",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -74611,7 +74611,7 @@
     "lucro": 779.83,
     "roiPct": 2.3,
     "evMedioPct": 6.03,
-    "clvMedioPct": 2.61,
-    "clvAmostra": 146
+    "clvMedioPct": 2.56,
+    "clvAmostra": 147
   }
 }
