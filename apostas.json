@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T20:58:50-03:00",
+  "geradoEm": "2026-12-28T21:03:51-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74012,7 +74012,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74024,7 +74024,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "02bfa342-cd10-4859-8f95-e2318d3c10cf",
@@ -74369,10 +74369,10 @@
       "moeda": "USDC",
       "oddCravada": 1.81,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.744,
+      "clvPct": 3.78,
+      "clv": 0.0378,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74381,10 +74381,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-quebec-major-junior-hockey-league/37869419",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j112",
+      "clvOdd": 1.81,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "8ca6d1e6-9976-487f-a3c3-f6d6f5cffdd3",
@@ -74408,7 +74408,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74420,7 +74420,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "sem-id-0050bf74856a548b",
@@ -74539,7 +74539,7 @@
     "lucro": 779.83,
     "roiPct": 2.3,
     "evMedioPct": 6.04,
-    "clvMedioPct": 2.6,
-    "clvAmostra": 140
+    "clvMedioPct": 2.61,
+    "clvAmostra": 141
   }
 }
