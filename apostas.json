@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T21:08:52-03:00",
+  "geradoEm": "2026-12-28T21:13:53-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74496,7 +74496,7 @@
     },
     {
       "id": "bceb5cc8-16c7-4851-a643-826a55d867ee",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-28T20:52:00-03:00",
       "dia": "2026-12-28",
       "hora": "20:52",
@@ -74529,16 +74529,52 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "59f901b6-e3fa-4b0a-b859-f66d84c76198",
+      "fonteId": "pipeline",
+      "data": "2026-12-28T21:12:00-03:00",
+      "dia": "2026-12-28",
+      "hora": "21:12",
+      "jogo": "Milwaukee Admirals x Rockford IceHogs",
+      "liga": "AHL",
+      "aposta": "Milwaukee Admirals -0.5",
+      "categoria": "handicap",
+      "lado": "casa",
+      "casa": "Cloudbet",
+      "odd": 1.75,
+      "oddJusta": 1.699,
+      "evPct": 3,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.75,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/usa-ahl/37905608",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 1950,
-    "abertas": 46,
+    "total": 1951,
+    "abertas": 47,
     "resolvidas": 1752,
-    "stake": 39466.47,
+    "stake": 39486.47,
     "lucro": 779.83,
     "roiPct": 2.3,
-    "evMedioPct": 6.04,
+    "evMedioPct": 6.03,
     "clvMedioPct": 2.61,
     "clvAmostra": 141
   }
