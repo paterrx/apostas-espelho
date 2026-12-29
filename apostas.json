@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T16:45:15-03:00",
+  "geradoEm": "2026-12-29T16:50:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -75125,10 +75125,10 @@
       "moeda": "USDC",
       "oddCravada": 2.028,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.009,
+      "clvPct": 0.95,
+      "clv": 0.0095,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75137,10 +75137,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000001872340236",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j126",
+      "clvOdd": 2.028,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "9529f218-5bef-4c19-9f3a-958575392ea8",
@@ -75173,7 +75173,7 @@
       "liquidacao": "perdida",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37907591",
       "origemTip": null,
-      "clvEvento": "j126",
+      "clvEvento": "j127",
       "clvOdd": 1.57,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75209,7 +75209,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000001772221554",
       "origemTip": null,
-      "clvEvento": "j127",
+      "clvEvento": "j128",
       "clvOdd": 1.949,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75245,7 +75245,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-allsvenskan/37908273",
       "origemTip": null,
-      "clvEvento": "j128",
+      "clvEvento": "j129",
       "clvOdd": 2.47,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75281,7 +75281,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064873841580",
       "origemTip": null,
-      "clvEvento": "j129",
+      "clvEvento": "j130",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75425,7 +75425,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-allsvenskan/37909561",
       "origemTip": null,
-      "clvEvento": "j130",
+      "clvEvento": "j131",
       "clvOdd": 1.94,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75497,7 +75497,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/cd-tropezon-vs-rayo-cantabria-45852363",
       "origemTip": null,
-      "clvEvento": "j131",
+      "clvEvento": "j132",
       "clvOdd": 2.04,
       "clvOddFonte": "recibo",
       "clvEstado": "medido"
@@ -75533,7 +75533,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100014172902512",
       "origemTip": null,
-      "clvEvento": "j132",
+      "clvEvento": "j133",
       "clvOdd": 1.907,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75677,7 +75677,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del/37909176",
       "origemTip": null,
-      "clvEvento": "j133",
+      "clvEvento": "j134",
       "clvOdd": 1.97,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75713,7 +75713,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100014172902346",
       "origemTip": null,
-      "clvEvento": "j134",
+      "clvEvento": "j135",
       "clvOdd": 1.868,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75785,7 +75785,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/international-eurocup/37909346",
       "origemTip": null,
-      "clvEvento": "j135",
+      "clvEvento": "j136",
       "clvOdd": 1.68,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75857,7 +75857,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/england-elite-league/37930307",
       "origemTip": null,
-      "clvEvento": "j136",
+      "clvEvento": "j137",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75956,7 +75956,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75968,7 +75968,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     }
   ],
   "resumo": {
@@ -75979,7 +75979,7 @@
     "lucro": 798.13,
     "roiPct": 2.32,
     "evMedioPct": 5.98,
-    "clvMedioPct": 2.37,
-    "clvAmostra": 167
+    "clvMedioPct": 2.36,
+    "clvAmostra": 168
   }
 }
