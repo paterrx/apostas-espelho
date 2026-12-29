@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T13:00:03-03:00",
+  "geradoEm": "2026-12-29T13:05:03-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74945,10 +74945,10 @@
       "moeda": "USDC",
       "oddCravada": 2,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.196,
+      "clvPct": -8.93,
+      "clv": -0.08929999999999999,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74957,10 +74957,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-wehdat-sc-vs-al-jazeera-amman-45699722",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j123",
+      "clvOdd": 2,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     },
     {
       "id": "469918108",
@@ -74981,10 +74981,10 @@
       "moeda": "USDC",
       "oddCravada": 2.75,
       "derivaPrecoPct": -1.08,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.892,
+      "clvPct": -4.91,
+      "clv": -0.049100000000000005,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74993,10 +74993,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-wehdat-sc-vs-al-jazeera-amman-45699722",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j123",
+      "clvOdd": 2.75,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     },
     {
       "id": "6db44aab-7fd6-5584-940e-2be747d9dc27",
@@ -75017,10 +75017,10 @@
       "moeda": "USDC",
       "oddCravada": 1.847,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.196,
+      "clvPct": -15.89,
+      "clv": -0.1589,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75029,10 +75029,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000092976638440",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j123",
+      "clvOdd": 1.847,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "24e8dcd1-cf31-5438-a999-ac7b74f3ccd7",
@@ -75065,7 +75065,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001432177973532",
       "origemTip": null,
-      "clvEvento": "j123",
+      "clvEvento": "j124",
       "clvOdd": 1.516,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75101,7 +75101,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37930204",
       "origemTip": null,
-      "clvEvento": "j124",
+      "clvEvento": "j125",
       "clvOdd": 2.13,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75161,10 +75161,10 @@
       "moeda": "USDC",
       "oddCravada": 1.57,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.486,
+      "clvPct": 5.65,
+      "clv": 0.0565,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75173,10 +75173,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/russia-vhl/37907591",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j126",
+      "clvOdd": 1.57,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -75187,7 +75187,7 @@
     "lucro": 827.55,
     "roiPct": 2.42,
     "evMedioPct": 6.01,
-    "clvMedioPct": 2.84,
-    "clvAmostra": 153
+    "clvMedioPct": 2.61,
+    "clvAmostra": 157
   }
 }
