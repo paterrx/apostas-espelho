@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T12:00:01-03:00",
+  "geradoEm": "2026-12-29T12:05:02-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74837,10 +74837,10 @@
       "moeda": "USDC",
       "oddCravada": 2.75,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.814,
+      "clvPct": 51.6,
+      "clv": 0.516,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74849,10 +74849,10 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j122",
+      "clvOdd": 2.75,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "317419919",
@@ -75065,7 +75065,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001432177973532",
       "origemTip": null,
-      "clvEvento": "j122",
+      "clvEvento": "j123",
       "clvOdd": 1.516,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75101,7 +75101,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37930204",
       "origemTip": null,
-      "clvEvento": "j123",
+      "clvEvento": "j124",
       "clvOdd": 2.13,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75115,7 +75115,7 @@
     "lucro": 827.55,
     "roiPct": 2.42,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.51,
-    "clvAmostra": 152
+    "clvMedioPct": 2.84,
+    "clvAmostra": 153
   }
 }
