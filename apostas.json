@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T20:00:27-03:00",
+  "geradoEm": "2026-12-29T20:05:28-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -75377,10 +75377,10 @@
       "moeda": "USDC",
       "oddCravada": 1.978,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.938,
+      "clvPct": 2.06,
+      "clv": 0.0206,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75389,10 +75389,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064874777148",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j131",
+      "clvOdd": 1.978,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "fa05eaab-569e-47c6-9c17-0b370c3ebb85",
@@ -75425,7 +75425,7 @@
       "liquidacao": "perdida",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-allsvenskan/37909561",
       "origemTip": null,
-      "clvEvento": "j131",
+      "clvEvento": "j132",
       "clvOdd": 1.94,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75497,7 +75497,7 @@
       "liquidacao": "perdida",
       "link": "https://1win.io/betting/match/sport/cd-tropezon-vs-rayo-cantabria-45852363",
       "origemTip": null,
-      "clvEvento": "j132",
+      "clvEvento": "j133",
       "clvOdd": 2.04,
       "clvOddFonte": "recibo",
       "clvEstado": "medido"
@@ -75533,7 +75533,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100014172902512",
       "origemTip": null,
-      "clvEvento": "j133",
+      "clvEvento": "j134",
       "clvOdd": 1.907,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75557,10 +75557,10 @@
       "moeda": "USDC",
       "oddCravada": 1.998,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.047,
+      "clvPct": -2.39,
+      "clv": -0.0239,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75569,10 +75569,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064873210286",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j135",
+      "clvOdd": 1.998,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "0f01fa3a-a6f1-562e-bd95-d0339f9d107a",
@@ -75677,7 +75677,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del/37909176",
       "origemTip": null,
-      "clvEvento": "j134",
+      "clvEvento": "j136",
       "clvOdd": 1.97,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75713,7 +75713,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100014172902346",
       "origemTip": null,
-      "clvEvento": "j135",
+      "clvEvento": "j137",
       "clvOdd": 1.868,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -75785,7 +75785,7 @@
       "liquidacao": "ganha",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/international-eurocup/37909346",
       "origemTip": null,
-      "clvEvento": "j136",
+      "clvEvento": "j138",
       "clvOdd": 1.68,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -75857,7 +75857,7 @@
       "liquidacao": "perdida",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/england-elite-league/37930307",
       "origemTip": null,
-      "clvEvento": "j137",
+      "clvEvento": "j139",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -76195,7 +76195,7 @@
     "lucro": 767.53,
     "roiPct": 2.23,
     "evMedioPct": 5.98,
-    "clvMedioPct": 2.36,
-    "clvAmostra": 168
+    "clvMedioPct": 2.33,
+    "clvAmostra": 170
   }
 }
