@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T14:10:05-03:00",
+  "geradoEm": "2026-12-29T14:15:05-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74589,12 +74589,12 @@
       "clvPct": 2.86,
       "clv": 0.0286,
       "fonteClv": "justa_fechamento_tela",
-      "retornoPotencial": null,
-      "resultado": "",
-      "status": "ACCEPTED",
-      "lucro": null,
+      "retornoPotencial": 39.56,
+      "resultado": "WIN",
+      "status": "COMPLETED",
+      "lucro": 19.56,
       "conferido": "",
-      "liquidacao": "aberta",
+      "liquidacao": "ganha",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720102",
       "origemTip": null,
       "clvEvento": "j118",
@@ -75359,7 +75359,7 @@
       "clvEstado": "sem_fechamento"
     },
     {
-      "id": "sem-id-eb006d9532b29f48",
+      "id": "9243bb2d-147f-5e6d-98f3-5ebfb05e3a77",
       "fonteId": "pipeline",
       "data": "2026-12-29T14:00:00-03:00",
       "dia": "2026-12-29",
@@ -75396,7 +75396,7 @@
     },
     {
       "id": "fa05eaab-569e-47c6-9c17-0b370c3ebb85",
-      "fonteId": "executor",
+      "fonteId": "extrato",
       "data": "2026-12-29T14:02:00-03:00",
       "dia": "2026-12-29",
       "hora": "14:02",
@@ -75432,7 +75432,7 @@
     },
     {
       "id": "20df7c84-c849-4f96-b83b-0379758825d0",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-29T14:05:00-03:00",
       "dia": "2026-12-29",
       "hora": "14:05",
@@ -75469,11 +75469,11 @@
   ],
   "resumo": {
     "total": 1976,
-    "abertas": 42,
-    "resolvidas": 1783,
+    "abertas": 41,
+    "resolvidas": 1784,
     "stake": 39870.2,
-    "lucro": 799.57,
-    "roiPct": 2.33,
+    "lucro": 819.13,
+    "roiPct": 2.39,
     "evMedioPct": 6.01,
     "clvMedioPct": 2.61,
     "clvAmostra": 157
