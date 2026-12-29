@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-28T21:59:01-03:00",
+  "geradoEm": "2026-12-28T22:04:02-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74441,10 +74441,10 @@
       "moeda": "USDC",
       "oddCravada": 1.988,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.888,
+      "clvPct": 5.3,
+      "clv": 0.053,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74453,10 +74453,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064875004138",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j114",
+      "clvOdd": 1.988,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "9827170d-2676-5cce-af74-10f4702b889a",
@@ -74489,7 +74489,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720100",
       "origemTip": null,
-      "clvEvento": "j114",
+      "clvEvento": "j115",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -74561,7 +74561,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/usa-ahl/37905608",
       "origemTip": null,
-      "clvEvento": "j115",
+      "clvEvento": "j116",
       "clvOdd": 1.75,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -74575,7 +74575,7 @@
     "lucro": 779.83,
     "roiPct": 2.3,
     "evMedioPct": 6.03,
-    "clvMedioPct": 2.59,
-    "clvAmostra": 144
+    "clvMedioPct": 2.61,
+    "clvAmostra": 145
   }
 }
