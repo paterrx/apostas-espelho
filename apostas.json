@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T04:59:30-03:00",
+  "geradoEm": "2026-12-29T05:04:30-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -74729,10 +74729,10 @@
       "moeda": "USDC",
       "oddCravada": 1.75,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.731,
+      "clvPct": 1.1,
+      "clv": 0.011000000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -74741,10 +74741,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/australia-t6c95-nbl1-women-south/37856142",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j119",
+      "clvOdd": 1.75,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -74755,7 +74755,7 @@
     "lucro": 774.49,
     "roiPct": 2.28,
     "evMedioPct": 6.02,
-    "clvMedioPct": 2.56,
-    "clvAmostra": 147
+    "clvMedioPct": 2.55,
+    "clvAmostra": 148
   }
 }
