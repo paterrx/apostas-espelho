@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T10:56:47-03:00",
+  "geradoEm": "2026-12-30T11:01:47-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -76673,10 +76673,10 @@
       "moeda": "USDC",
       "oddCravada": 2.25,
       "derivaPrecoPct": -2.17,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.295,
+      "clvPct": -1.96,
+      "clv": -0.0196,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76685,10 +76685,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/turkey-super-lig-women/37906768",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j156",
+      "clvOdd": 2.25,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "1f471281-8e9e-5e64-b6c2-712cf84a3815",
@@ -76829,7 +76829,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001925073349726",
       "origemTip": null,
-      "clvEvento": "j156",
+      "clvEvento": "j157",
       "clvOdd": 1.711,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76865,7 +76865,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001925073349726",
       "origemTip": null,
-      "clvEvento": "j156",
+      "clvEvento": "j157",
       "clvOdd": 2.471,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76901,7 +76901,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j157",
+      "clvEvento": "j158",
       "clvOdd": 2.03,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -77131,7 +77131,7 @@
     "lucro": 759.91,
     "roiPct": 2.19,
     "evMedioPct": 5.95,
-    "clvMedioPct": 2.19,
-    "clvAmostra": 191
+    "clvMedioPct": 2.17,
+    "clvAmostra": 192
   }
 }
