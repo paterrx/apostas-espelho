@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T14:57:02-03:00",
+  "geradoEm": "2026-12-30T15:02:02-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -77573,10 +77573,10 @@
       "moeda": "USDC",
       "oddCravada": 2.32,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.055,
+      "clvPct": 12.9,
+      "clv": 0.129,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77585,10 +77585,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-hockeyettan/37924414",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j165",
+      "clvOdd": 2.32,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "879b1a9c-b208-44c9-9a61-1cce59b81800",
@@ -77699,11 +77699,47 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "e8b38e2c-547c-4cf3-b6df-91fed0a1b932",
+      "id": "fd2c6504-2cd9-4d5e-ab2b-4a740538c14a",
       "fonteId": "pipeline",
       "data": "2026-12-30T14:55:00-03:00",
       "dia": "2026-12-30",
       "hora": "14:55",
+      "jogo": "Dresdner Eislowen x Kassel Huskies",
+      "liga": "DEL 2",
+      "aposta": "Empate ou Kassel Huskies",
+      "categoria": "vencedor",
+      "lado": "fora",
+      "casa": "Cloudbet",
+      "odd": 1.8,
+      "oddJusta": 1.747,
+      "evPct": 3,
+      "stake": 6.66,
+      "moeda": "USDC",
+      "oddCravada": 1.8,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37925177",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
+    },
+    {
+      "id": "e8b38e2c-547c-4cf3-b6df-91fed0a1b932",
+      "fonteId": "executor",
+      "data": "2026-12-30T14:56:00-03:00",
+      "dia": "2026-12-30",
+      "hora": "14:56",
       "jogo": "Dresdner Eislowen x Kassel Huskies",
       "liga": "DEL 2",
       "aposta": "Kassel Huskies +0.5",
@@ -77736,14 +77772,14 @@
     }
   ],
   "resumo": {
-    "total": 2039,
-    "abertas": 51,
+    "total": 2040,
+    "abertas": 52,
     "resolvidas": 1835,
-    "stake": 40726.95,
+    "stake": 40733.61,
     "lucro": 729.86,
     "roiPct": 2.08,
     "evMedioPct": 5.93,
-    "clvMedioPct": 2.33,
-    "clvAmostra": 201
+    "clvMedioPct": 2.39,
+    "clvAmostra": 202
   }
 }
