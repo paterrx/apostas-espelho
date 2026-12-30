@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T15:27:04-03:00",
+  "geradoEm": "2026-12-30T15:32:04-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -77177,10 +77177,10 @@
       "moeda": "USDC",
       "oddCravada": 2,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.348,
+      "clvPct": -14.82,
+      "clv": -0.1482,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77189,10 +77189,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37925172",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j161",
+      "clvOdd": 2,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "0e265ae2-494d-5cf7-b4fb-b7140ff650da",
@@ -77213,10 +77213,10 @@
       "moeda": "USDC",
       "oddCravada": 1.838,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.748,
+      "clvPct": 5.15,
+      "clv": 0.051500000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77225,10 +77225,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100014174290228",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j162",
+      "clvOdd": 1.838,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "a88a1923-a6a0-47bd-b144-7d11619398d9",
@@ -77261,7 +77261,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/finland-mestis/37938081",
       "origemTip": null,
-      "clvEvento": "j161",
+      "clvEvento": "j163",
       "clvOdd": 1.89,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -77297,7 +77297,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/widad-temara-vs-raja-de-casablanca-45651557",
       "origemTip": null,
-      "clvEvento": "j162",
+      "clvEvento": "j164",
       "clvOdd": 1.49,
       "clvOddFonte": "recibo",
       "clvEstado": "medido"
@@ -77369,7 +77369,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/al-faisaly-sc-amman-vs-al-salt-45703822",
       "origemTip": null,
-      "clvEvento": "j163",
+      "clvEvento": "j165",
       "clvOdd": 1.6,
       "clvOddFonte": "recibo",
       "clvEstado": "medido"
@@ -77405,7 +77405,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000092976638444",
       "origemTip": null,
-      "clvEvento": "j163",
+      "clvEvento": "j165",
       "clvOdd": 1.594,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -77441,7 +77441,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/finland-mestis/37938079",
       "origemTip": null,
-      "clvEvento": "j164",
+      "clvEvento": "j166",
       "clvOdd": 2.39,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -77477,7 +77477,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100014172902350",
       "origemTip": null,
-      "clvEvento": "j165",
+      "clvEvento": "j167",
       "clvOdd": 1.875,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -77537,10 +77537,10 @@
       "moeda": "USDC",
       "oddCravada": 1.58,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.774,
+      "clvPct": -10.94,
+      "clv": -0.1094,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77549,10 +77549,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-alps-hockey-league/37925172",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j161",
+      "clvOdd": 1.58,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "0d37b3d8-c0aa-4bcc-9672-011d33fecc2a",
@@ -77585,7 +77585,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/sweden-hockeyettan/37924414",
       "origemTip": null,
-      "clvEvento": "j166",
+      "clvEvento": "j168",
       "clvOdd": 2.32,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -77609,10 +77609,10 @@
       "moeda": "USDC",
       "oddCravada": 2.15,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.883,
+      "clvPct": 14.18,
+      "clv": 0.1418,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77621,10 +77621,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37925178",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j169",
+      "clvOdd": 2.15,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "25e1be74-3ad4-413b-a281-f805c4dfb21f",
@@ -77753,10 +77753,10 @@
       "moeda": "USDC",
       "oddCravada": 1.81,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.739,
+      "clvPct": 4.08,
+      "clv": 0.0408,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77765,10 +77765,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/germany-del-2/37925177",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j170",
+      "clvOdd": 1.81,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "d349abdb-494f-50bc-a118-56231e3065c2",
@@ -77887,7 +77887,7 @@
     "lucro": 729.86,
     "roiPct": 2.08,
     "evMedioPct": 5.93,
-    "clvMedioPct": 2.38,
-    "clvAmostra": 203
+    "clvMedioPct": 2.32,
+    "clvAmostra": 208
   }
 }
