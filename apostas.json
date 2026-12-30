@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T11:06:48-03:00",
+  "geradoEm": "2026-12-30T11:11:48-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -76745,10 +76745,10 @@
       "moeda": "USDC",
       "oddCravada": 1.94,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.06,
+      "clvPct": -5.83,
+      "clv": -0.0583,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76757,10 +76757,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37944987",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j157",
+      "clvOdd": 1.94,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "e5d2ff38-fcc9-59c6-892f-e049b1beddff",
@@ -76829,7 +76829,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001925073349726",
       "origemTip": null,
-      "clvEvento": "j157",
+      "clvEvento": "j158",
       "clvOdd": 1.711,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76865,7 +76865,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001925073349726",
       "origemTip": null,
-      "clvEvento": "j157",
+      "clvEvento": "j158",
       "clvOdd": 2.471,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76901,7 +76901,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": "j158",
+      "clvEvento": "j159",
       "clvOdd": 2.03,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76997,10 +76997,10 @@
       "moeda": "USDC",
       "oddCravada": 2.96,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.364,
+      "clvPct": 25.21,
+      "clv": 0.2521,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77009,10 +77009,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37944987",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j157",
+      "clvOdd": 2.96,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "6e7d9766-c514-4639-888b-df592653dca0",
@@ -77033,10 +77033,10 @@
       "moeda": "USDC",
       "oddCravada": 2.2,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.855,
+      "clvPct": 18.6,
+      "clv": 0.18600000000000003,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77045,10 +77045,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-spengler-cup/37944987",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j157",
+      "clvOdd": 2.2,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "0014bf19-64d0-4699-a478-4edb9578a48a",
@@ -77167,7 +77167,7 @@
     "lucro": 759.91,
     "roiPct": 2.19,
     "evMedioPct": 5.95,
-    "clvMedioPct": 2.17,
-    "clvAmostra": 192
+    "clvMedioPct": 2.33,
+    "clvAmostra": 195
   }
 }
