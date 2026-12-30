@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T06:01:23-03:00",
+  "geradoEm": "2026-12-30T06:06:25-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -76691,7 +76691,7 @@
       "clvEstado": "aguardando"
     },
     {
-      "id": "sem-id-fc9c43ebc877def7",
+      "id": "1f471281-8e9e-5e64-b6c2-712cf84a3815",
       "fonteId": "pipeline",
       "data": "2026-12-30T05:50:00-03:00",
       "dia": "2026-12-30",
@@ -76728,7 +76728,7 @@
     },
     {
       "id": "8eea9e30-993d-4416-9f26-2e94b6cba17f",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-30T05:52:00-03:00",
       "dia": "2026-12-30",
       "hora": "05:52",
