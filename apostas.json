@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T08:31:39-03:00",
+  "geradoEm": "2026-12-30T08:36:39-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -76601,10 +76601,10 @@
       "moeda": "USDC",
       "oddCravada": 1.838,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.855,
+      "clvPct": -0.92,
+      "clv": -0.0092,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76613,10 +76613,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674786572",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j154",
+      "clvOdd": 1.838,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "471248832",
@@ -76649,7 +76649,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/ankaragucu-u19-vs-keciorengucu-u19-45908057",
       "origemTip": null,
-      "clvEvento": "j154",
+      "clvEvento": "j155",
       "clvOdd": 1.75,
       "clvOddFonte": "recibo",
       "clvEstado": "medido"
@@ -76784,7 +76784,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76796,7 +76796,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "4a6d982e-bd55-5a8b-93b9-39056d9ad2d7",
@@ -76829,7 +76829,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001925073349726",
       "origemTip": null,
-      "clvEvento": "j155",
+      "clvEvento": "j156",
       "clvOdd": 1.711,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76865,7 +76865,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001925073349726",
       "origemTip": null,
-      "clvEvento": "j155",
+      "clvEvento": "j156",
       "clvOdd": 2.471,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76879,7 +76879,7 @@
     "lucro": 760.15,
     "roiPct": 2.19,
     "evMedioPct": 5.95,
-    "clvMedioPct": 2.26,
-    "clvAmostra": 189
+    "clvMedioPct": 2.24,
+    "clvAmostra": 190
   }
 }
