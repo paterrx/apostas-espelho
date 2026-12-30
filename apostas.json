@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T09:26:42-03:00",
+  "geradoEm": "2026-12-30T09:31:42-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -76889,10 +76889,10 @@
       "moeda": "USDC",
       "oddCravada": 2.03,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.223,
+      "clvPct": -8.68,
+      "clv": -0.0868,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76901,10 +76901,10 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j157",
+      "clvOdd": 2.03,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "1110fe8e-b1f1-5b85-b8a7-9662bf75a7d2",
@@ -76987,7 +76987,7 @@
     "lucro": 759.91,
     "roiPct": 2.19,
     "evMedioPct": 5.94,
-    "clvMedioPct": 2.24,
-    "clvAmostra": 190
+    "clvMedioPct": 2.19,
+    "clvAmostra": 191
   }
 }
