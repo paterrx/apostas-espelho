@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T00:05:47-03:00",
+  "geradoEm": "2026-12-30T00:10:47-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -76385,10 +76385,10 @@
       "moeda": "USDC",
       "oddCravada": 1.97,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.91,
+      "clvPct": 3.14,
+      "clv": 0.031400000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76397,10 +76397,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37914145",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j150",
+      "clvOdd": 1.97,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "sem-id-dac95e7ff459db14",
@@ -76505,7 +76505,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064874525092",
       "origemTip": null,
-      "clvEvento": "j150",
+      "clvEvento": "j151",
       "clvOdd": 1.95,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76520,6 +76520,6 @@
     "roiPct": 2.2,
     "evMedioPct": 5.96,
     "clvMedioPct": 2.48,
-    "clvAmostra": 183
+    "clvAmostra": 184
   }
 }
