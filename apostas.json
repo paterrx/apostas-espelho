@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T22:00:37-03:00",
+  "geradoEm": "2026-12-29T22:05:37-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -75884,7 +75884,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -75896,7 +75896,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "c3337646-95dc-5172-af42-be5bace0ed76",
@@ -76313,10 +76313,10 @@
       "moeda": "USDC",
       "oddCravada": 1.988,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.881,
+      "clvPct": 5.69,
+      "clv": 0.056900000000000006,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76325,10 +76325,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064872714670",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j149",
+      "clvOdd": 1.988,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "cb470144-e6e8-439e-8822-bf9d9e66c009",
@@ -76411,7 +76411,7 @@
     "lucro": 762.41,
     "roiPct": 2.21,
     "evMedioPct": 5.97,
-    "clvMedioPct": 2.45,
-    "clvAmostra": 181
+    "clvMedioPct": 2.46,
+    "clvAmostra": 182
   }
 }
