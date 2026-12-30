@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-29T21:10:32-03:00",
+  "geradoEm": "2026-12-29T21:15:32-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -76025,10 +76025,10 @@
       "moeda": "USDC",
       "oddCravada": 1.998,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.982,
+      "clvPct": 0.81,
+      "clv": 0.008100000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76037,10 +76037,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720108",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j144",
+      "clvOdd": 1.998,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "94d9b4c7-9346-5e7c-aa1c-2db6cb7e27fd",
@@ -76061,10 +76061,10 @@
       "moeda": "USDC",
       "oddCravada": 1.998,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.991,
+      "clvPct": 0.35,
+      "clv": 0.0034999999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -76073,10 +76073,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100013273720110",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j145",
+      "clvOdd": 1.998,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "ed63651c-de4c-4806-8a9e-cb8a5e9dd057",
@@ -76181,7 +76181,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-quebec-major-junior-hockey-league/37928217",
       "origemTip": null,
-      "clvEvento": "j144",
+      "clvEvento": "j146",
       "clvOdd": 2.21,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -76217,7 +76217,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064873935536",
       "origemTip": null,
-      "clvEvento": "j145",
+      "clvEvento": "j147",
       "clvOdd": 1.868,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76253,7 +76253,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064873935536",
       "origemTip": null,
-      "clvEvento": "j145",
+      "clvEvento": "j147",
       "clvOdd": 1.969,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76289,7 +76289,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064873409950",
       "origemTip": null,
-      "clvEvento": "j146",
+      "clvEvento": "j148",
       "clvOdd": 1.95,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -76332,7 +76332,7 @@
     },
     {
       "id": "cb470144-e6e8-439e-8822-bf9d9e66c009",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2026-12-29T20:48:00-03:00",
       "dia": "2026-12-29",
       "hora": "20:48",
@@ -76365,17 +76365,53 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "sem_fechamento"
+    },
+    {
+      "id": "2b1f2581-be5a-44d5-8c85-208c331d510e",
+      "fonteId": "pipeline",
+      "data": "2026-12-29T21:10:00-03:00",
+      "dia": "2026-12-29",
+      "hora": "21:10",
+      "jogo": "Seattle Thunderbirds x Edmonton Oil Kings",
+      "liga": "WHL",
+      "aposta": "Mais de 6.5",
+      "categoria": "total",
+      "lado": "mais",
+      "casa": "Cloudbet",
+      "odd": 1.97,
+      "oddJusta": 1.91,
+      "evPct": 3.1,
+      "stake": 20,
+      "moeda": "USDC",
+      "oddCravada": 1.97,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-whl/37914145",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 2001,
-    "abertas": 46,
+    "total": 2002,
+    "abertas": 47,
     "resolvidas": 1802,
-    "stake": 40228.49,
+    "stake": 40248.49,
     "lucro": 762.41,
     "roiPct": 2.21,
     "evMedioPct": 5.97,
-    "clvMedioPct": 2.47,
-    "clvAmostra": 179
+    "clvMedioPct": 2.45,
+    "clvAmostra": 181
   }
 }
