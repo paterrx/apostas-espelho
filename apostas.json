@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T21:27:27-03:00",
+  "geradoEm": "2026-12-30T21:32:28-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -77900,7 +77900,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77912,7 +77912,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "0e1e0943-9c05-42d6-b808-82354d3fcdfc",
