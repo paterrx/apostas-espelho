@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-31T16:04:19-03:00",
+  "geradoEm": "2026-12-31T16:09:20-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -78821,7 +78821,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78833,7 +78833,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "5626f1c7-ca05-4caf-b499-bedc4a8cc2cf",
@@ -78854,10 +78854,10 @@
       "moeda": "USDC",
       "oddCravada": 2.02,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.084,
+      "clvPct": -3.07,
+      "clv": -0.030699999999999998,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78866,10 +78866,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-ohl/37957123",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j182",
+      "clvOdd": 2.02,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "dc95bb69-0871-4159-bd0e-b12e1d6d6241",
@@ -78893,7 +78893,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78905,7 +78905,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "c3a43f4f-3770-47fb-89d8-ccd967b47817",
@@ -78938,7 +78938,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/usa-ncaa/37953184",
       "origemTip": null,
-      "clvEvento": "j182",
+      "clvEvento": "j183",
       "clvOdd": 1.87,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -78974,7 +78974,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/usa-ncaa/37953184",
       "origemTip": null,
-      "clvEvento": "j182",
+      "clvEvento": "j183",
       "clvOdd": 2.12,
       "clvOddFonte": "extrato",
       "clvEstado": "medido"
@@ -79096,7 +79096,7 @@
     "lucro": 652.08,
     "roiPct": 1.82,
     "evMedioPct": 5.95,
-    "clvMedioPct": 2.27,
-    "clvAmostra": 224
+    "clvMedioPct": 2.25,
+    "clvAmostra": 225
   }
 }
