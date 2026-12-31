@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-31T15:59:19-03:00",
+  "geradoEm": "2026-12-31T16:04:19-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -78782,10 +78782,10 @@
       "moeda": "USDC",
       "oddCravada": 1.9,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.734,
+      "clvPct": 9.57,
+      "clv": 0.09570000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78794,10 +78794,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-quebec-major-junior-hockey-league/37957125",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j181",
+      "clvOdd": 1.9,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "df848441-087a-4c79-a10e-e85e5cd3a3a2",
@@ -78926,10 +78926,10 @@
       "moeda": "USDC",
       "oddCravada": 1.87,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.794,
+      "clvPct": 4.24,
+      "clv": 0.0424,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78938,10 +78938,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/usa-ncaa/37953184",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j182",
+      "clvOdd": 1.87,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "ed1506de-0f6c-4a44-a851-e525e095f8a5",
@@ -78962,10 +78962,10 @@
       "moeda": "USDC",
       "oddCravada": 2.12,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.132,
+      "clvPct": -0.56,
+      "clv": -0.005600000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78974,10 +78974,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/basketball/usa-ncaa/37953184",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j182",
+      "clvOdd": 2.12,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "7c725a7a-67a4-4ad3-819b-df6976c11fd3",
@@ -78998,10 +78998,10 @@
       "moeda": "USDC",
       "oddCravada": 2.66,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.23,
+      "clvPct": 19.28,
+      "clv": 0.1928,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -79010,10 +79010,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-quebec-major-junior-hockey-league/37957125",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j181",
+      "clvOdd": 2.66,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "7176db4e-4281-4296-b14a-d1835e402645",
@@ -79073,7 +79073,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -79085,7 +79085,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     }
   ],
   "resumo": {
@@ -79096,7 +79096,7 @@
     "lucro": 652.08,
     "roiPct": 1.82,
     "evMedioPct": 5.95,
-    "clvMedioPct": 2.17,
-    "clvAmostra": 220
+    "clvMedioPct": 2.27,
+    "clvAmostra": 224
   }
 }
