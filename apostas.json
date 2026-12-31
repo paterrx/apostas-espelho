@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-31T12:59:03-03:00",
+  "geradoEm": "2026-12-31T13:04:04-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -78746,10 +78746,10 @@
       "moeda": "USDC",
       "oddCravada": 1.72,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.589,
+      "clvPct": 8.24,
+      "clv": 0.0824,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78758,10 +78758,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/england-elite-league/37921884",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j180",
+      "clvOdd": 1.72,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -78772,7 +78772,7 @@
     "lucro": 610.62,
     "roiPct": 1.71,
     "evMedioPct": 5.92,
-    "clvMedioPct": 2.14,
-    "clvAmostra": 219
+    "clvMedioPct": 2.17,
+    "clvAmostra": 220
   }
 }
