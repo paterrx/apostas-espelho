@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-31T11:59:00-03:00",
+  "geradoEm": "2026-12-31T12:04:00-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -78530,10 +78530,10 @@
       "moeda": "USDC",
       "oddCravada": 1.92,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.863,
+      "clvPct": 3.06,
+      "clv": 0.030600000000000002,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78542,10 +78542,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/england-elite-league/37954982",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j177",
+      "clvOdd": 1.92,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "a51ffa43-4a2c-5ead-9538-0a67746a86e4",
@@ -78614,7 +78614,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674785246",
       "origemTip": null,
-      "clvEvento": "j177",
+      "clvEvento": "j178",
       "clvOdd": 2.071,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -78650,7 +78650,7 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/zamalek-sc-vs-enppi-45554802",
       "origemTip": null,
-      "clvEvento": "j178",
+      "clvEvento": "j179",
       "clvOdd": 1.5,
       "clvOddFonte": "recibo",
       "clvEstado": "medido"
@@ -78737,6 +78737,6 @@
     "roiPct": 1.71,
     "evMedioPct": 5.92,
     "clvMedioPct": 2.14,
-    "clvAmostra": 218
+    "clvAmostra": 219
   }
 }
