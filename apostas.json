@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-31T09:58:45-03:00",
+  "geradoEm": "2026-12-31T10:03:45-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -78638,10 +78638,10 @@
       "moeda": "USDC",
       "oddCravada": 1.5,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.499,
+      "clvPct": 0.07,
+      "clv": 0.0007000000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78650,10 +78650,10 @@
       "liquidacao": "aberta",
       "link": "https://1win.io/betting/match/sport/zamalek-sc-vs-enppi-45554802",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j178",
+      "clvOdd": 1.5,
+      "clvOddFonte": "recibo",
+      "clvEstado": "medido"
     }
   ],
   "resumo": {
@@ -78664,7 +78664,7 @@
     "lucro": 630.62,
     "roiPct": 1.76,
     "evMedioPct": 5.91,
-    "clvMedioPct": 2.15,
-    "clvAmostra": 217
+    "clvMedioPct": 2.14,
+    "clvAmostra": 218
   }
 }
