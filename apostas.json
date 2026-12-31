@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-31T08:58:32-03:00",
+  "geradoEm": "2026-12-31T09:03:33-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -78437,10 +78437,10 @@
       "moeda": "USDC",
       "oddCravada": 1.575,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.561,
+      "clvPct": 0.9,
+      "clv": 0.009000000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78449,10 +78449,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000092976638446",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j176",
+      "clvOdd": 1.575,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "ca733ac1-0643-591c-a165-f973d85186bf",
@@ -78473,10 +78473,10 @@
       "moeda": "USDC",
       "oddCravada": 1.74,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.057,
+      "clvPct": -15.41,
+      "clv": -0.15410000000000001,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78485,10 +78485,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1000092976638446",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j176",
+      "clvOdd": 1.74,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "9600598c-8217-412b-81cd-a8cb5a873cd7",
@@ -78548,7 +78548,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "linha_fora_da_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78560,7 +78560,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "1a832aa1-4e81-5ea6-9b7d-141220caebed",
@@ -78593,7 +78593,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674785246",
       "origemTip": null,
-      "clvEvento": "j176",
+      "clvEvento": "j177",
       "clvOdd": 2.071,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -78607,7 +78607,7 @@
     "lucro": 585.31,
     "roiPct": 1.65,
     "evMedioPct": 5.92,
-    "clvMedioPct": 2.23,
-    "clvAmostra": 215
+    "clvMedioPct": 2.15,
+    "clvAmostra": 217
   }
 }
