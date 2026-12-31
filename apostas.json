@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-12-30T20:57:24-03:00",
+  "geradoEm": "2026-12-30T21:02:26-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -77792,7 +77792,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -77804,7 +77804,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "3c1f2bdf-7dd2-44c3-800e-4e11bc09c845",
@@ -78149,10 +78149,10 @@
       "moeda": "USDC",
       "oddCravada": 1.85,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.874,
+      "clvPct": -1.28,
+      "clv": -0.0128,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78161,10 +78161,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-quebec-major-junior-hockey-league/37928942",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j173",
+      "clvOdd": 1.85,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "54c8b5b7-a746-48d1-8de6-24dece357763",
@@ -78185,10 +78185,10 @@
       "moeda": "USDC",
       "oddCravada": 1.96,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.855,
+      "clvPct": 5.66,
+      "clv": 0.056600000000000004,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78197,10 +78197,10 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/canada-quebec-major-junior-hockey-league/37928224",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j174",
+      "clvOdd": 1.96,
+      "clvOddFonte": "extrato",
+      "clvEstado": "medido"
     },
     {
       "id": "6052d999-5a4c-453d-9a24-c0eca79c1369",
@@ -78224,7 +78224,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -78236,7 +78236,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "7aa55d74-d9a9-40ad-8a65-eeb4626b6eea",
@@ -78319,7 +78319,7 @@
     "lucro": 630.09,
     "roiPct": 1.78,
     "evMedioPct": 5.93,
-    "clvMedioPct": 2.31,
-    "clvAmostra": 211
+    "clvMedioPct": 2.3,
+    "clvAmostra": 213
   }
 }
