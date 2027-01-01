@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-01T16:56:53-03:00",
+  "geradoEm": "2027-01-01T17:01:58-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -81250,10 +81250,10 @@
       "moeda": "USD",
       "oddCravada": 2.4,
       "derivaPrecoPct": null,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.492,
+      "clvPct": -3.69,
+      "clv": -0.0369,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": 20.98,
       "resultado": "",
       "status": "ACCEPTED",
@@ -81271,10 +81271,10 @@
       "resultadoOriginal": null,
       "cotacao": null,
       "cotacaoData": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j188",
+      "clvOdd": 2.4,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "manual-1000028",
@@ -81924,7 +81924,7 @@
     "lucro": 691.43,
     "roiPct": 1.93,
     "evMedioPct": 6.09,
-    "clvMedioPct": 2.34,
-    "clvAmostra": 229
+    "clvMedioPct": 2.31,
+    "clvAmostra": 230
   }
 }
