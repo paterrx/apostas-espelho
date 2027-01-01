@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-01T14:11:13-03:00",
+  "geradoEm": "2027-01-01T14:16:14-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -79313,7 +79313,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "medidor_parado",
       "retornoPotencial": 50,
       "resultado": "",
       "status": "ACCEPTED",
@@ -79333,7 +79333,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "manual-1000015",
@@ -80329,7 +80329,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "medidor_parado",
       "retornoPotencial": 39,
       "resultado": "",
       "status": "ACCEPTED",
@@ -80349,7 +80349,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "manual-1000025",
