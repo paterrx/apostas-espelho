@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-01T08:36:17-03:00",
+  "geradoEm": "2027-01-01T08:41:18-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -79142,10 +79142,10 @@
       "moeda": "USDC",
       "oddCravada": 1.964,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.919,
+      "clvPct": 2.34,
+      "clv": 0.023399999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -79154,10 +79154,10 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674786302",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j184",
+      "clvOdd": 1.964,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido"
     },
     {
       "id": "9f6cfe6b-990d-5e32-9ef0-26452a47be1b",
@@ -79226,7 +79226,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/soccer/id1001924878205366",
       "origemTip": null,
-      "clvEvento": "j184",
+      "clvEvento": "j185",
       "clvOdd": 1.76,
       "clvOddFonte": "pedida",
       "clvEstado": "medido"
@@ -79253,7 +79253,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -79265,7 +79265,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     }
   ],
   "resumo": {
@@ -79277,6 +79277,6 @@
     "roiPct": 1.93,
     "evMedioPct": 5.94,
     "clvMedioPct": 2.29,
-    "clvAmostra": 226
+    "clvAmostra": 227
   }
 }
