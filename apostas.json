@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-01T14:43:28-03:00",
+  "geradoEm": "2027-01-01T14:47:42-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -65783,7 +65783,9 @@
       "clvEvento": "j1",
       "clvOdd": 1.64,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "16:45"
     },
     {
       "id": "sport:716573229",
@@ -65855,7 +65857,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "17:00"
     },
     {
       "id": "cd7ad230-7da4-5030-8ce4-da19ee7daa4f",
@@ -65891,7 +65895,9 @@
       "clvEvento": "j2",
       "clvOdd": 1.614,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "17:00"
     },
     {
       "id": "886555a9-0ebc-47b1-8b47-ddfab6d0b0d3",
@@ -66899,7 +66905,9 @@
       "clvEvento": "j3",
       "clvOdd": 1.915,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "21:40"
     },
     {
       "id": "sport:716670577",
@@ -66935,7 +66943,9 @@
       "clvEvento": "j3",
       "clvOdd": 1.86,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "21:40"
     },
     {
       "id": "37d806b0-bce5-483e-a066-f0ac9a5fbe6e",
@@ -66971,7 +66981,9 @@
       "clvEvento": "j4",
       "clvOdd": 1.92,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "16:30"
     },
     {
       "id": "sport:716672442",
@@ -67007,7 +67019,9 @@
       "clvEvento": "j5",
       "clvOdd": 1.99,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "16:30"
     },
     {
       "id": "sport:716673086",
@@ -67043,7 +67057,9 @@
       "clvEvento": "j3",
       "clvOdd": 2.04,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "21:40"
     },
     {
       "id": "sport:716675187",
@@ -67079,7 +67095,9 @@
       "clvEvento": "j6",
       "clvOdd": 1.53,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "21:30"
     },
     {
       "id": "sport:716675806",
@@ -67115,7 +67133,9 @@
       "clvEvento": "j7",
       "clvOdd": 1.78,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "16:30"
     },
     {
       "id": "sport:716685541",
@@ -67151,7 +67171,9 @@
       "clvEvento": "j8",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "16:45"
     },
     {
       "id": "sport:716685883",
@@ -67187,7 +67209,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "16:45"
     },
     {
       "id": "sport:716690430",
@@ -67223,7 +67247,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "16:45"
     },
     {
       "id": "sport:716693601",
@@ -67259,7 +67285,9 @@
       "clvEvento": "j9",
       "clvOdd": 1.84,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "17:00"
     },
     {
       "id": "f6c2e8ca-f8a1-414f-95a3-ba0cec161f7b",
@@ -67331,7 +67359,9 @@
       "clvEvento": "j10",
       "clvOdd": 1.69,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "23:00"
     },
     {
       "id": "5dde7efb-819a-57b0-86e6-144eb4a203c1",
@@ -67367,7 +67397,9 @@
       "clvEvento": "j11",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "20:00"
     },
     {
       "id": "89c8986f-2f43-52b7-81b9-015bca2d408f",
@@ -67403,7 +67435,9 @@
       "clvEvento": "j12",
       "clvOdd": 1.907,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "00:10"
     },
     {
       "id": "sport:716759498",
@@ -67439,7 +67473,9 @@
       "clvEvento": "j13",
       "clvOdd": 1.8,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "22:10"
     },
     {
       "id": "sport:716766939",
@@ -67475,7 +67511,9 @@
       "clvEvento": "j14",
       "clvOdd": 1.93,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "00:10"
     },
     {
       "id": "6cef2843-5c77-5f2e-a143-1ce71f4f7e78",
@@ -67511,7 +67549,9 @@
       "clvEvento": "j15",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "21:40"
     },
     {
       "id": "sport:716804949",
@@ -67547,7 +67587,9 @@
       "clvEvento": "j16",
       "clvOdd": 1.74,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "23:10"
     },
     {
       "id": "sport:716818429",
@@ -67583,7 +67625,9 @@
       "clvEvento": "j17",
       "clvOdd": 1.76,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "22:10"
     },
     {
       "id": "sport:716834319",
@@ -67619,7 +67663,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-23",
+      "jogoHora": "23:10"
     },
     {
       "id": "sport:716842155",
@@ -67655,7 +67701,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "00:40"
     },
     {
       "id": "sport:716845360",
@@ -67691,7 +67739,9 @@
       "clvEvento": "j18",
       "clvOdd": 1.93,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "00:40"
     },
     {
       "id": "sport:716855582",
@@ -67727,7 +67777,9 @@
       "clvEvento": "j18",
       "clvOdd": 1.73,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "00:40"
     },
     {
       "id": "sport:716902412",
@@ -67763,7 +67815,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "08:35"
     },
     {
       "id": "sport:716902774",
@@ -67799,7 +67853,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "08:35"
     },
     {
       "id": "sport:716917714",
@@ -67835,7 +67891,9 @@
       "clvEvento": "j19",
       "clvOdd": 1.88,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "08:35"
     },
     {
       "id": "sport:716918913",
@@ -67871,7 +67929,9 @@
       "clvEvento": "j19",
       "clvOdd": 1.83,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "08:35"
     },
     {
       "id": "sport:716929697",
@@ -67907,7 +67967,9 @@
       "clvEvento": "j20",
       "clvOdd": 1.86,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "11:00"
     },
     {
       "id": "77eecf36-314b-5e0f-992f-ab00789abea9",
@@ -67943,7 +68005,9 @@
       "clvEvento": "j19",
       "clvOdd": 1.883,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "08:35"
     },
     {
       "id": "sport:716929941",
@@ -67979,7 +68043,9 @@
       "clvEvento": "j20",
       "clvOdd": 2.11,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "11:00"
     },
     {
       "id": "sport:716930229",
@@ -68015,7 +68081,9 @@
       "clvEvento": "j20",
       "clvOdd": 2.35,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "11:00"
     },
     {
       "id": "sport:716944998",
@@ -68051,7 +68119,9 @@
       "clvEvento": "j21",
       "clvOdd": 1.55,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "11:30"
     },
     {
       "id": "sport:716948823",
@@ -68087,7 +68157,9 @@
       "clvEvento": "j22",
       "clvOdd": 1.5,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "07:00"
     },
     {
       "id": "sport:716952762",
@@ -68123,7 +68195,9 @@
       "clvEvento": "j23",
       "clvOdd": 1.61,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "07:00"
     },
     {
       "id": "92505850-5607-548c-acc9-64af0fdb8f69",
@@ -68159,7 +68233,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "07:00"
     },
     {
       "id": "sport:716953696",
@@ -68231,7 +68307,9 @@
       "clvEvento": "j24",
       "clvOdd": 1.57,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "09:00"
     },
     {
       "id": "463329509",
@@ -68267,7 +68345,9 @@
       "clvEvento": "j25",
       "clvOdd": 2.03,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "09:00"
     },
     {
       "id": "sport:716973691",
@@ -68303,7 +68383,9 @@
       "clvEvento": "j26",
       "clvOdd": 1.68,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "13:45"
     },
     {
       "id": "1e9c16b2-4687-5d5b-893c-718e75fbff95",
@@ -68339,7 +68421,9 @@
       "clvEvento": "j26",
       "clvOdd": 2.714,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "13:45"
     },
     {
       "id": "sport:716975763",
@@ -68375,7 +68459,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "14:30"
     },
     {
       "id": "sport:716977897",
@@ -68411,7 +68497,9 @@
       "clvEvento": "j27",
       "clvOdd": 1.88,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "13:00"
     },
     {
       "id": "sem-id-21025c262a64e9b9",
@@ -68447,7 +68535,9 @@
       "clvEvento": "j28",
       "clvOdd": 1.974,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "14:30"
     },
     {
       "id": "463509667",
@@ -68483,7 +68573,9 @@
       "clvEvento": "j29",
       "clvOdd": 1.98,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "11:25"
     },
     {
       "id": "59df7953-3af9-49be-894f-55728531d3f0",
@@ -68519,7 +68611,9 @@
       "clvEvento": "j21",
       "clvOdd": 2.02,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "11:30"
     },
     {
       "id": "sport:717025696",
@@ -68555,7 +68649,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-24",
+      "jogoHora": "13:00"
     },
     {
       "id": "75bd2e1c-93f4-58e4-86ac-0a58e9deb8f5",
@@ -68591,7 +68687,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "08:35"
     },
     {
       "id": "b1766f31-8c59-5b17-9361-226fcec0d884",
@@ -68627,7 +68725,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "08:35"
     },
     {
       "id": "ad4a1ab4-4e60-52d0-b62b-e731e7e4a7a0",
@@ -68663,7 +68763,9 @@
       "clvEvento": "j30",
       "clvOdd": 2.948,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "11:00"
     },
     {
       "id": "c7b29f70-e106-5b59-8a5a-3cc61d934966",
@@ -68699,7 +68801,9 @@
       "clvEvento": "j30",
       "clvOdd": 1.623,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "11:00"
     },
     {
       "id": "bf7a5bf6-afce-4a49-b118-862849d33e54",
@@ -68735,7 +68839,9 @@
       "clvEvento": "j31",
       "clvOdd": 2.03,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "08:35"
     },
     {
       "id": "1151207",
@@ -68812,7 +68918,9 @@
       "clvEvento": "j33",
       "clvOdd": 2.69,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "10:30"
     },
     {
       "id": "1151328",
@@ -68971,7 +69079,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "12:00"
     },
     {
       "id": "464787709",
@@ -69007,7 +69117,9 @@
       "clvEvento": "j36",
       "clvOdd": 1.51,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "12:45"
     },
     {
       "id": "137ae861-031d-44fc-9029-99822963b9b4",
@@ -69043,7 +69155,9 @@
       "clvEvento": "j37",
       "clvOdd": 2.69,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "13:00"
     },
     {
       "id": "68895b1e-1790-4b8d-84f4-7ccd9358aee4",
@@ -69079,7 +69193,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "13:00"
     },
     {
       "id": "3f520ceb-dfc1-571f-bb97-7cb3e715e8ab",
@@ -69115,7 +69231,9 @@
       "clvEvento": "j38",
       "clvOdd": 1.555,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "16:50"
     },
     {
       "id": "5e289dfd-d165-52a6-8f32-4c8dbd4d6507",
@@ -69151,7 +69269,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "16:50"
     },
     {
       "id": "sem-id-da98a34e84164fc5",
@@ -69187,7 +69307,9 @@
       "clvEvento": "j39",
       "clvOdd": 1.826,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "05:40"
     },
     {
       "id": "a88b587d-7dbe-51f6-816f-73926505bb5f",
@@ -69223,7 +69345,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "08:35"
     },
     {
       "id": "465495250",
@@ -69259,7 +69383,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "10:00"
     },
     {
       "id": "47a09d46-788c-5879-8ef3-e8546472fd66",
@@ -69295,7 +69421,9 @@
       "clvEvento": "j40",
       "clvOdd": 2.909,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "10:00"
     },
     {
       "id": "d3c9a034-73cc-4eb9-bcfc-8d13afde572c",
@@ -69331,7 +69459,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "05:30"
     },
     {
       "id": "084a8cc3-beeb-4af0-9097-fbf68fe6d556",
@@ -69367,7 +69497,9 @@
       "clvEvento": "j41",
       "clvOdd": 1.61,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "11:00"
     },
     {
       "id": "465564267",
@@ -69403,7 +69535,9 @@
       "clvEvento": "j42",
       "clvOdd": 1.76,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "11:30"
     },
     {
       "id": "3ce4375f-6e0f-5263-818f-1010ca9b974e",
@@ -69475,7 +69609,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "10:00"
     },
     {
       "id": "8fc8abff-7412-4ec5-a139-4eab199a2fff",
@@ -69511,7 +69647,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:00"
     },
     {
       "id": "465624456",
@@ -69547,7 +69685,9 @@
       "clvEvento": "j43",
       "clvOdd": 1.87,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:00"
     },
     {
       "id": "d5ad3cdf-376b-4f7b-9acc-d6ac57e40cd5",
@@ -69583,7 +69723,9 @@
       "clvEvento": "j44",
       "clvOdd": 1.68,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:00"
     },
     {
       "id": "b092a225-8c3f-4bc6-b37b-3d6184919302",
@@ -69619,7 +69761,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "10:00"
     },
     {
       "id": "53ee0035-6d24-4c15-adb4-09c009f2fdf1",
@@ -69655,7 +69799,9 @@
       "clvEvento": "j45",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "08:35"
     },
     {
       "id": "465729475",
@@ -69691,7 +69837,9 @@
       "clvEvento": "j46",
       "clvOdd": 1.88,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "11:30"
     },
     {
       "id": "317078987",
@@ -69727,7 +69875,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "09:00"
     },
     {
       "id": "465785878",
@@ -69763,7 +69913,9 @@
       "clvEvento": "j40",
       "clvOdd": 1.69,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "10:00"
     },
     {
       "id": "465800771",
@@ -69799,7 +69951,9 @@
       "clvEvento": "j40",
       "clvOdd": 2.66,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "10:00"
     },
     {
       "id": "d396a697-0c60-4d6f-8530-cff7e74af790",
@@ -69835,7 +69989,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "10:00"
     },
     {
       "id": "184fb6ad-2dde-4400-bf56-1754e53a7005",
@@ -69871,7 +70027,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "11:00"
     },
     {
       "id": "465953888",
@@ -69907,7 +70065,9 @@
       "clvEvento": "j47",
       "clvOdd": 1.56,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:00"
     },
     {
       "id": "4e461d82-c9ae-40ee-92e8-dab42d237688",
@@ -69943,7 +70103,9 @@
       "clvEvento": "j48",
       "clvOdd": 2.81,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "11:10"
     },
     {
       "id": "3af247d3-c7dc-4186-924d-c22ebc592dc4",
@@ -69979,7 +70141,9 @@
       "clvEvento": "j48",
       "clvOdd": 1.8,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "11:10"
     },
     {
       "id": "d38b53be-dfc3-54af-8631-205729c11f23",
@@ -70015,7 +70179,9 @@
       "clvEvento": "j49",
       "clvOdd": 1.565,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:00"
     },
     {
       "id": "sem-id-0eb4f62078c5aeff",
@@ -70051,7 +70217,9 @@
       "clvEvento": "j50",
       "clvOdd": 1.643,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:00"
     },
     {
       "id": "sem-id-d6a81328ab221629",
@@ -70087,7 +70255,9 @@
       "clvEvento": "j51",
       "clvOdd": 1.877,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:00"
     },
     {
       "id": "d1317ecd-8b16-4d2c-a7dd-68417dfd2e23",
@@ -70123,7 +70293,9 @@
       "clvEvento": "j52",
       "clvOdd": 2.53,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "13:00"
     },
     {
       "id": "c7d8b1c8-84ab-4d62-bc97-dca48ffdf531",
@@ -70159,7 +70331,9 @@
       "clvEvento": "j52",
       "clvOdd": 1.71,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "13:00"
     },
     {
       "id": "466188935",
@@ -70195,7 +70369,9 @@
       "clvEvento": "j53",
       "clvOdd": 2.25,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "12:30"
     },
     {
       "id": "2b00c714-1d25-46ac-a742-e46c9c5a9b23",
@@ -70231,7 +70407,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "13:00"
     },
     {
       "id": "1b6ace8d-8cc0-4180-8f15-16a49d104717",
@@ -70267,7 +70445,9 @@
       "clvEvento": "j52",
       "clvOdd": 1.96,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "13:00"
     },
     {
       "id": "1d011e85-c729-4394-b873-890412a45fdf",
@@ -70339,7 +70519,9 @@
       "clvEvento": "j54",
       "clvOdd": 1.838,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "15:00"
     },
     {
       "id": "sem-id-f1386fa93de421dd",
@@ -70375,7 +70557,9 @@
       "clvEvento": "j55",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "15:10"
     },
     {
       "id": "f3a4585d-3fca-4f4e-bc5f-fa6f7f714b69",
@@ -70411,7 +70595,9 @@
       "clvEvento": "j56",
       "clvOdd": 2,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "15:30"
     },
     {
       "id": "sem-id-31134dfb12b80509",
@@ -70447,7 +70633,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "14:45"
     },
     {
       "id": "f84710a6-5ee1-472d-be0a-b0b3a337e12a",
@@ -70483,7 +70671,9 @@
       "clvEvento": "j57",
       "clvOdd": 1.94,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "15:30"
     },
     {
       "id": "sem-id-918806420dfd5cef",
@@ -70519,7 +70709,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "17:00"
     },
     {
       "id": "317183209",
@@ -70555,7 +70747,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "02:30"
     },
     {
       "id": "8915ed7d-2c39-4713-80c2-cee85800f96c",
@@ -70627,7 +70821,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-26",
+      "jogoHora": "23:00"
     },
     {
       "id": "ac00c4b6-183c-4b6b-acbf-c48b32247a27",
@@ -70663,7 +70859,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "01:00"
     },
     {
       "id": "41767914-f0ff-51ba-8cb7-21602c2ed624",
@@ -70699,7 +70897,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "01:35"
     },
     {
       "id": "467069197",
@@ -70735,7 +70935,9 @@
       "clvEvento": "j58",
       "clvOdd": 1.58,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "01:15"
     },
     {
       "id": "568bdc2f-0229-5546-84da-91b7e6d5feee",
@@ -70771,7 +70973,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "04:30"
     },
     {
       "id": "9c5ca9f2-1ce1-525d-8c4b-a3c385f0ab66",
@@ -70807,7 +71011,9 @@
       "clvEvento": "j59",
       "clvOdd": 1.845,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "02:05"
     },
     {
       "id": "467135499",
@@ -70843,7 +71049,9 @@
       "clvEvento": "j60",
       "clvOdd": 1.49,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "03:05"
     },
     {
       "id": "sem-id-fd80314d2cd969af",
@@ -70879,7 +71087,9 @@
       "clvEvento": "j61",
       "clvOdd": 1.526,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "05:30"
     },
     {
       "id": "be67b9bd-8c1a-427f-a6b1-0bc3fba9383d",
@@ -70915,7 +71125,9 @@
       "clvEvento": "j62",
       "clvOdd": 2.13,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "05:00"
     },
     {
       "id": "415bf96f-d954-569e-ba2d-502d5756edb2",
@@ -70951,7 +71163,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "08:35"
     },
     {
       "id": "317199010",
@@ -70987,7 +71201,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "09:00"
     },
     {
       "id": "467244552",
@@ -71023,7 +71239,9 @@
       "clvEvento": "j63",
       "clvOdd": 1.87,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "05:30"
     },
     {
       "id": "e02aad59-abdb-59b7-96ae-4bc0d65a19a1",
@@ -71100,7 +71318,9 @@
       "clvEvento": "j64",
       "clvOdd": 1.56,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "07:00"
     },
     {
       "id": "03799b17-52e9-50b4-bb77-8a2031466499",
@@ -71136,7 +71356,9 @@
       "clvEvento": "j65",
       "clvOdd": 2.714,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:00"
     },
     {
       "id": "317210657",
@@ -71172,7 +71394,9 @@
       "clvEvento": "j66",
       "clvOdd": 2.09,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "10:00"
     },
     {
       "id": "856b2f21-68f9-4f3e-b345-1fc92f9ae4d2",
@@ -71208,7 +71432,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:30"
     },
     {
       "id": "f578bcbe-e2e5-5c89-a3eb-3923909d8f41",
@@ -71244,7 +71470,9 @@
       "clvEvento": "j67",
       "clvOdd": 1.818,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "08:35"
     },
     {
       "id": "b218ffd0-7d39-53fe-b726-5175dee03d8d",
@@ -71316,7 +71544,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:30"
     },
     {
       "id": "5cf9cd93-b03e-5eea-9818-fa41f8aaef36",
@@ -71352,7 +71582,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:30"
     },
     {
       "id": "317214694",
@@ -71388,7 +71620,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:30"
     },
     {
       "id": "5cd2dcfa-302e-4f7f-9d77-2192bc60f8ca",
@@ -71424,7 +71658,9 @@
       "clvEvento": "j68",
       "clvOdd": 2.2,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:30"
     },
     {
       "id": "bef431fb-5ca8-4d8c-8684-df1548486d90",
@@ -71460,7 +71696,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:10"
     },
     {
       "id": "467415976",
@@ -71496,7 +71734,9 @@
       "clvEvento": "j69",
       "clvOdd": 2.27,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:00"
     },
     {
       "id": "467419785",
@@ -71532,7 +71772,9 @@
       "clvEvento": "j70",
       "clvOdd": 2.16,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "13:00"
     },
     {
       "id": "467497265",
@@ -71568,7 +71810,9 @@
       "clvEvento": "j71",
       "clvOdd": 2.24,
       "clvOddFonte": "preco_bilhete",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "10:00"
     },
     {
       "id": "3c2ef982-a438-4e7f-941f-4c6b817edb00",
@@ -71604,7 +71848,9 @@
       "clvEvento": "j72",
       "clvOdd": 1.95,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:10"
     },
     {
       "id": "317228884",
@@ -71640,7 +71886,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:30"
     },
     {
       "id": "5e6c113c-8d36-45f2-81bb-bceddfc1514a",
@@ -71676,7 +71924,9 @@
       "clvEvento": "j73",
       "clvOdd": 2.4,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:00"
     },
     {
       "id": "1c7a4c85-8f7e-4198-b9cf-378a8d176b99",
@@ -71712,7 +71962,9 @@
       "clvEvento": "j72",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:10"
     },
     {
       "id": "47309f81-9d3e-5c22-8bbb-56b864ee7028",
@@ -71751,7 +72003,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "11:00"
     },
     {
       "id": "317233894",
@@ -71787,7 +72041,9 @@
       "clvEvento": "j74",
       "clvOdd": 2.82,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:00"
     },
     {
       "id": "317241556",
@@ -71823,7 +72079,9 @@
       "clvEvento": "j75",
       "clvOdd": 2.62,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:00"
     },
     {
       "id": "75286693-077f-5393-8397-0f1cfc54be61",
@@ -71859,7 +72117,9 @@
       "clvEvento": "j76",
       "clvOdd": 1.845,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:30"
     },
     {
       "id": "6a1c91c1-5152-46fa-b193-73186d6246d5",
@@ -71895,7 +72155,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "13:00"
     },
     {
       "id": "sem-id-3e53218b421d29c0",
@@ -71969,7 +72231,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "13:00"
     },
     {
       "id": "e3e417d0-1f84-574f-9615-836126550bb1",
@@ -72005,7 +72269,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "13:00"
     },
     {
       "id": "21fd6719-0a7b-4e9d-8abd-001511bd7a14",
@@ -72041,7 +72307,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "13:30"
     },
     {
       "id": "9eb6498b-47b5-4ce9-96ff-031c9467d1a1",
@@ -72077,7 +72345,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "13:30"
     },
     {
       "id": "0539666a-7639-5def-b2dd-df4b0ed3dc3a",
@@ -72113,7 +72383,9 @@
       "clvEvento": "j77",
       "clvOdd": 1.516,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "17:00"
     },
     {
       "id": "1d8c8b65-d4e9-4814-8bf8-a991b0628887",
@@ -72149,7 +72421,9 @@
       "clvEvento": "j78",
       "clvOdd": 2.27,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "17:30"
     },
     {
       "id": "317280166",
@@ -72185,7 +72459,9 @@
       "clvEvento": "j77",
       "clvOdd": 1.71,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "17:00"
     },
     {
       "id": "74db12df-3149-4f9a-8ff6-943f6bc145f9",
@@ -72221,7 +72497,9 @@
       "clvEvento": "j79",
       "clvOdd": 2.44,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "17:00"
     },
     {
       "id": "317285169",
@@ -72257,7 +72535,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "17:00"
     },
     {
       "id": "7342c2d1-8dbc-49b9-a71d-dd16fe0a5e32",
@@ -72293,7 +72573,9 @@
       "clvEvento": "j80",
       "clvOdd": 2.22,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "21:00"
     },
     {
       "id": "a046bbe2-b56a-5079-8669-512e497fbb05",
@@ -72365,7 +72647,9 @@
       "clvEvento": "j81",
       "clvOdd": 2.24,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "19:00"
     },
     {
       "id": "11ecb130-5d29-44af-a3ac-c81e086656b4",
@@ -72401,7 +72685,9 @@
       "clvEvento": "j82",
       "clvOdd": 2.97,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "20:05"
     },
     {
       "id": "64629bd5-abc9-4f46-a40f-d2b8dc9e7a73",
@@ -72437,7 +72723,9 @@
       "clvEvento": "j83",
       "clvOdd": 2.04,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "21:00"
     },
     {
       "id": "fca1bb34-e635-5bd5-bf9c-46cbd3e5a261",
@@ -72473,7 +72761,9 @@
       "clvEvento": "j84",
       "clvOdd": 2.017,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "22:40"
     },
     {
       "id": "8624dbc4-a5ef-5d18-b4e6-ff66cf71f6b7",
@@ -72509,7 +72799,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "23:10"
     },
     {
       "id": "468572241",
@@ -72545,7 +72837,9 @@
       "clvEvento": "j85",
       "clvOdd": 1.61,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "05:30"
     },
     {
       "id": "4462bfd5-3d8d-570e-a373-fb0d9bb3b831",
@@ -72581,7 +72875,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "08:35"
     },
     {
       "id": "f185a73c-6ef3-523f-93a6-94ed5c9abcce",
@@ -72617,7 +72913,9 @@
       "clvEvento": "j86",
       "clvOdd": 1.868,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "08:35"
     },
     {
       "id": "c94c9c0a-1605-590d-946c-e015d0e73615",
@@ -72653,7 +72951,9 @@
       "clvEvento": "j87",
       "clvOdd": 2.169,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "07:45"
     },
     {
       "id": "sem-id-c56b5799840c7829",
@@ -72727,7 +73027,9 @@
       "clvEvento": "j88",
       "clvOdd": 2.5,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "09:30"
     },
     {
       "id": "1165679",
@@ -72763,7 +73065,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:00"
     },
     {
       "id": "317331500",
@@ -72799,7 +73103,9 @@
       "clvEvento": "j89",
       "clvOdd": 1.59,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:00"
     },
     {
       "id": "1165678",
@@ -72835,7 +73141,9 @@
       "clvEvento": "j90",
       "clvOdd": 2.14,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:00"
     },
     {
       "id": "468688262",
@@ -72871,7 +73179,9 @@
       "clvEvento": "j91",
       "clvOdd": 1.89,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:00"
     },
     {
       "id": "468692993",
@@ -72907,7 +73217,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "11:00"
     },
     {
       "id": "468700755",
@@ -72943,7 +73255,9 @@
       "clvEvento": "j92",
       "clvOdd": 1.73,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:30"
     },
     {
       "id": "468701373",
@@ -72979,7 +73293,9 @@
       "clvEvento": "j92",
       "clvOdd": 1.79,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:30"
     },
     {
       "id": "1bc377e7-f5f9-50af-85c6-e8b331c2cb15",
@@ -73015,7 +73331,9 @@
       "clvEvento": "j93",
       "clvOdd": 1.711,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "11:00"
     },
     {
       "id": "af072d3f-3ffb-4d25-9d31-9a25286c022f",
@@ -73051,7 +73369,9 @@
       "clvEvento": "j94",
       "clvOdd": 2.45,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "08:35"
     },
     {
       "id": "88f85cb1-7079-4e0c-8ec3-43c64803bd04",
@@ -73087,7 +73407,9 @@
       "clvEvento": "j94",
       "clvOdd": 2.3,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "08:35"
     },
     {
       "id": "a39add40-3e28-4f91-b898-79b1beefef99",
@@ -73123,7 +73445,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "08:35"
     },
     {
       "id": "e9812843-8391-5465-bf2c-d02ed8288f0b",
@@ -73159,7 +73483,9 @@
       "clvEvento": "j87",
       "clvOdd": 2.14,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "07:45"
     },
     {
       "id": "31bbee84-8aca-5fb1-8638-f7d9792bae68",
@@ -73195,7 +73521,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "11:00"
     },
     {
       "id": "317330860",
@@ -73231,7 +73559,9 @@
       "clvEvento": "j90",
       "clvOdd": 1.6,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:00"
     },
     {
       "id": "317332668",
@@ -73267,7 +73597,9 @@
       "clvEvento": "j95",
       "clvOdd": 1.52,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "09:30"
     },
     {
       "id": "3893164e-6442-476a-a7fe-b7abec10d7cf",
@@ -73303,7 +73635,9 @@
       "clvEvento": "j96",
       "clvOdd": 1.66,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "11:10"
     },
     {
       "id": "468816826",
@@ -73339,7 +73673,9 @@
       "clvEvento": "j92",
       "clvOdd": 1.62,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:30"
     },
     {
       "id": "468827149",
@@ -73375,7 +73711,9 @@
       "clvEvento": "j93",
       "clvOdd": 2.07,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "11:00"
     },
     {
       "id": "41a5688e-a300-4c37-81e9-9ddf6081e1bd",
@@ -73411,7 +73749,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "15:30"
     },
     {
       "id": "a6a56d73-2eed-48e5-9e99-390bd26ad33c",
@@ -73447,7 +73787,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:15"
     },
     {
       "id": "598dc298-8859-4033-a982-13af6d8dea36",
@@ -73483,7 +73825,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:00"
     },
     {
       "id": "6a0ead4f-f90b-4754-812c-bf8782e51fef",
@@ -73519,7 +73863,9 @@
       "clvEvento": "j97",
       "clvOdd": 2.56,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:30"
     },
     {
       "id": "a5ec5aa4-70f5-443c-9357-3af799e154d5",
@@ -73555,7 +73901,9 @@
       "clvEvento": "j98",
       "clvOdd": 2.02,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "15:30"
     },
     {
       "id": "5d6e35c7-949c-44ab-9992-096476f0551b",
@@ -73591,7 +73939,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "12:30"
     },
     {
       "id": "a4cfb364-2073-4b0d-90b7-67c7e0f5aba5",
@@ -73627,7 +73977,9 @@
       "clvEvento": "j99",
       "clvOdd": 2.2,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "13:30"
     },
     {
       "id": "9a50387d-3b0f-4be9-a4d4-ec7cba45f0c1",
@@ -73663,7 +74015,9 @@
       "clvEvento": "j100",
       "clvOdd": 1.81,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "13:30"
     },
     {
       "id": "4783eaf9-6de5-4931-844b-5fe8b3a5605d",
@@ -73699,7 +74053,9 @@
       "clvEvento": "j101",
       "clvOdd": 2.75,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "13:30"
     },
     {
       "id": "85b7ef5c-0323-4f2b-89c4-d0a6710c9a3b",
@@ -73735,7 +74091,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "15:00"
     },
     {
       "id": "62bcd719-29d5-4f60-a64b-dd75b1a0cca5",
@@ -73771,7 +74129,9 @@
       "clvEvento": "j101",
       "clvOdd": 1.62,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "13:30"
     },
     {
       "id": "601962dc-f85d-454d-a0f0-2a014f7e8ed6",
@@ -73807,7 +74167,9 @@
       "clvEvento": "j102",
       "clvOdd": 1.73,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:15"
     },
     {
       "id": "16e18ebe-2e75-5f96-b26e-bc8f7bf7745b",
@@ -73843,7 +74205,9 @@
       "clvEvento": "j103",
       "clvOdd": 2.149,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "14:30"
     },
     {
       "id": "341cbfaf-7077-4841-8105-e8e0712c9639",
@@ -73879,7 +74243,9 @@
       "clvEvento": "j98",
       "clvOdd": 2.41,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "15:30"
     },
     {
       "id": "6524fc14-206a-4ed7-8121-726ed10caeb1",
@@ -73915,7 +74281,9 @@
       "clvEvento": "j104",
       "clvOdd": 1.79,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "15:00"
     },
     {
       "id": "6287bb49-92a8-4754-b870-e45a19b76e13",
@@ -73951,7 +74319,9 @@
       "clvEvento": "j105",
       "clvOdd": 1.75,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "15:45"
     },
     {
       "id": "5ce3708d-c1db-460f-ad48-2478ac13a64d",
@@ -73987,7 +74357,9 @@
       "clvEvento": "j106",
       "clvOdd": 1.72,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:00"
     },
     {
       "id": "5cd73e72-70ef-4400-a413-7987892e73d8",
@@ -74023,7 +74395,9 @@
       "clvEvento": "j107",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "15:30"
     },
     {
       "id": "62fc57fb-7382-4ab8-9fa1-893a746c08dc",
@@ -74059,7 +74433,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "21:00"
     },
     {
       "id": "02bfa342-cd10-4859-8f95-e2318d3c10cf",
@@ -74095,7 +74471,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:05"
     },
     {
       "id": "b5e84042-1638-44bc-8bc9-dbab230b67dd",
@@ -74131,7 +74509,9 @@
       "clvEvento": "j108",
       "clvOdd": 1.78,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:00"
     },
     {
       "id": "a2ef69c5-302c-5f7d-a555-9a2e04157fb6",
@@ -74167,7 +74547,9 @@
       "clvEvento": "j109",
       "clvOdd": 1.988,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "21:30"
     },
     {
       "id": "28d932a7-15a5-45bf-bd99-970d978fd826",
@@ -74203,7 +74585,9 @@
       "clvEvento": "j110",
       "clvOdd": 2.82,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:00"
     },
     {
       "id": "23c6e7aa-9644-47fc-a1e2-fef95a9f9838",
@@ -74239,7 +74623,9 @@
       "clvEvento": "j110",
       "clvOdd": 1.97,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:00"
     },
     {
       "id": "11d18258-f8b1-427f-b3c3-06389eccba17",
@@ -74275,7 +74661,9 @@
       "clvEvento": "j102",
       "clvOdd": 2.62,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:15"
     },
     {
       "id": "14e731ea-ac14-404b-9710-da05a11c6fb3",
@@ -74311,7 +74699,9 @@
       "clvEvento": "j111",
       "clvOdd": 2.55,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:30"
     },
     {
       "id": "c5be9900-d555-4cad-b50b-2cb921339815",
@@ -74347,7 +74737,9 @@
       "clvEvento": "j111",
       "clvOdd": 1.86,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:30"
     },
     {
       "id": "1711e017-334c-4548-9635-e179e9f225cc",
@@ -74383,7 +74775,9 @@
       "clvEvento": "j112",
       "clvOdd": 2.28,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "16:15"
     },
     {
       "id": "e5ce1c6d-3e86-4611-97d5-db76b114cd7a",
@@ -74419,7 +74813,9 @@
       "clvEvento": "j113",
       "clvOdd": 1.81,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "21:00"
     },
     {
       "id": "8ca6d1e6-9976-487f-a3c3-f6d6f5cffdd3",
@@ -74455,7 +74851,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "21:00"
     },
     {
       "id": "55ca49ca-8598-5397-8f0f-42b271b927a9",
@@ -74491,7 +74889,9 @@
       "clvEvento": "j114",
       "clvOdd": 1.988,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "22:00"
     },
     {
       "id": "9827170d-2676-5cce-af74-10f4702b889a",
@@ -74527,7 +74927,9 @@
       "clvEvento": "j115",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "21:40"
     },
     {
       "id": "bceb5cc8-16c7-4851-a643-826a55d867ee",
@@ -74563,7 +74965,9 @@
       "clvEvento": "j116",
       "clvOdd": 1.89,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "23:05"
     },
     {
       "id": "59f901b6-e3fa-4b0a-b859-f66d84c76198",
@@ -74599,7 +75003,9 @@
       "clvEvento": "j117",
       "clvOdd": 1.75,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "21:30"
     },
     {
       "id": "db8a7261-063d-5392-ab70-f9775d71e7f6",
@@ -74635,7 +75041,9 @@
       "clvEvento": "j118",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "22:10"
     },
     {
       "id": "e975cf7b-22ff-5ccf-9956-9ffb859858ac",
@@ -74671,7 +75079,9 @@
       "clvEvento": "j119",
       "clvOdd": 2.091,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "05:30"
     },
     {
       "id": "912d2a1a-6256-55ef-b8ce-23c7e35903bd",
@@ -74707,7 +75117,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "05:45"
     },
     {
       "id": "317415897",
@@ -74743,7 +75155,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "06:00"
     },
     {
       "id": "61b74289-ec58-4379-975f-2c4add101fa8",
@@ -74779,7 +75193,9 @@
       "clvEvento": "j120",
       "clvOdd": 1.75,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "05:00"
     },
     {
       "id": "73ca44b7-5605-5aea-aa95-0cff85f59911",
@@ -74815,7 +75231,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "05:30"
     },
     {
       "id": "317419471",
@@ -74851,7 +75269,9 @@
       "clvEvento": "j121",
       "clvOdd": 1.83,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "09:45"
     },
     {
       "id": "317419835",
@@ -74887,7 +75307,9 @@
       "clvEvento": "j122",
       "clvOdd": 2.75,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "12:00"
     },
     {
       "id": "317419919",
@@ -74923,7 +75345,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "09:45"
     },
     {
       "id": "96a85f2e-cafd-5224-ae45-a4fd6701ad50",
@@ -74959,7 +75383,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "08:35"
     },
     {
       "id": "469916777",
@@ -74995,7 +75421,9 @@
       "clvEvento": "j123",
       "clvOdd": 2,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "13:00"
     },
     {
       "id": "469918108",
@@ -75031,7 +75459,9 @@
       "clvEvento": "j123",
       "clvOdd": 2.75,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "13:00"
     },
     {
       "id": "6db44aab-7fd6-5584-940e-2be747d9dc27",
@@ -75067,7 +75497,9 @@
       "clvEvento": "j123",
       "clvOdd": 1.847,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "13:00"
     },
     {
       "id": "24e8dcd1-cf31-5438-a999-ac7b74f3ccd7",
@@ -75103,7 +75535,9 @@
       "clvEvento": "j124",
       "clvOdd": 1.516,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "10:00"
     },
     {
       "id": "5604636c-1c23-4d24-bf3e-ddf1e1173d0d",
@@ -75139,7 +75573,9 @@
       "clvEvento": "j125",
       "clvOdd": 2.13,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "11:10"
     },
     {
       "id": "6d21aa81-840b-5a2d-97a3-0be47d8dc685",
@@ -75175,7 +75611,9 @@
       "clvEvento": "j126",
       "clvOdd": 2.028,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "16:45"
     },
     {
       "id": "9529f218-5bef-4c19-9f3a-958575392ea8",
@@ -75211,7 +75649,9 @@
       "clvEvento": "j127",
       "clvOdd": 1.57,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "13:00"
     },
     {
       "id": "262ed0b2-77f3-50e4-8488-0ccc38446f7b",
@@ -75247,7 +75687,9 @@
       "clvEvento": "j128",
       "clvOdd": 1.949,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "16:30"
     },
     {
       "id": "00d5b592-1c0d-4a06-b68a-7906cb1fad94",
@@ -75283,7 +75725,9 @@
       "clvEvento": "j129",
       "clvOdd": 2.47,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "15:00"
     },
     {
       "id": "a3daf984-41b1-59e4-a3ad-9dfc7eee523c",
@@ -75319,7 +75763,9 @@
       "clvEvento": "j130",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "16:00"
     },
     {
       "id": "c273ece6-54c7-4514-877b-a82ede4aba07",
@@ -75355,7 +75801,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "15:30"
     },
     {
       "id": "563492c4-39f7-497c-9bfe-01f173c1bb54",
@@ -75391,7 +75839,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "14:00"
     },
     {
       "id": "9243bb2d-147f-5e6d-98f3-5ebfb05e3a77",
@@ -75427,7 +75877,9 @@
       "clvEvento": "j131",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "20:00"
     },
     {
       "id": "fa05eaab-569e-47c6-9c17-0b370c3ebb85",
@@ -75463,7 +75915,9 @@
       "clvEvento": "j132",
       "clvOdd": 1.94,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "15:00"
     },
     {
       "id": "20df7c84-c849-4f96-b83b-0379758825d0",
@@ -75499,7 +75953,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "15:30"
     },
     {
       "id": "470421758",
@@ -75535,7 +75991,9 @@
       "clvEvento": "j133",
       "clvOdd": 2.04,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "15:00"
     },
     {
       "id": "dbebd62f-9ab2-5892-bbfa-27dd17411f85",
@@ -75571,7 +76029,9 @@
       "clvEvento": "j134",
       "clvOdd": 1.907,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "15:30"
     },
     {
       "id": "752b9898-41ff-51e1-a719-0bc473980c4e",
@@ -75607,7 +76067,9 @@
       "clvEvento": "j135",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "20:00"
     },
     {
       "id": "0f01fa3a-a6f1-562e-bd95-d0339f9d107a",
@@ -75643,7 +76105,9 @@
       "clvEvento": "j136",
       "clvOdd": 1.978,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "a3f503f9-44e7-5d7b-865d-282d7906a442",
@@ -75679,7 +76143,9 @@
       "clvEvento": "j137",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "f481cfdd-0dd0-419e-be9d-0964ef3b7a1c",
@@ -75715,7 +76181,9 @@
       "clvEvento": "j138",
       "clvOdd": 1.97,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "15:30"
     },
     {
       "id": "459f05be-3c8a-5f7b-9b24-d4ea70e719dd",
@@ -75751,7 +76219,9 @@
       "clvEvento": "j139",
       "clvOdd": 1.868,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "16:30"
     },
     {
       "id": "1186bdeb-79ac-4087-b390-02f03a54f887",
@@ -75787,7 +76257,9 @@
       "clvEvento": "j140",
       "clvOdd": 1.87,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "9d36b281-daaf-4b25-8869-76c0d8762521",
@@ -75823,7 +76295,9 @@
       "clvEvento": "j141",
       "clvOdd": 1.68,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "16:00"
     },
     {
       "id": "1d0504d3-d60d-4339-9ce4-f96bf14b884c",
@@ -75859,7 +76333,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "16:30"
     },
     {
       "id": "8d6badf4-0dda-43c6-a63e-8dcdc874edf3",
@@ -75895,7 +76371,9 @@
       "clvEvento": "j142",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "16:30"
     },
     {
       "id": "beab71b0-6f30-5d95-82cc-57ddeea64666",
@@ -75931,7 +76409,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "22:00"
     },
     {
       "id": "c3337646-95dc-5172-af42-be5bace0ed76",
@@ -75967,7 +76447,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "c74ef613-d17b-4b34-bc91-4baf969faeb1",
@@ -76039,7 +76521,9 @@
       "clvEvento": "j143",
       "clvOdd": 1.73,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "4503d3c1-e786-56ca-9691-1945f5880c7c",
@@ -76075,7 +76559,9 @@
       "clvEvento": "j144",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:10"
     },
     {
       "id": "94d9b4c7-9346-5e7c-aa1c-2db6cb7e27fd",
@@ -76111,7 +76597,9 @@
       "clvEvento": "j145",
       "clvOdd": 1.998,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:10"
     },
     {
       "id": "ed63651c-de4c-4806-8a9e-cb8a5e9dd057",
@@ -76147,7 +76635,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "ec2fdcf3-bcc0-4d0a-83eb-9275ee2f8dd5",
@@ -76183,7 +76673,9 @@
       "clvEvento": "j143",
       "clvOdd": 2.14,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "51591d7c-b199-43fa-b302-e0fa4dddcb8c",
@@ -76219,7 +76711,9 @@
       "clvEvento": "j146",
       "clvOdd": 2.21,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "b370ec60-2225-568c-8ef4-b62962ef4b39",
@@ -76255,7 +76749,9 @@
       "clvEvento": "j147",
       "clvOdd": 1.868,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "ff68ac8a-b276-599a-b047-01be3e7d0740",
@@ -76291,7 +76787,9 @@
       "clvEvento": "j147",
       "clvOdd": 1.969,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "ab9eca2b-6d31-556f-908e-70240284f55d",
@@ -76327,7 +76825,9 @@
       "clvEvento": "j148",
       "clvOdd": 1.95,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "20:30"
     },
     {
       "id": "24fc9852-48ac-51d9-8f57-ad17667e6a24",
@@ -76363,7 +76863,9 @@
       "clvEvento": "j149",
       "clvOdd": 1.988,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "22:00"
     },
     {
       "id": "cb470144-e6e8-439e-8822-bf9d9e66c009",
@@ -76399,7 +76901,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "21:00"
     },
     {
       "id": "2b1f2581-be5a-44d5-8c85-208c331d510e",
@@ -76435,7 +76939,9 @@
       "clvEvento": "j150",
       "clvOdd": 1.97,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "00:05"
     },
     {
       "id": "sem-id-dac95e7ff459db14",
@@ -76471,7 +76977,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-29",
+      "jogoHora": "22:00"
     },
     {
       "id": "a3126e68-976a-509a-a1c9-0473ff4511dd",
@@ -76507,7 +77015,9 @@
       "clvEvento": "j151",
       "clvOdd": 1.868,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "02:05"
     },
     {
       "id": "cff673ce-260b-5af5-b2d8-21bf7c3d34d7",
@@ -76543,7 +77053,9 @@
       "clvEvento": "j152",
       "clvOdd": 1.95,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "00:00"
     },
     {
       "id": "sem-id-3d5570ad9fb2aa2b",
@@ -76579,7 +77091,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "00:10"
     },
     {
       "id": "sem-id-57d13c1f64281c26",
@@ -76651,7 +77165,9 @@
       "clvEvento": "j153",
       "clvOdd": 1.984,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "07:30"
     },
     {
       "id": "32c4875c-30e0-56a8-a694-e1089f581406",
@@ -76687,7 +77203,9 @@
       "clvEvento": "j154",
       "clvOdd": 1.838,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "08:35"
     },
     {
       "id": "471248832",
@@ -76723,7 +77241,9 @@
       "clvEvento": "j155",
       "clvOdd": 1.75,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "08:00"
     },
     {
       "id": "f238d5c7-4a87-40a2-ace8-14ee19b8092f",
@@ -76795,7 +77315,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "11:30"
     },
     {
       "id": "8eea9e30-993d-4416-9f26-2e94b6cba17f",
@@ -76831,7 +77353,9 @@
       "clvEvento": "j157",
       "clvOdd": 1.94,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "11:10"
     },
     {
       "id": "e5d2ff38-fcc9-59c6-892f-e049b1beddff",
@@ -76867,7 +77391,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "08:35"
     },
     {
       "id": "4a6d982e-bd55-5a8b-93b9-39056d9ad2d7",
@@ -76903,7 +77429,9 @@
       "clvEvento": "j158",
       "clvOdd": 1.711,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "08:00"
     },
     {
       "id": "4904837a-230b-5e6c-895c-f40ffb206226",
@@ -76939,7 +77467,9 @@
       "clvEvento": "j158",
       "clvOdd": 2.471,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "08:00"
     },
     {
       "id": "sem-id-5325c42c30e31a95",
@@ -76975,7 +77505,9 @@
       "clvEvento": "j159",
       "clvOdd": 2.03,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "09:30"
     },
     {
       "id": "1110fe8e-b1f1-5b85-b8a7-9662bf75a7d2",
@@ -77011,7 +77543,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "08:35"
     },
     {
       "id": "e429accf-824f-4106-a057-9ced2062d11c",
@@ -77047,7 +77581,9 @@
       "clvEvento": "j160",
       "clvOdd": 1.68,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "15:15"
     },
     {
       "id": "feee95c8-6e36-4760-81c9-c13009f279f1",
@@ -77083,7 +77619,9 @@
       "clvEvento": "j157",
       "clvOdd": 2.96,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "11:10"
     },
     {
       "id": "6e7d9766-c514-4639-888b-df592653dca0",
@@ -77119,7 +77657,9 @@
       "clvEvento": "j157",
       "clvOdd": 2.2,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "11:10"
     },
     {
       "id": "0014bf19-64d0-4699-a478-4edb9578a48a",
@@ -77191,7 +77731,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "11:30"
     },
     {
       "id": "c1386aa9-6ab7-4c5a-afca-35691240b7a7",
@@ -77227,7 +77769,9 @@
       "clvEvento": "j161",
       "clvOdd": 2,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "15:30"
     },
     {
       "id": "0e265ae2-494d-5cf7-b4fb-b7140ff650da",
@@ -77263,7 +77807,9 @@
       "clvEvento": "j162",
       "clvOdd": 1.838,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "15:30"
     },
     {
       "id": "a88a1923-a6a0-47bd-b144-7d11619398d9",
@@ -77299,7 +77845,9 @@
       "clvEvento": "j163",
       "clvOdd": 1.89,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "13:30"
     },
     {
       "id": "471624188",
@@ -77335,7 +77883,9 @@
       "clvEvento": "j164",
       "clvOdd": 1.49,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "13:00"
     },
     {
       "id": "bc87e29c-a71e-5aff-880f-45e9eb16bcd4",
@@ -77371,7 +77921,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "16:30"
     },
     {
       "id": "471633249",
@@ -77407,7 +77959,9 @@
       "clvEvento": "j165",
       "clvOdd": 1.6,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "13:00"
     },
     {
       "id": "f1544e44-268b-5982-99c2-dace20994f44",
@@ -77443,7 +77997,9 @@
       "clvEvento": "j165",
       "clvOdd": 1.594,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "13:00"
     },
     {
       "id": "a9322e00-cd4e-47a5-ac42-2760012bf489",
@@ -77479,7 +78035,9 @@
       "clvEvento": "j166",
       "clvOdd": 2.39,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "13:30"
     },
     {
       "id": "cad671a7-d51e-54e3-a329-c69fff8cd72b",
@@ -77515,7 +78073,9 @@
       "clvEvento": "j167",
       "clvOdd": 1.875,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "14:00"
     },
     {
       "id": "a5d68c06-dc17-4919-8a0e-fbdb52b1660b",
@@ -77587,7 +78147,9 @@
       "clvEvento": "j161",
       "clvOdd": 1.58,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "15:30"
     },
     {
       "id": "0d37b3d8-c0aa-4bcc-9672-011d33fecc2a",
@@ -77623,7 +78185,9 @@
       "clvEvento": "j168",
       "clvOdd": 2.32,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "15:00"
     },
     {
       "id": "879b1a9c-b208-44c9-9a61-1cce59b81800",
@@ -77659,7 +78223,9 @@
       "clvEvento": "j169",
       "clvOdd": 2.15,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "15:30"
     },
     {
       "id": "25e1be74-3ad4-413b-a281-f805c4dfb21f",
@@ -77695,7 +78261,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "16:00"
     },
     {
       "id": "22fe8fdb-0fa7-4014-9af5-69aea58bf2a4",
@@ -77731,7 +78299,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "16:00"
     },
     {
       "id": "fd2c6504-2cd9-4d5e-ab2b-4a740538c14a",
@@ -77803,7 +78373,9 @@
       "clvEvento": "j170",
       "clvOdd": 1.81,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "15:30"
     },
     {
       "id": "d349abdb-494f-50bc-a118-56231e3065c2",
@@ -77839,7 +78411,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "21:00"
     },
     {
       "id": "3c1f2bdf-7dd2-44c3-800e-4e11bc09c845",
@@ -77911,7 +78485,9 @@
       "clvEvento": "j171",
       "clvOdd": 1.89,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "17:00"
     },
     {
       "id": "6f45baf0-972c-5263-a88a-ea9cd1c1bd2f",
@@ -77947,7 +78523,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "21:30"
     },
     {
       "id": "0e1e0943-9c05-42d6-b808-82354d3fcdfc",
@@ -77983,7 +78561,9 @@
       "clvEvento": "j172",
       "clvOdd": 2.27,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "16:15"
     },
     {
       "id": "c1218dcc-b66d-51c0-873b-1e13e77f8a87",
@@ -78019,7 +78599,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "16:00"
     },
     {
       "id": "fb1b18e1-1267-5d2d-9148-b6559f1be8a1",
@@ -78055,7 +78637,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "16:00"
     },
     {
       "id": "feb31d7a-aa72-5101-8e86-5ff60100d5fd",
@@ -78091,7 +78675,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "16:00"
     },
     {
       "id": "ffcf66b4-2c30-41fe-8107-9bca2415fb0c",
@@ -78163,7 +78749,9 @@
       "clvEvento": "j171",
       "clvOdd": 1.69,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "17:00"
     },
     {
       "id": "2f0507d5-1143-4b31-88c3-7e67a75146b2",
@@ -78199,7 +78787,9 @@
       "clvEvento": "j173",
       "clvOdd": 1.85,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "21:00"
     },
     {
       "id": "54c8b5b7-a746-48d1-8de6-24dece357763",
@@ -78235,7 +78825,9 @@
       "clvEvento": "j174",
       "clvOdd": 1.96,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "21:00"
     },
     {
       "id": "6052d999-5a4c-453d-9a24-c0eca79c1369",
@@ -78271,7 +78863,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "21:00"
     },
     {
       "id": "7aa55d74-d9a9-40ad-8a65-eeb4626b6eea",
@@ -78343,7 +78937,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "22:00"
     },
     {
       "id": "b3136f73-9f12-437f-9b22-d29276723fcb",
@@ -78379,7 +78975,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-30",
+      "jogoHora": "23:00"
     },
     {
       "id": "2e650db7-7c1a-5948-9bb5-cb76f37487de",
@@ -78415,7 +79013,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "08:35"
     },
     {
       "id": "ac0bdfae-60a8-4be5-a24a-dd032831dea3",
@@ -78451,7 +79051,9 @@
       "clvEvento": "j175",
       "clvOdd": 1.67,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "08:10"
     },
     {
       "id": "sem-id-b2e258beb0d88489",
@@ -78487,7 +79089,9 @@
       "clvEvento": "j176",
       "clvOdd": 1.575,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "09:00"
     },
     {
       "id": "ca733ac1-0643-591c-a165-f973d85186bf",
@@ -78523,7 +79127,9 @@
       "clvEvento": "j176",
       "clvOdd": 1.74,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "09:00"
     },
     {
       "id": "9600598c-8217-412b-81cd-a8cb5a873cd7",
@@ -78559,7 +79165,9 @@
       "clvEvento": "j177",
       "clvOdd": 1.92,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "12:00"
     },
     {
       "id": "a51ffa43-4a2c-5ead-9538-0a67746a86e4",
@@ -78595,7 +79203,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "09:00"
     },
     {
       "id": "1a832aa1-4e81-5ea6-9b7d-141220caebed",
@@ -78631,7 +79241,9 @@
       "clvEvento": "j178",
       "clvOdd": 2.071,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "08:35"
     },
     {
       "id": "472872424",
@@ -78667,7 +79279,9 @@
       "clvEvento": "j179",
       "clvOdd": 1.5,
       "clvOddFonte": "recibo",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "10:00"
     },
     {
       "id": "sem-id-af553a3489e733ff",
@@ -78703,7 +79317,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "10:00"
     },
     {
       "id": "79014785-5c1b-4080-8cdb-a241e1cfebc7",
@@ -78749,6 +79365,10 @@
       "hora": "12:09",
       "jogo": "Juventus x Torino (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-06",
+      "jogoHora": "08:30",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Juventus vence",
       "categoria": "vencedor",
       "lado": "casa",
@@ -78772,6 +79392,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -78793,6 +79414,10 @@
       "hora": "12:10",
       "jogo": "Crystal Palace x Chelsea (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-06",
+      "jogoHora": "16:30",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Chelsea vence",
       "categoria": "vencedor",
       "lado": "fora",
@@ -78816,6 +79441,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -78837,6 +79463,10 @@
       "hora": "12:11",
       "jogo": "Fulham x Tottenham Hotspur (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-06",
+      "jogoHora": "16:30",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Tottenham Hotspur vence",
       "categoria": "vencedor",
       "lado": "fora",
@@ -78860,6 +79490,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -78881,6 +79512,10 @@
       "hora": "12:11",
       "jogo": "Leeds United x Manchester City (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-06",
+      "jogoHora": "17:15",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Manchester City vence",
       "categoria": "vencedor",
       "lado": "fora",
@@ -78904,6 +79539,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -78925,6 +79561,10 @@
       "hora": "12:11",
       "jogo": "Brighton and Hove Albion x Bournemouth (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-05",
+      "jogoHora": "16:30",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Brighton and Hove Albion vence",
       "categoria": "vencedor",
       "lado": "casa",
@@ -78948,6 +79588,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -78969,6 +79610,10 @@
       "hora": "12:12",
       "jogo": "Everton x Aston Villa (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-05",
+      "jogoHora": "16:30",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Ambas marcam",
       "categoria": "indefinido",
       "lado": "indefinido",
@@ -78992,6 +79637,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79013,6 +79659,10 @@
       "hora": "12:13",
       "jogo": "Zamalek SC x Wadi Degla FC (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-04",
+      "jogoHora": "15:00",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Zamalek SC vence",
       "categoria": "vencedor",
       "lado": "casa",
@@ -79036,6 +79686,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79057,6 +79708,10 @@
       "hora": "12:13",
       "jogo": "Arsenal x Brentford (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-05",
+      "jogoHora": "16:30",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Arsenal vence",
       "categoria": "vencedor",
       "lado": "casa",
@@ -79080,6 +79735,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79101,6 +79757,10 @@
       "hora": "12:13",
       "jogo": "AC Milan x Fiorentina (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-05",
+      "jogoHora": "16:45",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "AC Milan vence",
       "categoria": "vencedor",
       "lado": "casa",
@@ -79124,6 +79784,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79145,6 +79806,10 @@
       "hora": "12:13",
       "jogo": "Sunderland x Liverpool (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-05",
+      "jogoHora": "17:15",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Liverpool vence",
       "categoria": "vencedor",
       "lado": "fora",
@@ -79168,6 +79833,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79189,6 +79855,10 @@
       "hora": "12:14",
       "jogo": "Venezia x AS Roma (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-05",
+      "jogoHora": "14:30",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "AS Roma vence",
       "categoria": "vencedor",
       "lado": "fora",
@@ -79212,6 +79882,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79233,6 +79904,10 @@
       "hora": "12:17",
       "jogo": "Arsenal x Ipswich Town (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-02",
+      "jogoHora": "12:00",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Arsenal -2,5 (handicap)",
       "categoria": "vencedor",
       "lado": "casa",
@@ -79256,6 +79931,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79303,7 +79979,9 @@
       "clvEvento": "j180",
       "clvOdd": 1.72,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "13:00"
     },
     {
       "id": "manual-1000014",
@@ -79313,6 +79991,10 @@
       "hora": "12:52",
       "jogo": "Middlesbrough vs. Preston",
       "liga": "Odds Turbinadas",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "12:00",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Mais de 11,5 escanteios",
       "categoria": "total",
       "lado": "mais",
@@ -79336,6 +80018,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79357,6 +80040,10 @@
       "hora": "12:52",
       "jogo": "Lazio x Inter Milan (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-06",
+      "jogoHora": "16:45",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Ambas marcam",
       "categoria": "indefinido",
       "lado": "indefinido",
@@ -79380,6 +80067,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79401,6 +80089,10 @@
       "hora": "12:53",
       "jogo": "Lecce x Parma Calcio 1913 (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-06",
+      "jogoHora": "11:00",
+      "mercado": "Vencedor",
+      "esporte": null,
       "aposta": "Lecce vence",
       "categoria": "vencedor",
       "lado": "casa",
@@ -79424,6 +80116,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79471,7 +80164,9 @@
       "clvEvento": "j181",
       "clvOdd": 1.9,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:00"
     },
     {
       "id": "df848441-087a-4c79-a10e-e85e5cd3a3a2",
@@ -79507,7 +80202,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:05"
     },
     {
       "id": "5626f1c7-ca05-4caf-b499-bedc4a8cc2cf",
@@ -79543,7 +80240,9 @@
       "clvEvento": "j182",
       "clvOdd": 2.02,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:05"
     },
     {
       "id": "manual-1000017",
@@ -79553,6 +80252,11 @@
       "hora": "15:03",
       "jogo": "Tampa Bay Lightning x Montreal Canadiens",
       "liga": "USA · NHL",
+      "jogoDia": null,
+      "jogoHora": null,
+      "jogoDivergente": true,
+      "mercado": "Chutes a gol",
+      "esporte": "hockey",
       "aposta": "Gage Goncalves · Menos de 1.5",
       "categoria": "prop_jogador",
       "lado": "menos",
@@ -79576,6 +80280,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79623,7 +80328,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:05"
     },
     {
       "id": "c3a43f4f-3770-47fb-89d8-ccd967b47817",
@@ -79659,7 +80366,9 @@
       "clvEvento": "j183",
       "clvOdd": 1.87,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:00"
     },
     {
       "id": "ed1506de-0f6c-4a44-a851-e525e095f8a5",
@@ -79695,7 +80404,9 @@
       "clvEvento": "j183",
       "clvOdd": 2.12,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:00"
     },
     {
       "id": "7c725a7a-67a4-4ad3-819b-df6976c11fd3",
@@ -79731,7 +80442,9 @@
       "clvEvento": "j181",
       "clvOdd": 2.66,
       "clvOddFonte": "extrato",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:00"
     },
     {
       "id": "7176db4e-4281-4296-b14a-d1835e402645",
@@ -79803,7 +80516,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "16:00"
     },
     {
       "id": "manual-1000018",
@@ -79813,6 +80528,10 @@
       "hora": "15:59",
       "jogo": "Kingston Frontenacs x Ottawa 67s",
       "liga": "OHL",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "17:05",
+      "mercado": "Dupla chance",
+      "esporte": "hockey",
       "aposta": "Empate ou Ottawa 67s",
       "categoria": "vencedor",
       "lado": "fora",
@@ -79836,6 +80555,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79857,6 +80577,10 @@
       "hora": "16:02",
       "jogo": "Ontario Reign x San Jose Barracuda",
       "liga": "AHL",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "22:00",
+      "mercado": "Resultado (1X2)",
+      "esporte": "hockey",
       "aposta": "San Jose Barracuda",
       "categoria": "vencedor",
       "lado": "fora",
@@ -79880,6 +80604,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79901,6 +80626,10 @@
       "hora": "17:10",
       "jogo": "CIN Bengals x BAL Ravens",
       "liga": "NFL",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "22:15",
+      "mercado": "Receptions",
+      "esporte": "nfl",
       "aposta": "Jack Endries · Mais de 1.5",
       "categoria": "prop_jogador",
       "lado": "mais",
@@ -79924,6 +80653,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79945,6 +80675,10 @@
       "hora": "18:01",
       "jogo": "CIN Bengals x BAL Ravens",
       "liga": "NFL",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "22:15",
+      "mercado": "Rush attempts",
+      "esporte": "nfl",
       "aposta": "Derrick Henry · Mais de 11.5",
       "categoria": "prop_jogador",
       "lado": "mais",
@@ -79968,6 +80702,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -79989,6 +80724,10 @@
       "hora": "20:25",
       "jogo": "Portland Winterhawks x Edmonton Oil Kings",
       "liga": "WHL",
+      "jogoDia": "2026-12-31",
+      "jogoHora": "22:00",
+      "mercado": "Empate anula",
+      "esporte": "hockey",
       "aposta": "Portland Winterhawks",
       "categoria": "vencedor",
       "lado": "casa",
@@ -80012,6 +80751,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80059,7 +80799,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "03:05"
     },
     {
       "id": "8ceae2d1-8928-592b-bbfc-3a4b54ce8ff5",
@@ -80095,7 +80837,9 @@
       "clvEvento": "j184",
       "clvOdd": 1.964,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "08:35"
     },
     {
       "id": "9f6cfe6b-990d-5e32-9ef0-26452a47be1b",
@@ -80131,7 +80875,9 @@
       "clvEvento": "j185",
       "clvOdd": 2.377,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "09:50"
     },
     {
       "id": "dd69fc12-5de6-59e3-8d2f-3af052913198",
@@ -80167,7 +80913,9 @@
       "clvEvento": "j186",
       "clvOdd": 1.76,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "06:00"
     },
     {
       "id": "1d5eca59-0721-5cc8-9673-e7dc03aba0a0",
@@ -80203,7 +80951,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "08:35"
     },
     {
       "id": "abed779c-5dd7-5a65-99e1-7b4e9a449b2e",
@@ -80239,7 +80989,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "10:00"
     },
     {
       "id": "f15490b4-77fd-565a-8de3-195d011cfb96",
@@ -80275,7 +81027,9 @@
       "clvEvento": "j187",
       "clvOdd": 1.582,
       "clvOddFonte": "pedida",
-      "clvEstado": "medido"
+      "clvEstado": "medido",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "12:00"
     },
     {
       "id": "manual-1000023",
@@ -80285,6 +81039,10 @@
       "hora": "11:44",
       "jogo": "West Bromwich Albion x Stoke City: West Bromwich Albion vence + Mais de 1.5 gols",
       "liga": null,
+      "jogoDia": "2027-01-01",
+      "jogoHora": "12:00",
+      "mercado": null,
+      "esporte": null,
       "aposta": "West Bromwich Albion vence + Mais de 1,5 gols",
       "categoria": "indefinido",
       "lado": "indefinido",
@@ -80308,6 +81066,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80329,6 +81088,10 @@
       "hora": "11:45",
       "jogo": "Birmingham x Portsmouth",
       "liga": "Super Odd · ODDS TURBINADAS",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "12:00",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Ambas marcam",
       "categoria": "indefinido",
       "lado": "indefinido",
@@ -80352,6 +81115,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80372,7 +81136,11 @@
       "dia": "2027-01-01",
       "hora": "11:50",
       "jogo": "Al-Ittihad Jeddah x Al Ula",
-      "liga": "Premier League",
+      "liga": "Saudi Premier League",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "12:00",
+      "mercado": "Empate anula, 1º tempo",
+      "esporte": "basquete",
       "aposta": "Al Ula",
       "categoria": "vencedor",
       "lado": "fora",
@@ -80396,6 +81164,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80417,6 +81186,10 @@
       "hora": "11:53",
       "jogo": "Burnley vs. Sheffield Utd",
       "liga": "Odds Turbinadas",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "14:30",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Sheffield Utd vence os dois tempos",
       "categoria": "vencedor",
       "lado": "fora",
@@ -80440,6 +81213,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80461,6 +81235,10 @@
       "hora": "11:55",
       "jogo": "Leeds x Everton",
       "liga": "Premier League",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "17:00",
+      "mercado": "Total de gols",
+      "esporte": "football",
       "aposta": "Mais de 2.5",
       "categoria": "total",
       "lado": "mais",
@@ -80484,6 +81262,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80505,6 +81284,10 @@
       "hora": "11:58",
       "jogo": "Sassuolo x Udinese (máx. R$ 100)",
       "liga": "SuperOdds",
+      "jogoDia": "2027-01-07",
+      "jogoHora": "14:30",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Mais de 2,5 gols",
       "categoria": "total",
       "lado": "mais",
@@ -80528,6 +81311,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80549,6 +81333,10 @@
       "hora": "12:02",
       "jogo": "Burnley vs. Sheffield Utd",
       "liga": "Odds Turbinadas",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "14:30",
+      "mercado": null,
+      "esporte": null,
       "aposta": "Mais de 10,5 escanteios",
       "categoria": "total",
       "lado": "mais",
@@ -80572,6 +81360,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80593,6 +81382,10 @@
       "hora": "12:08",
       "jogo": "Al Nassr x Al Hilal",
       "liga": "Liga Saudita",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "13:30",
+      "mercado": "Resultado (1X2), 1º tempo",
+      "esporte": "football",
       "aposta": "Al Hilal",
       "categoria": "vencedor",
       "lado": "fora",
@@ -80616,6 +81409,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80637,6 +81431,10 @@
       "hora": "12:17",
       "jogo": "Loughgall FC x Queens University",
       "liga": "Championship",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "16:45",
+      "mercado": "Resultado (1X2), 1º tempo",
+      "esporte": "football",
       "aposta": "Loughgall FC",
       "categoria": "vencedor",
       "lado": "casa",
@@ -80660,6 +81458,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80681,6 +81480,10 @@
       "hora": "12:28",
       "jogo": "Al Kharitiyath x Al Waab",
       "liga": "Emir Cup",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "13:00",
+      "mercado": "Handicap de gols, 1º tempo",
+      "esporte": "football",
       "aposta": "Al Waab 0",
       "categoria": "handicap",
       "lado": "fora",
@@ -80704,6 +81507,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80725,6 +81529,11 @@
       "hora": "12:40",
       "jogo": "Anaheim Ducks x New Jersey Devils",
       "liga": "USA · NHL",
+      "jogoDia": null,
+      "jogoHora": null,
+      "jogoDivergente": true,
+      "mercado": "Chutes a gol",
+      "esporte": "hockey",
       "aposta": "Ryan Poehling · Menos de 1.5",
       "categoria": "prop_jogador",
       "lado": "menos",
@@ -80748,6 +81557,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80769,6 +81579,10 @@
       "hora": "12:43",
       "jogo": "Houston Rockets x Dallas Mavericks",
       "liga": null,
+      "jogoDia": "2027-01-01",
+      "jogoHora": "22:30",
+      "mercado": "Rebotes do jogador (incluindo Prorrogação)",
+      "esporte": null,
       "aposta": "Sergio De Larrea mais 2.5",
       "categoria": "indefinido",
       "lado": "indefinido",
@@ -80792,6 +81606,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80813,6 +81628,10 @@
       "hora": "12:53",
       "jogo": "Korfez Basket x Bordo Sportif RS",
       "liga": "Super Ligi",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "13:00",
+      "mercado": "Total de pontos, com prorrogação",
+      "esporte": "basketball",
       "aposta": "Menos de 174.5",
       "categoria": "total",
       "lado": "menos",
@@ -80836,6 +81655,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80857,6 +81677,11 @@
       "hora": "13:08",
       "jogo": "San Jose Sharks x Philadelphia Flyers",
       "liga": "USA · NHL",
+      "jogoDia": null,
+      "jogoHora": null,
+      "jogoDivergente": true,
+      "mercado": "Chutes a gol",
+      "esporte": "hockey",
       "aposta": "Noah Cates · Menos de 1.5",
       "categoria": "prop_jogador",
       "lado": "menos",
@@ -80880,6 +81705,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -80901,6 +81727,10 @@
       "hora": "13:09",
       "jogo": "Levante vs. Valencia",
       "liga": "Odds Turbinadas",
+      "jogoDia": "2027-01-02",
+      "jogoHora": "12:15",
+      "mercado": null,
+      "esporte": null,
       "aposta": "veja na imagem + veja na imagem + veja na imagem",
       "categoria": "indefinido",
       "lado": "indefinido",
@@ -80924,6 +81754,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão · R$ 30,00 a 5,6768 (2026-12-31)",
       "moedaOriginal": "BRL",
@@ -80945,6 +81776,10 @@
       "hora": "13:20",
       "jogo": "Houston Rockets x Dallas Mavericks",
       "liga": null,
+      "jogoDia": "2027-01-01",
+      "jogoHora": "22:30",
+      "mercado": "Rebotes do jogador",
+      "esporte": null,
       "aposta": "Sergio De Larrea mais 5",
       "categoria": "indefinido",
       "lado": "indefinido",
@@ -80968,6 +81803,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão · R$ 36,00 a 5,6768 (2026-12-31)",
       "moedaOriginal": "BRL",
@@ -80989,6 +81825,10 @@
       "hora": "13:43",
       "jogo": "Nashville Predators x Florida Panthers",
       "liga": "USA · NHL",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "16:07",
+      "mercado": "Defesas",
+      "esporte": "hockey",
       "aposta": "Akira Schmid · Menos de 23.5",
       "categoria": "prop_jogador",
       "lado": "menos",
@@ -81012,6 +81852,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
@@ -81033,6 +81874,10 @@
       "hora": "13:45",
       "jogo": "Anaheim Ducks x New Jersey Devils",
       "liga": "USA · NHL",
+      "jogoDia": "2027-01-01",
+      "jogoHora": "18:07",
+      "mercado": "Chutes a gol",
+      "esporte": "hockey",
       "aposta": "Tristan Luneau · Menos de 1.5",
       "categoria": "prop_jogador",
       "lado": "menos",
@@ -81056,6 +81901,7 @@
       "liquidacao": "aberta",
       "link": null,
       "origemTip": null,
+      "oddPinnacleFechamento": null,
       "liquidacaoFonte": null,
       "origemDetalhe": "registrada à mão",
       "moedaOriginal": "USD",
