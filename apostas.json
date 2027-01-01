@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-01T14:31:16-03:00",
+  "geradoEm": "2027-01-01T14:38:28-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -68774,7 +68774,9 @@
       "clvEstado": "medido",
       "liquidacaoFonte": "extrato da casa CopaWin (PROVA-COPAWIN-SEM-LIQUIDACAO-APROVADOR-20261228.md ff1bf755, bilhete 1151207: won; lido em 2026-12-28T09:04Z)",
       "liquidacaoEm": "2026-12-28T09:05:28Z",
-      "liquidacaoNota": "chave da ponte copawin|17592832563; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)"
+      "liquidacaoNota": "chave da ponte copawin|17592832563; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "09:30"
     },
     {
       "id": "3877f2ea-1d9d-4610-a21d-5285c53aad61",
@@ -68849,7 +68851,9 @@
       "clvEstado": "medido",
       "liquidacaoFonte": "extrato da casa CopaWin (PROVA-COPAWIN-SEM-LIQUIDACAO-APROVADOR-20261228.md ff1bf755, bilhete 1151328: lost; lido em 2026-12-28T09:04Z)",
       "liquidacaoEm": "2026-12-28T09:05:01Z",
-      "liquidacaoNota": "chave da ponte copawin|17534460693; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)"
+      "liquidacaoNota": "chave da ponte copawin|17534460693; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "09:00"
     },
     {
       "id": "1151406",
@@ -68888,7 +68892,9 @@
       "clvEstado": "medido",
       "liquidacaoFonte": "extrato da casa CopaWin (PROVA-COPAWIN-SEM-LIQUIDACAO-APROVADOR-20261228.md ff1bf755, bilhete 1151406: lost; lido em 2026-12-28T09:04Z)",
       "liquidacaoEm": "2026-12-28T09:05:29Z",
-      "liquidacaoNota": "chave da ponte copawin|17622062732; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)"
+      "liquidacaoNota": "chave da ponte copawin|17622062732; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "09:30"
     },
     {
       "id": "1151411",
@@ -68927,7 +68933,9 @@
       "clvEstado": "medido",
       "liquidacaoFonte": "extrato da casa CopaWin (PROVA-COPAWIN-SEM-LIQUIDACAO-APROVADOR-20261228.md ff1bf755, bilhete 1151411: lost; lido em 2026-12-28T09:04Z)",
       "liquidacaoEm": "2026-12-28T09:05:29Z",
-      "liquidacaoNota": "chave da ponte copawin|17498780378; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)"
+      "liquidacaoNota": "chave da ponte copawin|17498780378; hora = fechamento na ponte (a da casa nao foi gravada); lucro pelo sha256 do POST (acerto-lucro-copawin-20261230.md 60635f28)",
+      "jogoDia": "2026-12-25",
+      "jogoHora": "09:30"
     },
     {
       "id": "eeefa02d-630a-4cdb-b796-28464501b9f2",
@@ -71054,7 +71062,9 @@
       "clvEstado": "sem_fechamento",
       "liquidacaoFonte": "extrato da casa Apexium (TABELA-LOTE4.md 7659d4fb, ordem e02aad59-abdb-59b7-96ae-4bc0d65a19a1: WON; lido em 2026-12-30T14:58Z)",
       "liquidacaoEm": "2026-12-27T11:23:03Z",
-      "liquidacaoNota": "placar 3 x 0; chave da ponte apexium|17728778830"
+      "liquidacaoNota": "placar 3 x 0; chave da ponte apexium|17728778830",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "06:00"
     },
     {
       "id": "10a0d63e-8cb5-4a47-aae8-59b69b6195ce",
@@ -71921,7 +71931,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-27",
+      "jogoHora": "12:30"
     },
     {
       "id": "317249619",
@@ -72677,7 +72689,9 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "sem_fechamento"
+      "clvEstado": "sem_fechamento",
+      "jogoDia": "2026-12-28",
+      "jogoHora": "09:45"
     },
     {
       "id": "317328313",
@@ -80549,7 +80563,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": 50.8,
       "resultado": "",
       "status": "ACCEPTED",
@@ -80569,7 +80583,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "manual-1000030",
