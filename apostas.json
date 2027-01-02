@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-02T15:57:16-03:00",
+  "geradoEm": "2027-01-02T16:02:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -83896,7 +83896,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_justa",
       "retornoPotencial": 18.3,
       "resultado": "",
       "status": "ACCEPTED",
@@ -83917,7 +83917,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "manual-1000067",
@@ -83945,7 +83945,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "sem_pinnacle",
       "retornoPotencial": 19.2,
       "resultado": "",
       "status": "ACCEPTED",
@@ -83966,7 +83966,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "manual-1000068",
@@ -86117,10 +86117,10 @@
       "moeda": "USD",
       "oddCravada": 1.95,
       "derivaPrecoPct": null,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.888,
+      "clvPct": 3.28,
+      "clv": 0.032799999999999996,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": 39,
       "resultado": "",
       "status": "ACCEPTED",
@@ -86138,10 +86138,10 @@
       "resultadoOriginal": null,
       "cotacao": null,
       "cotacaoData": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j225",
+      "clvOdd": 1.95,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "manual-1000108",
@@ -86187,7 +86187,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j225",
+      "clvEvento": "j226",
       "clvOdd": 1.94,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -86334,7 +86334,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j226",
+      "clvEvento": "j227",
       "clvOdd": 2.14,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -86504,7 +86504,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100064873505166",
       "origemTip": null,
-      "clvEvento": "j227",
+      "clvEvento": "j228",
       "clvOdd": 1.907,
       "clvOddFonte": "pedida",
       "clvEstado": "medido",
@@ -86923,7 +86923,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j228",
+      "clvEvento": "j229",
       "clvOdd": 1.85,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -86987,6 +86987,6 @@
     "roiPct": 2.72,
     "evMedioPct": 6.12,
     "clvMedioPct": 2.48,
-    "clvAmostra": 272
+    "clvAmostra": 273
   }
 }
