@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-02T06:57:58-03:00",
+  "geradoEm": "2027-01-02T07:02:58-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -82694,10 +82694,10 @@
       "moeda": "USDC",
       "oddCravada": 1.93,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2,
+      "clvPct": -3.5,
+      "clv": -0.035,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -82706,10 +82706,12 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/finland-u20-sm-sarja/37945307",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j193",
+      "clvOdd": 1.93,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido",
+      "jogoDia": "2027-01-02",
+      "jogoHora": "07:00"
     }
   ],
   "resumo": {
@@ -82720,7 +82722,7 @@
     "lucro": 653.88,
     "roiPct": 1.8,
     "evMedioPct": 6.07,
-    "clvMedioPct": 2.25,
-    "clvAmostra": 234
+    "clvMedioPct": 2.22,
+    "clvAmostra": 235
   }
 }
