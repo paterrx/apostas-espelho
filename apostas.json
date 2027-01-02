@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-02T10:53:09-03:00",
+  "geradoEm": "2027-01-02T10:58:09-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -83047,7 +83047,7 @@
     },
     {
       "id": "4ac4e7a4-6a08-49b0-b64a-42016c6550fd",
-      "fonteId": "pipeline",
+      "fonteId": "extrato",
       "data": "2027-01-02T10:50:00-03:00",
       "dia": "2027-01-02",
       "hora": "10:50",
@@ -83080,16 +83080,52 @@
       "clvOdd": null,
       "clvOddFonte": null,
       "clvEstado": "aguardando"
+    },
+    {
+      "id": "47bb8e3a-9b1c-49a0-b34c-c02e33901341",
+      "fonteId": "pipeline",
+      "data": "2027-01-02T10:57:00-03:00",
+      "dia": "2027-01-02",
+      "hora": "10:57",
+      "jogo": "VDK Gent (F) x Charleroi Volley (F)",
+      "liga": "Liga A Women",
+      "aposta": "VDK Gent (F) 0 x 3 Charleroi Volley (F)",
+      "categoria": "indefinido",
+      "lado": "indefinido",
+      "casa": "Cloudbet",
+      "odd": 1.95,
+      "oddJusta": 1.757,
+      "evPct": 10.98,
+      "stake": 11.14210526,
+      "moeda": "USDC",
+      "oddCravada": 1.95,
+      "derivaPrecoPct": 0,
+      "oddFechamento": null,
+      "clvPct": null,
+      "clv": null,
+      "fonteClv": "aguardando_jogo",
+      "retornoPotencial": null,
+      "resultado": "",
+      "status": "ACCEPTED",
+      "lucro": null,
+      "conferido": "",
+      "liquidacao": "aberta",
+      "link": "https://www.cloudbet.com/pt-br/sports/volleyball/belgium-tc4bf-belgium-liga-a-women/37988177",
+      "origemTip": null,
+      "clvEvento": null,
+      "clvOdd": null,
+      "clvOddFonte": null,
+      "clvEstado": "aguardando"
     }
   ],
   "resumo": {
-    "total": 2150,
-    "abertas": 68,
+    "total": 2151,
+    "abertas": 69,
     "resolvidas": 1928,
-    "stake": 42460.67,
+    "stake": 42471.81,
     "lucro": 679.98,
     "roiPct": 1.87,
-    "evMedioPct": 6.06,
+    "evMedioPct": 6.07,
     "clvMedioPct": 2.18,
     "clvAmostra": 238
   }
