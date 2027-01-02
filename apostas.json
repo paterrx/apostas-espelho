@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-02T14:31:16-03:00",
+  "geradoEm": "2027-01-02T14:36:16-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -84655,10 +84655,10 @@
       "moeda": "USD",
       "oddCravada": 2.41,
       "derivaPrecoPct": null,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.288,
+      "clvPct": 5.33,
+      "clv": 0.0533,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": 21.23,
       "resultado": "",
       "status": "ACCEPTED",
@@ -84676,10 +84676,10 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j212",
+      "clvOdd": 2.41,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "manual-1000081",
@@ -84802,10 +84802,10 @@
       "moeda": "USD",
       "oddCravada": 2.15,
       "derivaPrecoPct": null,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 2.04,
+      "clvPct": 5.39,
+      "clv": 0.053899999999999997,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": 18.94,
       "resultado": "",
       "status": "ACCEPTED",
@@ -84823,10 +84823,10 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j213",
+      "clvOdd": 2.15,
+      "clvOddFonte": "preco_bilhete",
+      "clvEstado": "medido"
     },
     {
       "id": "21473e7b-71bb-5ce1-a2d2-f9c4bdc862de",
@@ -84859,7 +84859,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100029772653796",
       "origemTip": null,
-      "clvEvento": "j212",
+      "clvEvento": "j214",
       "clvOdd": 1.899,
       "clvOddFonte": "pedida",
       "clvEstado": "medido",
@@ -84910,7 +84910,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j213",
+      "clvEvento": "j215",
       "clvOdd": 2.912,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -84946,7 +84946,7 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100029772653802",
       "origemTip": null,
-      "clvEvento": "j214",
+      "clvEvento": "j216",
       "clvOdd": 1.853,
       "clvOddFonte": "pedida",
       "clvEstado": "medido",
@@ -85182,7 +85182,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j215",
+      "clvEvento": "j217",
       "clvOdd": 2.5,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -85316,7 +85316,7 @@
       "liquidacao": "aberta",
       "link": "https://www.cloudbet.com/pt-br/sports/ice-hockey/international-erste-liga/37952744",
       "origemTip": null,
-      "clvEvento": "j216",
+      "clvEvento": "j218",
       "clvOdd": 1.99,
       "clvOddFonte": "extrato",
       "clvEstado": "medido",
@@ -85648,7 +85648,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j217",
+      "clvEvento": "j219",
       "clvOdd": 1.97,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -85697,7 +85697,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j218",
+      "clvEvento": "j220",
       "clvOdd": 2.2,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -85746,7 +85746,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j219",
+      "clvEvento": "j221",
       "clvOdd": 2.05,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -85844,7 +85844,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j220",
+      "clvEvento": "j222",
       "clvOdd": 1.84,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -86089,7 +86089,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j221",
+      "clvEvento": "j223",
       "clvOdd": 2,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -86187,7 +86187,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j222",
+      "clvEvento": "j224",
       "clvOdd": 1.94,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -86334,7 +86334,7 @@
       "resultadoOriginal": null,
       "cotacao": 5.6768,
       "cotacaoData": "2026-12-31",
-      "clvEvento": "j223",
+      "clvEvento": "j225",
       "clvOdd": 2.14,
       "clvOddFonte": "preco_bilhete",
       "clvEstado": "medido"
@@ -86482,7 +86482,7 @@
     "lucro": 786.79,
     "roiPct": 2.15,
     "evMedioPct": 6.13,
-    "clvMedioPct": 2.47,
-    "clvAmostra": 267
+    "clvMedioPct": 2.49,
+    "clvAmostra": 269
   }
 }
