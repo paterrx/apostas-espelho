@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-01T23:47:30-03:00",
+  "geradoEm": "2027-01-01T23:52:30-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -79343,7 +79343,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "sem_registro_do_medidor",
+      "fonteClv": "sem_chave_do_painel",
       "retornoPotencial": 42.05,
       "resultado": "WIN",
       "status": "COMPLETED",
