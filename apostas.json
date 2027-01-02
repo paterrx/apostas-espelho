@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-02T16:24:57-03:00",
+  "geradoEm": "2027-01-02T16:29:57-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -82749,7 +82749,7 @@
       "oddFechamento": null,
       "clvPct": null,
       "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "fonteClv": "mercado_nao_simples",
       "retornoPotencial": 35.2,
       "resultado": "",
       "status": "ACCEPTED",
@@ -82770,7 +82770,7 @@
       "clvEvento": null,
       "clvOdd": null,
       "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEstado": "sem_fechamento"
     },
     {
       "id": "manual-1000054",
