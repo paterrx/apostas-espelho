@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2027-01-02T08:33:06-03:00",
+  "geradoEm": "2027-01-02T08:38:06-03:00",
   "fonte": "apostas-planilha.csv",
   "apostas": [
     {
@@ -82732,10 +82732,10 @@
       "moeda": "USDC",
       "oddCravada": 1.896,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.863,
+      "clvPct": 1.77,
+      "clv": 0.0177,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -82744,10 +82744,12 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674786382",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j194",
+      "clvOdd": 1.896,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido",
+      "jogoDia": "2027-01-02",
+      "jogoHora": "08:35"
     },
     {
       "id": "614691c5-9a6e-5b81-aa08-b0bc6394c6d3",
@@ -82768,10 +82770,10 @@
       "moeda": "USDC",
       "oddCravada": 1.831,
       "derivaPrecoPct": 0,
-      "oddFechamento": null,
-      "clvPct": null,
-      "clv": null,
-      "fonteClv": "aguardando_jogo",
+      "oddFechamento": 1.813,
+      "clvPct": 0.99,
+      "clv": 0.009899999999999999,
+      "fonteClv": "justa_fechamento_tela",
       "retornoPotencial": null,
       "resultado": "",
       "status": "ACCEPTED",
@@ -82780,10 +82782,12 @@
       "liquidacao": "aberta",
       "link": "https://apexiumbet.com/trade/basketball/id1100156674786324",
       "origemTip": null,
-      "clvEvento": null,
-      "clvOdd": null,
-      "clvOddFonte": null,
-      "clvEstado": "aguardando"
+      "clvEvento": "j195",
+      "clvOdd": 1.831,
+      "clvOddFonte": "pedida",
+      "clvEstado": "medido",
+      "jogoDia": "2027-01-02",
+      "jogoHora": "08:35"
     },
     {
       "id": "4a76fb34-5c4c-448c-9746-648318cfa89c",
@@ -82831,6 +82835,6 @@
     "roiPct": 1.84,
     "evMedioPct": 6.07,
     "clvMedioPct": 2.22,
-    "clvAmostra": 235
+    "clvAmostra": 237
   }
 }
